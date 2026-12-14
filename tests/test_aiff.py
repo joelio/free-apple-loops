@@ -97,3 +97,52 @@ def test_chunk_pads_and_other_builders_produce_bytes():
     assert caf(meta={"beat count": "8"})[:4] == b"caff"
     assert caf(data_size_minus_one=True, pakt_valid_frames=5)[:4] == b"caff"
     assert wav(acid=dict(tempo=90.0))[8:12] == b"WAVE"
+
+
+def test_cate_literal_bytes_at_documented_offsets():
+    cate = (
+        b"\x00\x00\x00\x01"
+        + b"Lead".ljust(50, b"\0")
+        + b"Synths".ljust(50, b"\0")
+        + b"Techno".ljust(50, b"\0")
+        + b"Acid".ljust(50, b"\0")
+        + b"\0" * 16
+        + b"\x00\x00"
+    )
+    assert len(cate) == 222
+    comm = b"\x00\x01\x00\x00\x00\x64\x00\x10" + bytes.fromhex(
+        "400EAC440000000000 00".replace(" ", "")
+    )
+    basc = (b"\0\0\0\1\0\0\0\x08\0\x30\0\1\0\4\0\4\0\1").ljust(84, b"\0")
+    body = b"AIFF" + chunk(b"COMM", comm) + chunk(b"basc", basc) + chunk(b"cate", cate)
+    r = parse_aiff(b"FORM" + len(body).to_bytes(4, "big") + body)
+    assert r.tagged and r.category == "Synths" and r.genre == "Techno"
+
+
+def test_builder_cate_layout():
+    import struct
+
+    body = aiff(cate=dict(genre="X", descriptors=["a", "b", "c"]))
+    i = body.index(b"cate")
+    size = struct.unpack(">I", body[i + 4 : i + 8])[0]
+    d = body[i + 8 : i + 8 + size]
+    assert size == 222 + 50 * 3
+    assert struct.unpack(">I", d[:4])[0] == 1
+    assert d[104:105] == b"X"
+    assert struct.unpack(">h", d[220:222])[0] == 3
+    assert d[222:223] == b"a"
+
+
+def test_hostile_rate_only_raises_parse_error_or_returns():
+    good = bytearray(aiff(basc={}))
+    i = good.index(b"COMM") + 8 + 8
+    good[i : i + 10] = (16383 + 63 + 1023).to_bytes(2, "big") + b"\xff" * 8
+    try:
+        r = parse_aiff(bytes(good))
+        assert r.tempo is None
+    except ParseError:
+        pass
+
+
+def test_ext80_44100_literal():
+    assert _ext80(44100.0) == bytes.fromhex("400EAC440000000000" + "00")
