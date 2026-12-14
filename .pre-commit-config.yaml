@@ -31,12 +31,31 @@ repos:
     rev: 0.40.0
     hooks:
       - id: check-github-workflows
+      - id: check-jsonschema
+        name: validate loops.yaml against its schema
+        files: ^loops\.yaml$
+        types: [yaml]
+        args: [--schemafile, schema/loops.schema.json]
   - repo: local
     hooks:
       - id: pytest
         name: pytest
         entry: pytest
         language: python
-        additional_dependencies: [pytest, pyyaml]
+        additional_dependencies: [pytest, pyyaml, check-jsonschema]
         pass_filenames: false
         types: [python]
+      - id: build-json
+        name: build-json
+        entry: python3 -m tools.build_json --check
+        language: python
+        additional_dependencies: [pyyaml]
+        pass_filenames: false
+        files: ^(loops\.(yaml|json))$
+      - id: check-reports
+        name: check-reports
+        entry: python3 -m tools.check_reports
+        language: python
+        additional_dependencies: [pyyaml]
+        pass_filenames: false
+        files: ^(loops\.yaml|checks/.*)$
