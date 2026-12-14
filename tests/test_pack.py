@@ -2,8 +2,11 @@ import json
 import zipfile
 from pathlib import Path
 
+import pytest
+
 from tests.builders import aiff, caf, wav
 from tools.apple_loops import pack
+from tools.apple_loops.model import FileResult
 from tools.apple_loops.pack import classify, is_junk, iter_pack_files, scan, summarise
 
 TAGGED = aiff(basc={})
@@ -158,11 +161,59 @@ def test_oversized_folder_file_is_an_error(monkeypatch, tmp_path):
     assert data is None and err
 
 
-def test_bad_zip_is_reported(tmp_path):
+def test_bad_zip_raises_badzipfile(tmp_path):
     z = tmp_path / "p.zip"
     z.write_bytes(b"not a zip")
+    with pytest.raises(zipfile.BadZipFile):
+        scan(z)
+
+
+def test_corrupt_deflate_member_is_a_per_file_error(tmp_path):
+    z = tmp_path / "p.zip"
+    with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr("good.aif", TAGGED)
+        zf.writestr("bad.aif", bytes(range(256)) * 40)
+        zf.writestr("also.aif", TAGGED)
+    raw = bytearray(z.read_bytes())
+    start = raw.index(b"bad.aif") + len(b"bad.aif")
+    for i in range(start, start + 20):
+        raw[i] ^= 0xFF
+    z.write_bytes(bytes(raw))
     r = summarise(scan(z))
-    assert r.failed == 1 and r.status == "untagged"
+    assert r.failed == 1 and r.files_scanned == 3 and r.tagged == 2 and r.apple_files == 3
+
+
+def test_corrupt_lzma_member_is_a_per_file_error(tmp_path):
+    z = tmp_path / "p.zip"
+    with zipfile.ZipFile(z, "w", zipfile.ZIP_LZMA) as zf:
+        zf.writestr("bad.aif", bytes(range(256)) * 40)
+        zf.writestr("good.aif", TAGGED)
+    raw = bytearray(z.read_bytes())
+    start = raw.index(b"bad.aif") + len(b"bad.aif") + 8
+    for i in range(start, start + 30):
+        raw[i] ^= 0xFF
+    z.write_bytes(bytes(raw))
+    r = summarise(scan(z))
+    assert r.failed == 1 and r.tagged == 1
+
+
+def test_tempo_rounds_half_up():
+    # 241 beats in 2 s at 44100 Hz = 120.5 BPM exactly
+    r = summarise([FileResult(kind="aiff", tagged=True, beats=241, tempo=120.5)])
+    assert r.tempo == {"min": 121, "max": 121}
+
+
+def test_tag_strings_are_capped_and_cleaned():
+    results = [
+        FileResult(
+            kind="caf", tagged=True, genre="x" * 100, category="a\x00b\x1b[31m\n", key="\x07"
+        ),
+        FileResult(kind="caf", tagged=True, genre="  ", category="\t"),
+    ]
+    r = summarise(results)
+    assert r.genres == ["x" * 64]
+    assert r.categories == ["ab[31m"]
+    assert r.keys == []
 
 
 def test_folder_and_zip_give_same_report(tmp_path):

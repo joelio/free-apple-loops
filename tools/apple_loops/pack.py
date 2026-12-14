@@ -1,6 +1,10 @@
 from __future__ import annotations
 
+import lzma
+import math
+import unicodedata
 import zipfile
+import zlib
 from collections import Counter
 from collections.abc import Iterator
 from dataclasses import dataclass
@@ -43,7 +47,11 @@ def _too_big(n: int) -> str:
 
 
 def iter_pack_files(path: Path) -> Iterator[tuple[str, bytes | None, str | None]]:
-    """Yield (relative name, bytes or None, error or None). Never writes to disk."""
+    """Yield (relative name, bytes or None, error or None). Never writes to disk.
+
+    Raises zipfile.BadZipFile (or OSError) if the pack itself cannot be opened, for example a
+    corrupt zip central directory. Problems with single members become per-file errors.
+    """
     path = Path(path)
     if path.is_dir():
         entries = sorted(
@@ -61,12 +69,7 @@ def iter_pack_files(path: Path) -> Iterator[tuple[str, bytes | None, str | None]
             except OSError as e:
                 yield name, None, f"unreadable: {e.strerror or e}"
         return
-    try:
-        zf = zipfile.ZipFile(path)
-    except (zipfile.BadZipFile, OSError) as e:
-        yield path.name, None, f"cannot open pack: {e}"
-        return
-    with zf:
+    with zipfile.ZipFile(path) as zf:
         for info in zf.infolist():
             name = info.filename
             if info.is_dir() or is_junk(name):
@@ -77,7 +80,15 @@ def iter_pack_files(path: Path) -> Iterator[tuple[str, bytes | None, str | None]
             try:
                 with zf.open(info) as f:
                     data = f.read(MAX_MEMBER_BYTES + 1)  # do not trust the declared size
-            except (zipfile.BadZipFile, NotImplementedError, RuntimeError, OSError, EOFError) as e:
+            except (
+                zipfile.BadZipFile,
+                zlib.error,
+                lzma.LZMAError,
+                EOFError,
+                OSError,
+                NotImplementedError,
+                RuntimeError,
+            ) as e:
                 yield name, None, f"unreadable member: {e}"
                 continue
             if len(data) > MAX_MEMBER_BYTES:
@@ -151,6 +162,22 @@ class PackReport:
         }
 
 
+MAX_TAG_CHARS = 64
+
+
+def _clean(values) -> list[str]:
+    """Sorted unique tag strings: control characters removed, capped, empties dropped."""
+    out = set()
+    for v in values:
+        if not v:
+            continue
+        t = "".join(c for c in v if unicodedata.category(c) != "Cc").strip()[:MAX_TAG_CHARS]
+        t = t.strip()
+        if t:
+            out.add(t)
+    return sorted(out)
+
+
 def summarise(results: list[FileResult]) -> PackReport:
     apple = [r for r in results if r.kind in ("aiff", "caf")]
     tagged = sum(1 for r in apple if r.tagged and r.error is None)
@@ -160,7 +187,9 @@ def summarise(results: list[FileResult]) -> PackReport:
         status = "partly-tagged"
     else:
         status = "untagged"
-    tempos = [round(r.tempo) for r in results if r.tempo is not None and (r.beats or 0) > 0]
+    tempos = [
+        math.floor(r.tempo + 0.5) for r in results if r.tempo is not None and (r.beats or 0) > 0
+    ]
     return PackReport(
         files_scanned=len(results),
         apple_files=len(apple),
@@ -168,9 +197,9 @@ def summarise(results: list[FileResult]) -> PackReport:
         tagged_share=tagged * 100 // len(apple) if apple else 0,
         status=status,
         tempo={"min": min(tempos), "max": max(tempos)} if tempos else None,
-        keys=sorted({r.key for r in results if r.key}),
-        genres=sorted({r.genre for r in results if r.genre}),
-        categories=sorted({r.category for r in results if r.category}),
+        keys=_clean(r.key for r in results),
+        genres=_clean(r.genre for r in results),
+        categories=_clean(r.category for r in results),
         one_shots=sum(1 for r in results if r.one_shot),
         with_transients=sum(1 for r in results if r.transients),
         wav=sum(1 for r in results if r.kind == "wav"),
