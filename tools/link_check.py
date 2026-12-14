@@ -12,7 +12,7 @@ import urllib.robotparser
 from collections.abc import Iterable
 from dataclasses import dataclass
 from typing import Literal
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 USER_AGENT = "free-apple-loops-linkcheck/1.0 (+https://github.com/joelio/free-apple-loops)"
 
@@ -42,34 +42,27 @@ class _Throttle:
         self._last[host] = time.monotonic()
 
 
-def _request(url: str, method: str, timeout: float) -> int:
-    """Return the final HTTP status; raise OSError-family errors on failure."""
-    req = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT})  # noqa: S310
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Never follow redirects inside urllib; check_links follows them itself."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+_OPENER = urllib.request.build_opener(_NoRedirect)
+MAX_HOPS = 5
+
+
+def _request(url: str, method: str, timeout: float) -> tuple[int, str | None]:
+    """Return (status, Location header); raise OSError-family errors on failure."""
+    req = urllib.request.Request(  # noqa: S310
+        url, method=method, headers={"User-Agent": USER_AGENT}
+    )
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310
-            return resp.status
+        with _OPENER.open(req, timeout=timeout) as resp:
+            return resp.status, resp.headers.get("Location")
     except urllib.error.HTTPError as err:
-        return err.code
-
-
-def _robots_for(origin: str, throttle: _Throttle, host: str, timeout: float):
-    parser = urllib.robotparser.RobotFileParser()
-    throttle.wait(host)
-    req = urllib.request.Request(origin + "/robots.txt", headers={"User-Agent": USER_AGENT})  # noqa: S310
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310
-            parser.parse(resp.read(512 * 1024).decode("utf-8", "replace").splitlines())
-    except (OSError, ValueError):
-        return None  # missing or unreachable robots.txt: allowed
-    return parser
-
-
-def _classify(status: int) -> tuple[Outcome, str]:
-    if 200 <= status < 400:
-        return "ok", str(status)
-    if status in (403, 429):
-        return "blocked", str(status)
-    return "dead", str(status)
+        return err.code, err.headers.get("Location") if err.headers else None
 
 
 def _describe(err: BaseException) -> str:
@@ -77,50 +70,102 @@ def _describe(err: BaseException) -> str:
     return "timeout" if "timed out" in text else (text or type(err).__name__)
 
 
-def _check_one(url: str, throttle: _Throttle, timeout: float) -> LinkResult:
-    host = urlsplit(url).netloc
-    status: int | None = None
-    detail = "error"
-    for _attempt in range(2):  # one retry on timeout or connection error
+class _Checker:
+    def __init__(self, delay: float, timeout: float) -> None:
+        self.throttle = _Throttle(delay)
+        self.timeout = timeout
+        self.robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+
+    def _robots_for(self, parts) -> urllib.robotparser.RobotFileParser | None:
+        origin = f"{parts.scheme}://{parts.netloc}"
+        if origin in self.robots:
+            return self.robots[origin]
+        parser: urllib.robotparser.RobotFileParser | None = urllib.robotparser.RobotFileParser()
+        self.throttle.wait(parts.netloc)
+        req = urllib.request.Request(  # noqa: S310
+            origin + "/robots.txt", headers={"User-Agent": USER_AGENT}
+        )
         try:
-            throttle.wait(host)
-            status = _request(url, "HEAD", timeout)
-            if status in (405, 501):
-                throttle.wait(host)
-                status = _request(url, "GET", timeout)
-            break
-        except (OSError, ValueError) as err:
-            detail = _describe(err)
-            status = None
-    if status is None:
-        return LinkResult(url, "dead", detail)
-    outcome, detail = _classify(status)
-    return LinkResult(url, outcome, detail)
+            with _OPENER.open(req, timeout=self.timeout) as resp:
+                text = resp.read(512 * 1024).decode("utf-8", "replace")
+            parser.parse(text.splitlines())
+        except urllib.error.HTTPError as err:
+            if err.code >= 500:
+                parser.disallow_all = True  # RFC 9309: server error means do not crawl
+            else:
+                parser = None  # 3xx/4xx: allowed
+        except (OSError, ValueError):
+            parser = None  # unreachable: allowed
+        self.robots[origin] = parser
+        return parser
+
+    def _fetch(self, url: str, host: str) -> tuple[int | None, str | None, str]:
+        """HEAD (GET on 405/501), retrying once on error or 5xx."""
+        status: int | None = None
+        location: str | None = None
+        detail = "error"
+        for _attempt in range(2):
+            try:
+                self.throttle.wait(host)
+                status, location = _request(url, "HEAD", self.timeout)
+                if status in (405, 501):
+                    self.throttle.wait(host)
+                    status, location = _request(url, "GET", self.timeout)
+            except (OSError, ValueError) as err:
+                detail = _describe(err)
+                status = None
+                continue
+            if status < 500:
+                break
+        return status, location, detail
+
+    def check(self, url: str) -> LinkResult:
+        current = url
+        visited = {current}
+        for hop in range(MAX_HOPS + 1):
+            parts = urlsplit(current)
+            if parts.scheme not in ("http", "https") or not parts.netloc:
+                return LinkResult(url, "dead", "unsupported URL")
+            parser = self._robots_for(parts)
+            if parser is not None and not parser.can_fetch(USER_AGENT, current):
+                return LinkResult(url, "robots", "disallowed by robots.txt")
+            status, location, detail = self._fetch(current, parts.netloc)
+            if status is None:
+                return LinkResult(url, "dead", detail)
+            if 300 <= status < 400 and location:
+                if hop == MAX_HOPS:
+                    return LinkResult(url, "dead", "too many redirects")
+                current = urljoin(current, location)
+                if current in visited:
+                    return LinkResult(url, "dead", "redirect loop")
+                visited.add(current)
+                continue
+            if 300 <= status < 400:
+                return LinkResult(url, "dead", f"{status} without Location")
+            outcome, detail = _classify(status)
+            return LinkResult(url, outcome, detail)
+        return LinkResult(url, "dead", "too many redirects")
+
+
+def _classify(status: int) -> tuple[Outcome, str]:
+    if 200 <= status < 300:
+        return "ok", str(status)
+    if status in (403, 429):
+        return "blocked", str(status)
+    return "dead", str(status)
 
 
 def check_links(
     urls: Iterable[str], *, delay: float = 3.0, timeout: float = 20.0
 ) -> list[LinkResult]:
-    throttle = _Throttle(delay)
-    robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+    checker = _Checker(delay, timeout)
     results: list[LinkResult] = []
     seen: set[str] = set()
     for url in urls:
         if url in seen:
             continue
         seen.add(url)
-        parts = urlsplit(url)
-        if parts.scheme not in ("http", "https") or not parts.netloc:
-            results.append(LinkResult(url, "dead", "unsupported URL"))
-            continue
-        origin = f"{parts.scheme}://{parts.netloc}"
-        if origin not in robots:
-            robots[origin] = _robots_for(origin, throttle, parts.netloc, timeout)
-        parser = robots[origin]
-        if parser is not None and not parser.can_fetch(USER_AGENT, url):
-            results.append(LinkResult(url, "robots", "disallowed by robots.txt"))
-            continue
-        results.append(_check_one(url, throttle, timeout))
+        results.append(checker.check(url))
     return results
 
 
@@ -161,9 +206,14 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--timeout", type=float, default=20.0)
     args = ap.parse_args(argv)
 
-    with open(args.data, encoding="utf-8") as fh:
-        packs = json.load(fh).get("packs", [])
-    results = check_links((p["url"] for p in packs), delay=args.delay, timeout=args.timeout)
+    try:
+        with open(args.data, encoding="utf-8") as fh:
+            packs = json.load(fh)["packs"]
+        urls = [p["url"] for p in packs]
+    except (OSError, json.JSONDecodeError, KeyError, TypeError) as err:
+        print(f"link_check: cannot read {args.data}: {err!r}", file=sys.stderr)
+        return 2
+    results = check_links(urls, delay=args.delay, timeout=args.timeout)
     with open(args.out, "w", encoding="utf-8") as fh:
         fh.write(render_report(results, packs))
     return 1 if any(r.outcome == "dead" for r in results) else 0
