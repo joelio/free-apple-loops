@@ -6,6 +6,7 @@ import math
 import struct
 
 CAF_META_UUID = bytes.fromhex("29819273b5bf4aefb78d62d1ef90bb2c")
+CAF_TRANSIENTS_UUID = bytes.fromhex("0352811b9d5d42e1882d6af61a6b330c")
 
 
 def _ext80(x: float) -> bytes:
@@ -70,12 +71,25 @@ def caf(
     meta: dict[str, str] | None = None,
     data_size_minus_one=False,
     pakt_valid_frames: int | None = None,
+    aac=False,
+    transients=False,
+    extra_chunks: list[tuple[bytes, int, bytes]] = (),
 ) -> bytes:
+    """extra_chunks are (type, declared_size, body) written before data, size as given."""
+
     def ch(t: bytes, body: bytes) -> bytes:
         return t + struct.pack(">q", len(body)) + body
 
     out = b"caff" + struct.pack(">HH", 1, 0)
-    out += ch(b"desc", struct.pack(">d4sIIIII", rate, b"lpcm", 0, 2, 1, 1, 16))
+    if aac:
+        desc = struct.pack(">d4sIIIII", rate, b"aac ", 0, 0, 1024, 2, 0)
+    else:
+        desc = struct.pack(">d4sIIIII", rate, b"lpcm", 0, 2, 1, 1, 16)
+    out += ch(b"desc", desc)
+    for t, size, body in extra_chunks:
+        out += t + struct.pack(">q", size) + body
+    if transients:
+        out += ch(b"uuid", CAF_TRANSIENTS_UUID + struct.pack(">I", 0))
     if pakt_valid_frames is not None:
         out += ch(b"pakt", struct.pack(">qqii", 0, pakt_valid_frames, 0, 0))
     if meta is not None:
