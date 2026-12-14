@@ -86,6 +86,8 @@ def _parse_aiff(data: bytes) -> FileResult:
             one_shot = b == 0
             if b > 0 and frames and rate and rate > 0:
                 tempo = b * 60 / (frames / rate)
+                if not (math.isfinite(tempo) and 1 <= tempo <= 999):
+                    tempo = None
 
     genre = category = None
     if cate is not None:

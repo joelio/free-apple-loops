@@ -188,7 +188,9 @@ def summarise(results: list[FileResult]) -> PackReport:
     else:
         status = "untagged"
     tempos = [
-        math.floor(r.tempo + 0.5) for r in results if r.tempo is not None and (r.beats or 0) > 0
+        math.floor(r.tempo + 0.5)
+        for r in results
+        if r.tempo is not None and math.isfinite(r.tempo) and (r.beats or 0) > 0
     ]
     return PackReport(
         files_scanned=len(results),

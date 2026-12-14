@@ -177,3 +177,9 @@ def test_caf_meta_not_nul_terminated_does_not_crash():
 def test_caf_huge_beat_count_does_not_crash():
     r = parse_caf(caf(meta={"beat count": "9" * 400}))
     assert isinstance(r, FileResult)
+
+
+@pytest.mark.parametrize("rate", [1e308, 1e300, 1e-300, 1e-10])
+def test_caf_absurd_rate_gives_no_tempo(rate):
+    r = parse_caf(caf(rate=rate, frames=1, meta=FULL))
+    assert r.tagged and r.tempo is None

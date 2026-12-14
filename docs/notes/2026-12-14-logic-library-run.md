@@ -144,7 +144,7 @@ Apple CAFs found them to be overwhelmingly non-loop material:
 - category `Sound Effect` (619 library-wide), `Vocals` (117), `Texture/Atmosphere` (43) and
   `Mixed` (200)
 - genre `Sound_Effects` or `Other Genre`
-- examples such as "Warp Speed Effect", "Noise Riser Effect" and "Hindi Number"
+- file names that read as risers, sweeps and spoken-word clips rather than loops
 - about 55 Drums, Percussion or Guitars files with no beat count, probably one-shots
 
 So a pack's tagged share reflects its mix of loops and effects, not the quality of its tagging.

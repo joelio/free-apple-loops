@@ -6,7 +6,7 @@ import pytest
 from tests.builders import aiff
 from tools import check_apple_loops as cli
 
-TAGGED = aiff(basc={})
+TAGGED = aiff(frames=441000, basc={})  # 10 s, 8 beats: 48 BPM, in band
 
 
 def make_pack(root, n=2, name_fmt="l{}.aif", data=TAGGED):
@@ -121,3 +121,14 @@ def test_unwritable_report_exits_2(tmp_path, monkeypatch, capsys):
     assert cli.main([str(pack), "--write-report", "ok"]) == 2
     err = capsys.readouterr().err.strip()
     assert err and "\n" not in err
+
+
+def test_absurd_sample_rates_do_not_crash_the_run(tmp_path, capsys):
+    pack = make_pack(tmp_path / "p", n=0)
+    (pack / "good.aif").write_bytes(aiff(frames=441000, basc={"beats": 16}))
+    (pack / "huge.aif").write_bytes(aiff(frames=1, rate=1e308, basc={"beats": 8}))
+    (pack / "tiny.aif").write_bytes(aiff(frames=1, rate=1e-300, basc={"beats": 8}))
+    assert cli.main([str(pack), "--json"]) == 0
+    out = json.loads(capsys.readouterr().out)
+    assert out["apple_files"] == 3 and out["tagged"] == 3
+    assert out["tempo"] == {"min": 96, "max": 96}

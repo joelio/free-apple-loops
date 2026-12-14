@@ -230,3 +230,10 @@ def test_folder_and_zip_give_same_report(tmp_path):
         for n, d in files.items():
             zf.writestr(n, d)
     assert summarise(scan(folder)) == summarise(scan(z))
+
+
+def test_summarise_skips_non_finite_tempo():
+    good = FileResult(kind="aiff", tagged=True, beats=16, tempo=96.0)
+    bad = FileResult(kind="aiff", tagged=True, beats=16, tempo=float("inf"))
+    rep = summarise([good, bad])
+    assert rep.tagged == 2 and rep.tempo == {"min": 96, "max": 96}

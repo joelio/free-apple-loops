@@ -208,6 +208,7 @@
     .switch input::after { transition: none; }
   }
 </style>
+<noscript><style>#showing { display: none; }</style></noscript>
 </head>
 <body>
 <div class="wrap">
@@ -225,7 +226,7 @@
     <p class="strap">Free packs that really are tagged, so they follow your tempo and key in Logic.</p>
     <details>
       <summary>What counts as verified?</summary>
-      <p>We run every pack through our checker. Verified means at least 9 in 10 of its Apple Loops files carry the tags Logic reads. Not checked means we haven't downloaded it yet, so the figures are the publisher's.</p>
+      <p>We run packs through our checker when we download them. Verified means at least 9 in 10 of its Apple Loops files carry the tags Logic reads. Not checked means we haven't downloaded it yet, so the figures are the publisher's.</p>
     </details>
   </header>
 
@@ -249,19 +250,20 @@
     </section>
 
     <p class="showing" id="showing" aria-live="polite">Loading the list…</p>
+    <noscript><p class="showing">This list needs JavaScript to filter and sort.</p></noscript>
 
-    <table id="table">
+    <table id="table" role="table">
       <caption class="sr-only">Free Apple Loops packs</caption>
-      <thead>
+      <thead role="rowgroup">
         <tr>
-          <th class="c-pack" aria-sort="none"><button type="button" class="sort" data-sort="name">Pack<span class="dir" aria-hidden="true"></span></button></th>
-          <th class="c-loops" aria-sort="none"><button type="button" class="sort" data-sort="loops">Loops<span class="dir" aria-hidden="true"></span></button></th>
-          <th class="c-tempo" aria-sort="none"><button type="button" class="sort" data-sort="tempo">Tempo<span class="dir" aria-hidden="true"></span></button></th>
-          <th class="c-keys" aria-sort="none"><button type="button" class="sort" data-sort="keys">Keys<span class="dir" aria-hidden="true"></span></button></th>
-          <th class="c-status" aria-sort="none"><button type="button" class="sort" data-sort="status">Status<span class="dir" aria-hidden="true"></span></button></th>
+          <th role="columnheader" class="c-pack" aria-sort="none"><button type="button" class="sort" data-sort="name">Pack<span class="dir" aria-hidden="true"></span></button></th>
+          <th role="columnheader" class="c-loops" aria-sort="none"><button type="button" class="sort" data-sort="loops">Loops<span class="dir" aria-hidden="true"></span></button></th>
+          <th role="columnheader" class="c-tempo" aria-sort="none"><button type="button" class="sort" data-sort="tempo">Tempo<span class="dir" aria-hidden="true"></span></button></th>
+          <th role="columnheader" class="c-keys" aria-sort="none"><button type="button" class="sort" data-sort="keys">Keys<span class="dir" aria-hidden="true"></span></button></th>
+          <th role="columnheader" class="c-status" aria-sort="none"><button type="button" class="sort" data-sort="status">Status<span class="dir" aria-hidden="true"></span></button></th>
         </tr>
       </thead>
-      <tbody id="rows"></tbody>
+      <tbody id="rows" role="rowgroup"></tbody>
     </table>
 
     <div class="empty" id="empty" hidden>
@@ -278,23 +280,24 @@
 </div>
 
 <script type="module">
-import {
-  allGenres,
-  defaultState,
-  filterPacks,
-  keyLabel,
-  NOTES,
-  parseState,
-  sortPacks,
-  stateToSearch,
-  tempoBar,
-} from "./site/filters.js";
+let allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, NOTES, parseState,
+  sortPacks, stateToSearch, tempoBar;
+let loaded = false;
+try {
+  ({
+    allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, NOTES, parseState,
+    sortPacks, stateToSearch, tempoBar,
+  } = await import("./site/filters.js"));
+  loaded = true;
+} catch {
+  // Shown by fail() once the helpers below exist.
+}
 
 const $ = (id) => document.getElementById(id);
 const DASH = "—";
 
 let packs = [];
-let state = defaultState();
+let state = loaded ? defaultState() : null;
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -385,10 +388,21 @@ function row(p) {
   }
 
   // Keys
-  const keys = Array.isArray(p.keys) && p.keys.length
-    ? p.keys.map(keyLabel).join(" ")
-    : DASH;
-  tr.append(cell("c-keys", el("span", "unit sr-only", "Keys: "), keys));
+  const cellKids = [el("span", "unit sr-only", "Keys: ")];
+  if (Array.isArray(p.keys) && p.keys.length) {
+    p.keys.forEach((k, i) => {
+      if (i) cellKids.push(" ");
+      const item = el("span", "keyitem");
+      item.title = keyFullLabel(k);
+      const short = el("span", "", keyLabel(k));
+      short.setAttribute("aria-hidden", "true");
+      item.append(short, el("span", "sr-only", keyFullLabel(k)));
+      cellKids.push(item);
+    });
+  } else {
+    cellKids.push(DASH);
+  }
+  tr.append(cell("c-keys", ...cellKids));
 
   // Status
   tr.append(cell("c-status", statusBadge(p)));
@@ -528,16 +542,21 @@ async function main() {
     syncControls();
     render();
   } catch {
-    $("table").hidden = true;
-    $("clear").hidden = true;
-    $("showing").textContent = "";
-    $("emptyText").textContent = "Couldn't load the list. Try reloading the page.";
-    $("emptyText").setAttribute("role", "alert");
-    $("empty").hidden = false;
+    fail();
   }
 }
 
-main();
+function fail() {
+  $("table").hidden = true;
+  $("clear").hidden = true;
+  $("showing").textContent = "";
+  $("emptyText").textContent = "Couldn't load the list. Try reloading the page.";
+  $("emptyText").setAttribute("role", "alert");
+  $("empty").hidden = false;
+}
+
+if (loaded) main();
+else fail();
 </script>
 </body>
 </html>

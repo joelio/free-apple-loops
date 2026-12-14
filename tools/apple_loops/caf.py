@@ -125,6 +125,8 @@ def _parse_caf(data: bytes) -> FileResult:
                 if den_s.strip().isdigit() and int(den_s) in _DENOMINATORS:
                     den = int(den_s)
                 tempo = b * 240 / den / (frames / rate)
+                if not (math.isfinite(tempo) and 1 <= tempo <= 999):
+                    tempo = None
 
     return FileResult(
         kind="caf",
