@@ -1,0 +1,63 @@
+{
+  "acid_wav": 0,
+  "apple_files": 182,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Guitars",
+    "Keyboards",
+    "Percussion",
+    "Vocals"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 182,
+  "genres": [
+    "Funk",
+    "Hip Hop",
+    "Hip Hop/RnB",
+    "Jazz",
+    "Other Genre"
+  ],
+  "keys": [
+    "A",
+    "A major",
+    "A minor",
+    "A#",
+    "A# major",
+    "A# minor",
+    "B major",
+    "B minor",
+    "C major",
+    "C minor",
+    "C#",
+    "C# major",
+    "C# minor",
+    "D major",
+    "D minor",
+    "D# minor",
+    "E",
+    "E major",
+    "E minor",
+    "F minor",
+    "F# major",
+    "F# minor",
+    "G major",
+    "G minor",
+    "G# major",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 182,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 173,
+    "min": 70
+  },
+  "wav": 0,
+  "with_transients": 182
+}

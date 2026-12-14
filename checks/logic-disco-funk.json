@@ -1,0 +1,54 @@
+{
+  "acid_wav": 0,
+  "apple_files": 298,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Guitars",
+    "Horn/Wind",
+    "Keyboards",
+    "Percussion",
+    "Sound Effect",
+    "Vocals"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 298,
+  "genres": [
+    "Funk"
+  ],
+  "keys": [
+    "A",
+    "A minor",
+    "B",
+    "B major",
+    "B minor",
+    "C",
+    "C minor",
+    "D",
+    "D minor",
+    "D#",
+    "D# minor",
+    "E",
+    "E minor",
+    "F",
+    "F major",
+    "F minor",
+    "F#",
+    "G",
+    "G minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 298,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 125,
+    "min": 77
+  },
+  "wav": 0,
+  "with_transients": 298
+}

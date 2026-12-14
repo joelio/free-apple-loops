@@ -1,0 +1,61 @@
+{
+  "acid_wav": 0,
+  "apple_files": 2621,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Guitars",
+    "Horn/Wind",
+    "Keyboards",
+    "Mallets",
+    "Percussion"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 2621,
+  "genres": [
+    "Country/Folk",
+    "Jazz",
+    "Rock/Blues",
+    "Urban",
+    "World/Ethnic"
+  ],
+  "keys": [
+    "A",
+    "A major",
+    "A minor",
+    "A# major",
+    "C",
+    "C major",
+    "C minor",
+    "D",
+    "D major",
+    "D minor",
+    "E",
+    "E major",
+    "E minor",
+    "F",
+    "F major",
+    "F minor",
+    "F#",
+    "F# major",
+    "F# minor",
+    "G",
+    "G major",
+    "G minor",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 2621,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 152,
+    "min": 64
+  },
+  "wav": 0,
+  "with_transients": 2621
+}

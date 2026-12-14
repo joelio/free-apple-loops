@@ -1,0 +1,44 @@
+{
+  "acid_wav": 0,
+  "apple_files": 94,
+  "categories": [
+    "Sound Effect",
+    "Strings"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 94,
+  "genres": [
+    "Orchestral"
+  ],
+  "keys": [
+    "A minor",
+    "A# minor",
+    "C major",
+    "C minor",
+    "D major",
+    "D minor",
+    "D# minor",
+    "E major",
+    "E minor",
+    "F major",
+    "F minor",
+    "F# major",
+    "G major",
+    "G minor",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 94,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 150,
+    "min": 76
+  },
+  "wav": 0,
+  "with_transients": 94
+}

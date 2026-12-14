@@ -1,0 +1,27 @@
+{
+  "acid_wav": 0,
+  "apple_files": 250,
+  "categories": [
+    "Drums"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 250,
+  "genres": [
+    "Electronic/Dance"
+  ],
+  "keys": [],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 250,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 154,
+    "min": 60
+  },
+  "wav": 0,
+  "with_transients": 250
+}

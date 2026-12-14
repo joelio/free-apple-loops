@@ -1,0 +1,52 @@
+{
+  "acid_wav": 0,
+  "apple_files": 278,
+  "categories": [
+    "Bass",
+    "Brass",
+    "Drums",
+    "Guitars",
+    "Horn/Wind",
+    "Keyboards",
+    "Mallets",
+    "Other Instrument",
+    "Percussion",
+    "Sound Effect",
+    "Strings",
+    "Vocals"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 278,
+  "genres": [
+    "Electronic Pop"
+  ],
+  "keys": [
+    "A# minor",
+    "B",
+    "B major",
+    "B minor",
+    "C major",
+    "C minor",
+    "C# minor",
+    "D major",
+    "D minor",
+    "D# minor",
+    "E minor",
+    "G minor",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 278,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 125,
+    "min": 106
+  },
+  "wav": 0,
+  "with_transients": 278
+}

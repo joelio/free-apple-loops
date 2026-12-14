@@ -1,0 +1,54 @@
+{
+  "acid_wav": 0,
+  "apple_files": 480,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Keyboards",
+    "Percussion",
+    "Sound Effect",
+    "Texture/Atmosphere",
+    "Vocals"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 480,
+  "genres": [
+    "Techno"
+  ],
+  "keys": [
+    "A",
+    "A major",
+    "A minor",
+    "B minor",
+    "C",
+    "C major",
+    "C minor",
+    "C#",
+    "D",
+    "D major",
+    "D minor",
+    "D#",
+    "E",
+    "E minor",
+    "F",
+    "F major",
+    "F minor",
+    "G",
+    "G major",
+    "G minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 480,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 139,
+    "min": 120
+  },
+  "wav": 0,
+  "with_transients": 480
+}

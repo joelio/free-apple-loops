@@ -1,4 +1,1858 @@
 {
-  "updated": null,
-  "packs": []
+  "updated": "2026-12-14",
+  "packs": [
+    {
+      "id": "logic-alpha-waves",
+      "name": "Alpha Waves",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 149,
+      "tempo": {
+        "min": 61,
+        "max": 120
+      },
+      "keys": [
+        "A major",
+        "A minor",
+        "A# major",
+        "A# minor",
+        "C major",
+        "C minor",
+        "C# major",
+        "D major",
+        "D minor",
+        "D# major",
+        "D# minor",
+        "E minor",
+        "F major",
+        "F minor",
+        "F# minor",
+        "G# major"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-apple-loops-for-garageband",
+      "name": "Apple Loops for GarageBand",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 1446,
+      "tempo": {
+        "min": 46,
+        "max": 170
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "C",
+        "C major",
+        "C minor",
+        "C#",
+        "C# major",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F#",
+        "F# major",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Pop",
+        "Rock",
+        "Jazz",
+        "Electronic",
+        "World",
+        "Country"
+      ],
+      "status": "verified",
+      "tagged_share": 97,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-backlight-bounce",
+      "name": "Backlight Bounce",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 354,
+      "tempo": {
+        "min": 122,
+        "max": 128
+      },
+      "keys": [
+        "A minor",
+        "B minor",
+        "C minor",
+        "D minor",
+        "D# minor",
+        "E minor",
+        "F minor",
+        "F# minor",
+        "G minor"
+      ],
+      "genres": [
+        "House"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-beat-tape",
+      "name": "Beat Tape",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 241,
+      "tempo": {
+        "min": 80,
+        "max": 94
+      },
+      "keys": [
+        "A minor",
+        "B minor",
+        "C major",
+        "C minor",
+        "C# minor",
+        "F major"
+      ],
+      "genres": [
+        "Hip hop",
+        "Lo-fi"
+      ],
+      "status": "verified",
+      "tagged_share": 98,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-blues-garage",
+      "name": "Blues Garage",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 132,
+      "tempo": {
+        "min": 70,
+        "max": 110
+      },
+      "keys": [
+        "A",
+        "A minor",
+        "A#",
+        "B",
+        "B minor",
+        "D",
+        "D major",
+        "D minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "G",
+        "G minor"
+      ],
+      "genres": [
+        "Blues",
+        "Rock"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-boys-noize",
+      "name": "Boys Noize",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 241,
+      "tempo": {
+        "min": 84,
+        "max": 143
+      },
+      "keys": [
+        "A# minor",
+        "B major",
+        "B minor",
+        "C major",
+        "C minor",
+        "C# major",
+        "C# minor",
+        "D major",
+        "D minor",
+        "D# major",
+        "D# minor",
+        "E major",
+        "E minor",
+        "F major",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G major",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "House",
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-chillwave",
+      "name": "Chillwave",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 472,
+      "tempo": {
+        "min": 80,
+        "max": 120
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "B major",
+        "B minor",
+        "C",
+        "C minor",
+        "C#",
+        "C# major",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# major",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G#",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 99,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-chinese-traditional",
+      "name": "Chinese Traditional",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 300,
+      "tempo": {
+        "min": 28,
+        "max": 260
+      },
+      "keys": [
+        "A",
+        "A minor",
+        "B",
+        "C",
+        "C#",
+        "D",
+        "D major",
+        "E",
+        "F",
+        "G",
+        "G#"
+      ],
+      "genres": [
+        "World"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-chromium-fray",
+      "name": "Chromium Fray",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 311,
+      "tempo": {
+        "min": 122,
+        "max": 128
+      },
+      "keys": [
+        "E minor",
+        "F minor",
+        "F# minor",
+        "G",
+        "G minor",
+        "G# minor"
+      ],
+      "genres": [
+        "House"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-deep-house",
+      "name": "Deep House",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 360,
+      "tempo": {
+        "min": 83,
+        "max": 138
+      },
+      "keys": [
+        "A",
+        "A minor",
+        "A# minor",
+        "C major",
+        "C minor",
+        "D minor",
+        "D# minor",
+        "E minor",
+        "F minor",
+        "G minor"
+      ],
+      "genres": [
+        "House"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-disco-funk",
+      "name": "Disco Funk",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 298,
+      "tempo": {
+        "min": 77,
+        "max": 125
+      },
+      "keys": [
+        "A",
+        "A minor",
+        "B",
+        "B major",
+        "B minor",
+        "C",
+        "C minor",
+        "D",
+        "D minor",
+        "D#",
+        "D# minor",
+        "E",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F#",
+        "G",
+        "G minor"
+      ],
+      "genres": [
+        "Disco",
+        "Funk"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-drummer",
+      "name": "Drummer",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 470,
+      "tempo": {
+        "min": 70,
+        "max": 140
+      },
+      "keys": "unknown",
+      "genres": [
+        "Pop",
+        "Rock",
+        "Hip hop",
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-dubstep",
+      "name": "Dubstep",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 743,
+      "tempo": {
+        "min": 75,
+        "max": 150
+      },
+      "keys": [
+        "A",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "C",
+        "C major",
+        "C minor",
+        "C# minor",
+        "D minor",
+        "D# minor",
+        "E",
+        "E minor",
+        "F",
+        "F minor",
+        "F#",
+        "F# minor",
+        "G",
+        "G minor",
+        "G# minor"
+      ],
+      "genres": [
+        "Dubstep"
+      ],
+      "status": "partly-tagged",
+      "tagged_share": 89,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-electro-house",
+      "name": "Electro House",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 829,
+      "tempo": {
+        "min": 120,
+        "max": 128
+      },
+      "keys": [
+        "A",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "B",
+        "B minor",
+        "C",
+        "C major",
+        "C minor",
+        "C#",
+        "C# major",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# major",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G#",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "House",
+        "Electronic"
+      ],
+      "status": "partly-tagged",
+      "tagged_share": 85,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-future-bass",
+      "name": "Future Bass",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 335,
+      "tempo": {
+        "min": 38,
+        "max": 300
+      },
+      "keys": [
+        "C minor",
+        "D minor",
+        "D#",
+        "F",
+        "F minor",
+        "G minor",
+        "G#",
+        "G# major"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-hip-hop",
+      "name": "Hip Hop",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 1473,
+      "tempo": {
+        "min": 21,
+        "max": 260
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A# minor",
+        "B major",
+        "B minor",
+        "C",
+        "C major",
+        "C minor",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# major",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "verified",
+      "tagged_share": 99,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-indie-disco",
+      "name": "Indie Disco",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 124,
+      "tempo": {
+        "min": 110,
+        "max": 130
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "B",
+        "B major",
+        "C",
+        "C major",
+        "C minor",
+        "C#",
+        "C# major",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "E",
+        "E major",
+        "F minor",
+        "F#",
+        "F# major",
+        "F# minor",
+        "G",
+        "G major",
+        "G#"
+      ],
+      "genres": [
+        "Disco",
+        "Indie"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-jam-pack-1",
+      "name": "Jam Pack 1",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 1965,
+      "tempo": {
+        "min": 37,
+        "max": 180
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "C",
+        "C major",
+        "C minor",
+        "C#",
+        "C# major",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# major",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F#",
+        "F# major",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G#",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Pop",
+        "Rock",
+        "Jazz",
+        "Electronic",
+        "Country"
+      ],
+      "status": "verified",
+      "tagged_share": 96,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-jam-pack-remix-tools",
+      "name": "Jam Pack Remix Tools",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 2230,
+      "tempo": {
+        "min": 58,
+        "max": 190
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "C",
+        "C major",
+        "C minor",
+        "C#",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# major",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F#",
+        "F# major",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G#",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-jam-pack-rhythm-section",
+      "name": "Jam Pack Rhythm Section",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 2621,
+      "tempo": {
+        "min": 64,
+        "max": 152
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A# major",
+        "C",
+        "C major",
+        "C minor",
+        "D",
+        "D major",
+        "D minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F#",
+        "F# major",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G# minor"
+      ],
+      "genres": [
+        "Rock",
+        "Jazz",
+        "Country",
+        "Funk"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-jam-pack-symphony-orchestra",
+      "name": "Jam Pack Symphony Orchestra",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 2203,
+      "tempo": {
+        "min": 50,
+        "max": 136
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "C",
+        "C major",
+        "C minor",
+        "C# major",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# major",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F major",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G major",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Orchestral",
+        "Cinematic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-jam-pack-voices",
+      "name": "Jam Pack Voices",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 1698,
+      "tempo": {
+        "min": 60,
+        "max": 186
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "C",
+        "C major",
+        "C minor",
+        "C# major",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# major",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F#",
+        "F# major",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G#",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Pop",
+        "Jazz",
+        "Orchestral"
+      ],
+      "status": "verified",
+      "tagged_share": 99,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-jam-pack-world-music",
+      "name": "Jam Pack World Music",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 3231,
+      "tempo": {
+        "min": 40,
+        "max": 180
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "C",
+        "C major",
+        "C minor",
+        "C#",
+        "C# major",
+        "C# minor",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "D# major",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G#",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "World"
+      ],
+      "status": "verified",
+      "tagged_share": 99,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-keyboard-collection",
+      "name": "Keyboard Collection",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 164,
+      "tempo": {
+        "min": 70,
+        "max": 155
+      },
+      "keys": [
+        "A major",
+        "A minor",
+        "A# major",
+        "A# minor",
+        "B minor",
+        "C major",
+        "C minor",
+        "C# major",
+        "C# minor",
+        "D minor",
+        "D# major",
+        "E major",
+        "E minor",
+        "F major",
+        "F minor",
+        "F# minor",
+        "G major",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Pop",
+        "Electronic",
+        "Funk",
+        "Hip hop"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-mark-lettieri",
+      "name": "Mark Lettieri",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 238,
+      "tempo": {
+        "min": 70,
+        "max": 130
+      },
+      "keys": [
+        "C major",
+        "D major",
+        "D# major",
+        "E major",
+        "F major",
+        "G major"
+      ],
+      "genres": [
+        "Funk"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-modern-rnb",
+      "name": "Modern RnB",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 399,
+      "tempo": {
+        "min": 60,
+        "max": 140
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "C major",
+        "C minor",
+        "C# major",
+        "C# minor",
+        "D major",
+        "D minor",
+        "D# major",
+        "D# minor",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G major",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "R&B"
+      ],
+      "status": "verified",
+      "tagged_share": 98,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-modular-rhythms",
+      "name": "Modular Rhythms",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 250,
+      "tempo": {
+        "min": 60,
+        "max": 154
+      },
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-oak-felder",
+      "name": "Oak Felder",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 469,
+      "tempo": {
+        "min": 67,
+        "max": 191
+      },
+      "keys": [
+        "A minor",
+        "B",
+        "B minor",
+        "C minor",
+        "D major",
+        "D minor",
+        "D# major",
+        "D# minor",
+        "E major",
+        "E minor",
+        "F",
+        "F# minor",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "R&B",
+        "Pop"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-oblique-structures",
+      "name": "Oblique Structures",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 480,
+      "tempo": {
+        "min": 120,
+        "max": 139
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "B minor",
+        "C",
+        "C major",
+        "C minor",
+        "C#",
+        "D",
+        "D major",
+        "D minor",
+        "D#",
+        "E",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "G",
+        "G major",
+        "G minor"
+      ],
+      "genres": [
+        "Techno"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-prismatica",
+      "name": "Prismatica",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 278,
+      "tempo": {
+        "min": 106,
+        "max": 125
+      },
+      "keys": [
+        "A# minor",
+        "B",
+        "B major",
+        "B minor",
+        "C major",
+        "C minor",
+        "C# minor",
+        "D major",
+        "D minor",
+        "D# minor",
+        "E minor",
+        "G minor",
+        "G# minor"
+      ],
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-reggaeton-pop",
+      "name": "Reggaeton Pop",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 301,
+      "tempo": {
+        "min": 45,
+        "max": 100
+      },
+      "keys": [
+        "A",
+        "A minor",
+        "A# minor",
+        "C minor",
+        "D# minor",
+        "E minor",
+        "F major",
+        "F minor",
+        "F#",
+        "F# minor",
+        "G",
+        "G major",
+        "G minor",
+        "G# minor"
+      ],
+      "genres": [
+        "Latin",
+        "Pop"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-session-player",
+      "name": "Session Player",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 604,
+      "tempo": {
+        "min": 54,
+        "max": 185
+      },
+      "keys": [
+        "A major",
+        "A minor",
+        "A# major",
+        "B major",
+        "B minor",
+        "C major",
+        "C minor",
+        "C# minor",
+        "D major",
+        "D minor",
+        "D# major",
+        "D# minor",
+        "E major",
+        "E minor",
+        "F major",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G major",
+        "G minor",
+        "G# major"
+      ],
+      "genres": [
+        "Pop",
+        "Rock",
+        "Country",
+        "Funk"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-skyline-heat",
+      "name": "Skyline Heat",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 355,
+      "tempo": {
+        "min": 70,
+        "max": 125
+      },
+      "keys": [
+        "A minor",
+        "A# minor",
+        "B minor",
+        "C",
+        "C major",
+        "C# minor",
+        "D# major",
+        "F minor",
+        "F# minor",
+        "G# minor"
+      ],
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-soulection",
+      "name": "Soulection",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 453,
+      "tempo": {
+        "min": 80,
+        "max": 163
+      },
+      "keys": [
+        "A minor",
+        "A# minor",
+        "B minor",
+        "C minor",
+        "C# minor",
+        "D minor",
+        "D# major",
+        "D# minor",
+        "E major",
+        "E minor",
+        "F minor",
+        "F# major",
+        "G minor",
+        "G# minor"
+      ],
+      "genres": [
+        "R&B"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-step-sequencer",
+      "name": "Step Sequencer",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 300,
+      "tempo": {
+        "min": 64,
+        "max": 160
+      },
+      "keys": [
+        "A major",
+        "A minor",
+        "C",
+        "C major",
+        "C minor",
+        "D major",
+        "D minor",
+        "E major",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "G minor",
+        "G# major"
+      ],
+      "genres": [
+        "Electronic",
+        "Hip hop",
+        "House",
+        "Funk"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-studio-horns",
+      "name": "Studio Horns",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 53,
+      "tempo": {
+        "min": 78,
+        "max": 146
+      },
+      "keys": [
+        "A minor",
+        "A# minor",
+        "C minor",
+        "D minor",
+        "D# major",
+        "D# minor",
+        "E major",
+        "E minor",
+        "F major",
+        "G major",
+        "G minor"
+      ],
+      "genres": [
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-studio-strings",
+      "name": "Studio Strings",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 94,
+      "tempo": {
+        "min": 76,
+        "max": 150
+      },
+      "keys": [
+        "A minor",
+        "A# minor",
+        "C major",
+        "C minor",
+        "D major",
+        "D minor",
+        "D# minor",
+        "E major",
+        "E minor",
+        "F major",
+        "F minor",
+        "F# major",
+        "G major",
+        "G minor",
+        "G# minor"
+      ],
+      "genres": [
+        "Orchestral",
+        "Cinematic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-take-a-daytrip",
+      "name": "Take A Daytrip",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 219,
+      "tempo": {
+        "min": 94,
+        "max": 180
+      },
+      "keys": [
+        "A minor",
+        "A# minor",
+        "C minor",
+        "D minor",
+        "E minor",
+        "F major",
+        "F minor",
+        "G minor",
+        "G# minor"
+      ],
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-tech-house",
+      "name": "Tech House",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 592,
+      "tempo": {
+        "min": 120,
+        "max": 127
+      },
+      "keys": [
+        "A minor",
+        "A#",
+        "A# minor",
+        "B",
+        "B major",
+        "B minor",
+        "C",
+        "C major",
+        "C minor",
+        "C#",
+        "C# major",
+        "C# minor",
+        "D minor",
+        "D# minor",
+        "E minor",
+        "F",
+        "F major",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G major",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "House"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-tom-misch",
+      "name": "Tom Misch",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 142,
+      "tempo": {
+        "min": 60,
+        "max": 140
+      },
+      "keys": [
+        "A minor",
+        "A# minor",
+        "B minor",
+        "C minor",
+        "C# minor",
+        "D major",
+        "D minor",
+        "D# major",
+        "E major",
+        "F# minor",
+        "G minor",
+        "G# major"
+      ],
+      "genres": [
+        "R&B",
+        "Hip hop"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-toy-box",
+      "name": "Toy Box",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 31,
+      "tempo": {
+        "min": 35,
+        "max": 102
+      },
+      "keys": [
+        "C",
+        "C major"
+      ],
+      "genres": [
+        "Sound effects"
+      ],
+      "status": "partly-tagged",
+      "tagged_share": 6,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-trakgirl",
+      "name": "TRAKGIRL",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 182,
+      "tempo": {
+        "min": 70,
+        "max": 173
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "B major",
+        "B minor",
+        "C major",
+        "C minor",
+        "C#",
+        "C# major",
+        "C# minor",
+        "D major",
+        "D minor",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G major",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-transition-effects",
+      "name": "Transition Effects",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 261,
+      "tempo": {
+        "min": 60,
+        "max": 256
+      },
+      "keys": "unknown",
+      "genres": [
+        "Sound effects",
+        "Electronic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-ultimate-808s",
+      "name": "Ultimate 808s",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 55,
+      "tempo": {
+        "min": 70,
+        "max": 145
+      },
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "Trap"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-vintage-breaks",
+      "name": "Vintage Breaks",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 100,
+      "tempo": {
+        "min": 65,
+        "max": 135
+      },
+      "keys": "unknown",
+      "genres": [
+        "Breaks"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-vision-and-verse",
+      "name": "Vision and Verse",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 486,
+      "tempo": {
+        "min": 45,
+        "max": 113
+      },
+      "keys": [
+        "A minor",
+        "A# major",
+        "A# minor",
+        "C major",
+        "C minor",
+        "C# major",
+        "D minor",
+        "D# major",
+        "D# minor",
+        "E major",
+        "E minor",
+        "F minor",
+        "F# minor",
+        "G major",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Hip hop",
+        "Cinematic"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "logic-watch-the-sound",
+      "name": "Watch the Sound",
+      "publisher": "Apple",
+      "url": "https://support.apple.com/guide/logicpro/download-additional-sound-packs-lgcp8b3abc1c/mac",
+      "licence": "Royalty-free in your own music; no redistribution as loops",
+      "email_required": false,
+      "source": "logic",
+      "loops": 316,
+      "tempo": {
+        "min": 54,
+        "max": 156
+      },
+      "keys": [
+        "A",
+        "A major",
+        "A minor",
+        "A#",
+        "A# major",
+        "A# minor",
+        "B major",
+        "C",
+        "C minor",
+        "C# minor",
+        "D minor",
+        "D# minor",
+        "E",
+        "E major",
+        "E minor",
+        "F",
+        "F minor",
+        "F# major",
+        "F# minor",
+        "G",
+        "G minor",
+        "G# major",
+        "G# minor"
+      ],
+      "genres": [
+        "Hip hop",
+        "Electronic",
+        "Pop"
+      ],
+      "status": "verified",
+      "tagged_share": 100,
+      "checked": "2026-12-14"
+    }
+  ]
 }

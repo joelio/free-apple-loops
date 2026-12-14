@@ -1,0 +1,55 @@
+{
+  "acid_wav": 0,
+  "apple_files": 124,
+  "categories": [
+    "Bass",
+    "Guitars",
+    "Keyboards"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 124,
+  "genres": [
+    "Indie"
+  ],
+  "keys": [
+    "A",
+    "A major",
+    "A minor",
+    "A#",
+    "A# major",
+    "B",
+    "B major",
+    "C",
+    "C major",
+    "C minor",
+    "C#",
+    "C# major",
+    "D",
+    "D major",
+    "D minor",
+    "D#",
+    "E",
+    "E major",
+    "F minor",
+    "F#",
+    "F# major",
+    "F# minor",
+    "G",
+    "G major",
+    "G#"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 124,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 130,
+    "min": 110
+  },
+  "wav": 0,
+  "with_transients": 124
+}

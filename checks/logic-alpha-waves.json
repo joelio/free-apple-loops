@@ -1,0 +1,46 @@
+{
+  "acid_wav": 0,
+  "apple_files": 149,
+  "categories": [
+    "Keyboards",
+    "Other Instrument",
+    "Sound Effect"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 149,
+  "genres": [
+    "Electronic/Dance"
+  ],
+  "keys": [
+    "A major",
+    "A minor",
+    "A# major",
+    "A# minor",
+    "C major",
+    "C minor",
+    "C# major",
+    "D major",
+    "D minor",
+    "D# major",
+    "D# minor",
+    "E minor",
+    "F major",
+    "F minor",
+    "F# minor",
+    "G# major"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 149,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 120,
+    "min": 61
+  },
+  "wav": 0,
+  "with_transients": 149
+}

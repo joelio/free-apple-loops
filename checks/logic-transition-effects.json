@@ -1,0 +1,30 @@
+{
+  "acid_wav": 0,
+  "apple_files": 261,
+  "categories": [
+    "Drums",
+    "Keyboards",
+    "Sound Effect",
+    "Texture/Atmosphere"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 261,
+  "genres": [
+    "Sound_Effects"
+  ],
+  "keys": [],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 261,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 256,
+    "min": 60
+  },
+  "wav": 0,
+  "with_transients": 261
+}

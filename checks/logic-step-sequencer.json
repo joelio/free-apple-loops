@@ -1,0 +1,57 @@
+{
+  "acid_wav": 0,
+  "apple_files": 300,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Guitars",
+    "Horn/Wind",
+    "Keyboards",
+    "Mallets",
+    "Percussion",
+    "Vocals"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 300,
+  "genres": [
+    "Electronic/Dance",
+    "Funk",
+    "Hip Hop",
+    "Hip Hop/RnB",
+    "House",
+    "Other Genre",
+    "Tech House",
+    "Techno",
+    "World/Ethnic"
+  ],
+  "keys": [
+    "A major",
+    "A minor",
+    "C",
+    "C major",
+    "C minor",
+    "D major",
+    "D minor",
+    "E major",
+    "E minor",
+    "F",
+    "F major",
+    "F minor",
+    "G minor",
+    "G# major"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 300,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 160,
+    "min": 64
+  },
+  "wav": 0,
+  "with_transients": 300
+}
