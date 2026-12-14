@@ -50,13 +50,11 @@ def aiff(
         parts.append(chunk(b"basc", body.ljust(84, b"\0")))
     if cate is not None:
         descs = cate.get("descriptors", [])
-        body = (
-            _field(cate.get("instrument", ""))
-            + _field(cate.get("category", ""))
-            + _field(cate.get("genre", ""))
-            + _field(cate.get("substyle", ""))
-        ).ljust(220, b"\0")
-        body += struct.pack(">I", len(descs)) + b"".join(_field(d) for d in descs)
+        body = struct.pack(">I", 1)
+        for k in ("instrument", "category", "genre", "substyle"):
+            body += _field(cate.get(k, ""))
+        body = body.ljust(220, b"\0") + struct.pack(">h", len(descs))
+        body += b"".join(_field(d) for d in descs)
         parts.append(chunk(b"cate", body))
     if trns is not None:
         parts.append(chunk(b"trns", struct.pack(">I", trns)))

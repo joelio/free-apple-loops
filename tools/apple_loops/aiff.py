@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import math
 import struct
 
 from .model import FileResult, ParseError, note_from_midi
@@ -17,6 +18,8 @@ def _ext80(b: bytes) -> float:
         v = mant * 2.0 ** (exp - 16383 - 63)
     except OverflowError:
         return 0.0
+    if not math.isfinite(v):
+        return 0.0
     return -v if se & 0x8000 else v
 
 
@@ -26,6 +29,15 @@ def _cstr(b: bytes) -> str | None:
 
 
 def parse_aiff(data: bytes) -> FileResult:
+    try:
+        return _parse_aiff(data)
+    except ParseError:
+        raise
+    except (struct.error, ZeroDivisionError, OverflowError, ValueError) as e:
+        raise ParseError(f"malformed AIFF: {e}") from e
+
+
+def _parse_aiff(data: bytes) -> FileResult:
     if len(data) < 12 or data[:4] != b"FORM" or data[8:12] not in (b"AIFF", b"AIFC"):
         raise ParseError("not an AIFF/AIFC file")
     frames: int | None = None
@@ -77,9 +89,9 @@ def parse_aiff(data: bytes) -> FileResult:
 
     genre = category = None
     if cate is not None:
-        if len(cate) >= 150:
-            category = _cstr(cate[50:100])
-            genre = _cstr(cate[100:150])
+        if len(cate) >= 154:
+            category = _cstr(cate[54:104])
+            genre = _cstr(cate[104:154])
 
     return FileResult(
         kind="aiff",
