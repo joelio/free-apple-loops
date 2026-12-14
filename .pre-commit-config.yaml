@@ -59,3 +59,15 @@ repos:
         additional_dependencies: [pyyaml]
         pass_filenames: false
         files: ^(loops\.yaml|checks/.*)$
+      - id: deno-test
+        name: deno test
+        entry: deno test site/
+        language: system
+        pass_filenames: false
+        files: ^site/
+      - id: deno-lint-fmt
+        name: deno lint and fmt
+        entry: sh -c 'deno lint site/ && deno fmt --check site/'
+        language: system
+        pass_filenames: false
+        files: ^site/
