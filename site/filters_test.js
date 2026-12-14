@@ -1,8 +1,9 @@
-import { assertEquals } from "jsr:@std/assert";
+import { assertEquals } from "jsr:@std/assert@1.0.19";
 import {
   allGenres,
   defaultState,
   filterPacks,
+  keyFullLabel,
   keyLabel,
   keyNote,
   parseState,
@@ -192,4 +193,10 @@ Deno.test("keyLabel formats minor, major and bare notes", () => {
   assertEquals(keyLabel("C# minor"), "C#m");
   assertEquals(keyNote("E minor"), "E");
   assertEquals(keyNote("C#"), "C#");
+});
+
+Deno.test("keyFullLabel gives the full key for screen readers and hover", () => {
+  assertEquals(keyFullLabel("C major"), "C major");
+  assertEquals(keyFullLabel("E minor"), "E minor");
+  assertEquals(keyFullLabel("A"), "A, scale not stated");
 });

@@ -189,3 +189,9 @@ def test_unchecked_needs_no_report(tmp_path):
     p = pack(status="unchecked")
     del p["tagged_share"]
     assert check_reports.problems([p], tmp_path) == []
+
+
+@pytest.mark.parametrize("tempo, ok", [(1, True), (999, True), (0, False), (1000, False)])
+def test_schema_tempo_bounds_match_parser_band(tmp_path, tempo, ok):
+    text = to_yaml(pack(tempo={"min": tempo, "max": tempo}))
+    assert (validate(tmp_path, text).returncode == 0) is ok

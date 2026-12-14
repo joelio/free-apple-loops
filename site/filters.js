@@ -101,6 +101,12 @@ export function keyLabel(key) {
   return scale === "minor" ? note + "m" : note;
 }
 
+export function keyFullLabel(key) {
+  const [note, scale] = key.split(" ");
+  if (scale === "major" || scale === "minor") return `${note} ${scale}`;
+  return `${note}, scale not stated`;
+}
+
 export function filterPacks(packs, state) {
   const q = fold(state.q.trim());
   const genres = state.genres.map((g) => g.toLowerCase());

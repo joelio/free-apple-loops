@@ -139,10 +139,16 @@ def test_hostile_rate_only_raises_parse_error_or_returns():
     good[i : i + 10] = (16383 + 63 + 1023).to_bytes(2, "big") + b"\xff" * 8
     try:
         r = parse_aiff(bytes(good))
-        assert r.tempo is None
     except ParseError:
-        pass
+        return
+    assert r.tempo is None
 
 
 def test_ext80_44100_literal():
     assert _ext80(44100.0) == bytes.fromhex("400EAC440000000000" + "00")
+
+
+@pytest.mark.parametrize("rate", [1e308, 1e300, 1e-300, 1e-10])
+def test_aiff_absurd_rate_gives_no_tempo(rate):
+    r = parse_aiff(aiff(frames=1, rate=rate, basc={"beats": 8}))
+    assert r.tagged and r.tempo is None
