@@ -38,12 +38,16 @@ export function parseState(search, knownGenres = []) {
     state.q = p.get("q") ?? "";
     const known = new Map(knownGenres.map((g) => [g.toLowerCase(), g]));
     const seen = new Set();
-    for (const g of (p.get("g") ?? "").split(",")) {
+    const add = (g) => {
       const hit = known.get(g.trim().toLowerCase());
       if (hit && !seen.has(hit)) {
         seen.add(hit);
         state.genres.push(hit);
       }
+    };
+    for (const g of p.getAll("g")) {
+      if (known.has(g.trim().toLowerCase())) add(g);
+      else g.split(",").forEach(add); // old URLs joined genres with commas
     }
     state.noEmail = p.get("noemail") === "1";
     state.verified = p.get("verified") === "1";
@@ -63,7 +67,7 @@ export function stateToSearch(state) {
   const d = defaultState();
   const p = new URLSearchParams();
   if (state.q !== d.q) p.set("q", state.q);
-  if (state.genres.length) p.set("g", state.genres.join(","));
+  for (const g of state.genres) p.append("g", g);
   if (state.noEmail) p.set("noemail", "1");
   if (state.verified) p.set("verified", "1");
   if (state.logic) p.set("logic", "1");

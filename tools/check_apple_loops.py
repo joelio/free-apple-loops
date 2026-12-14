@@ -114,7 +114,12 @@ def main(argv: list[str] | None = None) -> int:
         if not path.is_dir():
             print(f"error: {path} is not a folder", file=sys.stderr)
             return 2
-        _each(path)
+        try:
+            _each(path)
+        except OSError as e:
+            msg = " ".join(str(e).split()) or type(e).__name__
+            print(f"error: cannot list {path}: {msg}", file=sys.stderr)
+            return 2
         return 0
     if not _is_pack(path):
         print(f"error: {path} does not exist or is not a folder or .zip", file=sys.stderr)

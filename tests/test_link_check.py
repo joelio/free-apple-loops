@@ -14,7 +14,12 @@ class _Handler(BaseHTTPRequestHandler):
         ua = self.headers.get("User-Agent")
         self.server.seen.append((self.command, self.path, ua))
         path = self.path
-        if path == "/robots.txt":
+        redirect = getattr(self.server, "robots_redirect", None)
+        if path == "/robots.txt" and redirect:
+            body, status = b"", 301
+        elif path == "/rules.txt":
+            body, status = b"User-agent: *\nDisallow: /private\n", 200
+        elif path == "/robots.txt":
             body = b"User-agent: *\nDisallow: /private\n"
             status = getattr(self.server, "robots_status", 200)
         elif path in ("/ok", "/private"):
@@ -45,6 +50,8 @@ class _Handler(BaseHTTPRequestHandler):
             self.send_header("Location", "/gone")
         elif path == "/loop":
             self.send_header("Location", "/loop")
+        elif path == "/robots.txt" and redirect:
+            self.send_header("Location", redirect)
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         if not head:
@@ -224,3 +231,57 @@ def test_bad_data_file_exits_2(tmp_path, capsys):
     assert link_check.main(["--data", str(bad), "--out", str(out)]) == 2
     bad.write_text('{"packs": [{"name": "x"}]}')
     assert link_check.main(["--data", str(bad), "--out", str(out)]) == 2
+
+
+@pytest.fixture
+def raw_server():
+    """A server that answers every request with a non-HTTP line."""
+    import socket
+
+    sock = socket.socket()
+    sock.bind(("127.0.0.1", 0))
+    sock.listen(8)
+    sock.settimeout(0.05)
+    stop = threading.Event()
+
+    def run():
+        while not stop.is_set():
+            try:
+                conn, _ = sock.accept()
+            except OSError:
+                continue
+            try:
+                conn.settimeout(1)
+                conn.recv(4096)
+                conn.sendall(b"NOTHTTP\r\n\r\n")
+            except OSError:
+                pass
+            finally:
+                conn.close()
+
+    t = threading.Thread(target=run, daemon=True)
+    t.start()
+    yield f"http://127.0.0.1:{sock.getsockname()[1]}"
+    stop.set()
+    t.join()
+    sock.close()
+
+
+def test_bad_http_response_is_dead_and_run_continues(raw_server, server):
+    results = check_links([f"{raw_server}/x", f"{server.base}/ok"], delay=0, timeout=2)
+    assert results[0].outcome == "dead"
+    assert results[0].detail == "bad HTTP response"
+    assert results[1].outcome == "ok"
+
+
+def test_robots_redirect_is_followed_and_applied_to_original_origin(server):
+    server.robots_redirect = "/rules.txt"
+    results = check_links([f"{server.base}/private"], delay=0)
+    assert results[0].outcome == "robots"
+    assert not [s for s in server.seen if s[1] == "/private"]
+    assert [s[1] for s in server.seen] == ["/robots.txt", "/rules.txt"]
+
+
+def test_robots_redirect_loop_is_treated_as_unreachable(server):
+    server.robots_redirect = "/robots.txt"
+    assert check_links([f"{server.base}/private"], delay=0)[0].outcome == "ok"

@@ -146,6 +146,16 @@ def test_schema_rejects_bad_key_and_extra_field(tmp_path):
     assert validate(tmp_path, to_yaml(pack(extra=1))).returncode != 0
 
 
+def test_schema_rejects_padded_genre(tmp_path):
+    assert validate(tmp_path, to_yaml(pack(genres=[" House "]))).returncode != 0
+    assert validate(tmp_path, to_yaml(pack(genres=["Soul, Funk"]))).returncode == 0
+
+
+@pytest.mark.parametrize("key", ["E# major", "B#", "Cb", "Fb minor"])
+def test_schema_rejects_unemitted_key_spellings(tmp_path, key):
+    assert validate(tmp_path, to_yaml(pack(keys=[key]))).returncode != 0
+
+
 def test_verified_without_report_is_a_problem(tmp_path):
     probs = check_reports.problems([pack()], tmp_path)
     assert any("sample-co-dusty-keys-vol-1" in p for p in probs)

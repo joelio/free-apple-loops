@@ -105,8 +105,9 @@ def _parse_caf(data: bytes) -> FileResult:
     beats = tempo = key = genre = category = None
     one_shot = False
     if meta is not None:
+        beat_text = meta.get("beat count", "")
         try:
-            b = int(meta.get("beat count", ""))
+            b = int(beat_text) if beat_text.isascii() else -1
         except ValueError:
             b = -1
         if 0 <= b <= _MAX_BEATS:
@@ -122,8 +123,12 @@ def _parse_caf(data: bytes) -> FileResult:
             if b > 0 and frames and rate:
                 den = 4
                 _num, _, den_s = meta.get("time signature", "").partition("/")
-                if den_s.strip().isdigit() and int(den_s) in _DENOMINATORS:
-                    den = int(den_s)
+                try:
+                    parsed_den = int(den_s) if den_s.isascii() else 0
+                except ValueError:
+                    parsed_den = 0
+                if parsed_den in _DENOMINATORS:
+                    den = parsed_den
                 tempo = b * 240 / den / (frames / rate)
                 if not (math.isfinite(tempo) and 1 <= tempo <= 999):
                     tempo = None

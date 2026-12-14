@@ -132,3 +132,16 @@ def test_absurd_sample_rates_do_not_crash_the_run(tmp_path, capsys):
     out = json.loads(capsys.readouterr().out)
     assert out["apple_files"] == 3 and out["tagged"] == 3
     assert out["tempo"] == {"min": 96, "max": 96}
+
+
+def test_each_on_unlistable_directory_exits_2(tmp_path, monkeypatch, capsys):
+    root = tmp_path / "root"
+    root.mkdir()
+
+    def boom(self):
+        raise PermissionError(13, "Permission denied")
+
+    monkeypatch.setattr(type(root), "iterdir", boom)
+    assert cli.main([str(root), "--each"]) == 2
+    err = capsys.readouterr().err
+    assert err.count("\n") == 1 and "error" in err

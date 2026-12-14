@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import sys
 import time
@@ -81,23 +82,40 @@ class _Checker:
         if origin in self.robots:
             return self.robots[origin]
         parser: urllib.robotparser.RobotFileParser | None = urllib.robotparser.RobotFileParser()
-        self.throttle.wait(parts.netloc)
-        req = urllib.request.Request(  # noqa: S310
-            origin + "/robots.txt", headers={"User-Agent": USER_AGENT}
-        )
         try:
-            with _OPENER.open(req, timeout=self.timeout) as resp:
-                text = resp.read(512 * 1024).decode("utf-8", "replace")
+            text = self._fetch_robots(origin + "/robots.txt")
             parser.parse(text.splitlines())
         except urllib.error.HTTPError as err:
             if err.code >= 500:
                 parser.disallow_all = True  # RFC 9309: server error means do not crawl
             else:
                 parser = None  # 3xx/4xx: allowed
-        except (OSError, ValueError):
-            parser = None  # unreachable: allowed
+        except (OSError, ValueError, http.client.HTTPException):
+            parser = None  # unreachable, or too many redirects: allowed
         self.robots[origin] = parser
         return parser
+
+    def _fetch_robots(self, url: str) -> str:
+        """GET robots.txt, following a bounded, throttled http(s) redirect chain."""
+        visited = {url}
+        for _hop in range(MAX_HOPS + 1):
+            parts = urlsplit(url)
+            if parts.scheme not in ("http", "https") or not parts.netloc:
+                raise ValueError("unsupported robots.txt redirect")
+            self.throttle.wait(parts.netloc)
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})  # noqa: S310
+            try:
+                with _OPENER.open(req, timeout=self.timeout) as resp:
+                    return resp.read(512 * 1024).decode("utf-8", "replace")
+            except urllib.error.HTTPError as err:
+                location = err.headers.get("Location") if err.headers else None
+                if not (300 <= err.code < 400 and location):
+                    raise
+                url = urljoin(url, location)
+                if url in visited:
+                    raise ValueError("robots.txt redirect loop") from err
+                visited.add(url)
+        raise ValueError("too many robots.txt redirects")
 
     def _fetch(self, url: str, host: str) -> tuple[int | None, str | None, str]:
         """HEAD (GET on 405/501), retrying once on error or 5xx."""
@@ -111,6 +129,10 @@ class _Checker:
                 if status in (405, 501):
                     self.throttle.wait(host)
                     status, location = _request(url, "GET", self.timeout)
+            except http.client.HTTPException:
+                detail = "bad HTTP response"
+                status = None
+                continue
             except (OSError, ValueError) as err:
                 detail = _describe(err)
                 status = None
