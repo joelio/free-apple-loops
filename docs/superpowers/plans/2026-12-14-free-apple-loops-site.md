@@ -754,7 +754,7 @@ CONTRIBUTING.md README.md
   - Steps: SHA-pinned checkout and setup-python, then run `python3 -m tools.link_check --data loops.json --out report.md`.
   - Then a `gh` step using `GH_TOKEN: ${{ github.token }}`. It finds the open issue labelled `link-check` and titled "Dead links":
     - if the check exited 1, it creates or edits that issue with the report as the body (creating the label if it's missing)
-    - if the check exited 0 and the issue is open, it closes it with a comment "All links OK on &lt;date&gt;"
+    - if the check exited 0 and the issue is open, it closes it with a comment "All links OK on today's date (YYYY-MM-DD)"
   - The workflow itself never commits.
 
 - [ ] **Step 5: Run the tests and the gate**
