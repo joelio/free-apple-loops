@@ -16,11 +16,19 @@ class _Handler(BaseHTTPRequestHandler):
         path = self.path
         if path == "/robots.txt":
             body = b"User-agent: *\nDisallow: /private\n"
-            status = 200
+            status = getattr(self.server, "robots_status", 200)
         elif path in ("/ok", "/private"):
             body, status = b"hi", 200
         elif path == "/gone":
             body, status = b"", 404
+        elif path == "/redir":
+            body, status = b"", 302
+        elif path == "/redir404":
+            body, status = b"", 302
+        elif path == "/loop":
+            body, status = b"", 302
+        elif path == "/flaky":
+            body, status = b"", 500
         elif path == "/blocked":
             body, status = b"", 403
         elif path == "/nohead":
@@ -31,6 +39,12 @@ class _Handler(BaseHTTPRequestHandler):
         else:
             body, status = b"", 404
         self.send_response(status)
+        if path == "/redir":
+            self.send_header("Location", "/ok")
+        elif path == "/redir404":
+            self.send_header("Location", "/gone")
+        elif path == "/loop":
+            self.send_header("Location", "/loop")
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         if not head:
@@ -163,3 +177,50 @@ def test_report_escapes_table_cells():
     packs = [{"name": "Bad|Name\nline", "url": "https://x.example/a"}]
     report = render_report(results, packs)
     assert "Bad\\|Name line" in report
+
+
+def test_redirect_is_followed_and_throttled(server):
+    start = time.monotonic()
+    results = check_links([f"{server.base}/redir"], delay=0.2)
+    assert results[0].outcome == "ok"
+    assert time.monotonic() - start >= 0.4  # robots, /redir, /ok each take a slot
+    assert [s[1] for s in server.seen] == ["/robots.txt", "/redir", "/ok"]
+
+
+def test_redirect_to_404_is_dead(server):
+    results = check_links([f"{server.base}/redir404"], delay=0)
+    assert (results[0].outcome, results[0].detail) == ("dead", "404")
+
+
+def test_redirect_loop_is_dead(server):
+    results = check_links([f"{server.base}/loop"], delay=0)
+    assert (results[0].outcome, results[0].detail) == ("dead", "redirect loop")
+
+
+def test_5xx_is_retried_once_then_dead(server):
+    results = check_links([f"{server.base}/flaky"], delay=0)
+    assert (results[0].outcome, results[0].detail) == ("dead", "500")
+    assert len([s for s in server.seen if s[1] == "/flaky"]) == 2
+
+
+def test_robots_5xx_disallows(server):
+    server.robots_status = 503
+    results = check_links([f"{server.base}/ok"], delay=0)
+    assert results[0].outcome == "robots"
+    assert not [s for s in server.seen if s[1] == "/ok"]
+
+
+def test_robots_404_allows(server):
+    server.robots_status = 404
+    assert check_links([f"{server.base}/private"], delay=0)[0].outcome == "ok"
+
+
+def test_bad_data_file_exits_2(tmp_path, capsys):
+    out = tmp_path / "r.md"
+    assert link_check.main(["--data", str(tmp_path / "nope.json"), "--out", str(out)]) == 2
+    assert "link_check" in capsys.readouterr().err
+    bad = tmp_path / "bad.json"
+    bad.write_text("{not json")
+    assert link_check.main(["--data", str(bad), "--out", str(out)]) == 2
+    bad.write_text('{"packs": [{"name": "x"}]}')
+    assert link_check.main(["--data", str(bad), "--out", str(out)]) == 2
