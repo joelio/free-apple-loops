@@ -237,3 +237,25 @@ def test_summarise_skips_non_finite_tempo():
     bad = FileResult(kind="aiff", tagged=True, beats=16, tempo=float("inf"))
     rep = summarise([good, bad])
     assert rep.tagged == 2 and rep.tempo == {"min": 96, "max": 96}
+
+
+def test_folder_read_is_bounded_even_if_file_grows_after_stat(monkeypatch, tmp_path):
+    folder = make_folder(tmp_path, {"big.aif": TAGGED})
+    real_stat = Path.stat
+
+    class Small:
+        def __init__(self, real):
+            self._real = real
+            self.st_size = 1
+
+        def __getattr__(self, name):
+            return getattr(self._real, name)
+
+    def lying_stat(self, *a, **k):
+        real = real_stat(self, *a, **k)
+        return Small(real) if self.name == "big.aif" else real
+
+    monkeypatch.setattr(pack, "MAX_MEMBER_BYTES", 10)
+    monkeypatch.setattr(Path, "stat", lying_stat)
+    [(name, data, err)] = list(iter_pack_files(folder))
+    assert data is None and err and "too large" in err

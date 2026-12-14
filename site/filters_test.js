@@ -52,6 +52,23 @@ Deno.test("state round-trips through the URL", () => {
   assertEquals(parseState(search, ["House", "Techno"]), state);
 });
 
+Deno.test("genres containing commas round-trip as repeated g params", () => {
+  const known = ["Soul, Funk", "House"];
+  const state = { ...defaultState(), genres: ["Soul, Funk", "House"] };
+  const search = stateToSearch(state);
+  assertEquals(search, "?g=Soul%2C+Funk&g=House");
+  assertEquals(parseState(search, known), state);
+});
+
+Deno.test("old comma-separated g URLs still parse", () => {
+  const known = ["House", "Techno", "Soul, Funk"];
+  assertEquals(parseState("?g=house,techno", known).genres, [
+    "House",
+    "Techno",
+  ]);
+  assertEquals(parseState("?g=Soul%2C+Funk", known).genres, ["Soul, Funk"]);
+});
+
 Deno.test("defaults serialise to empty string", () => {
   assertEquals(stateToSearch(defaultState()), "");
 });

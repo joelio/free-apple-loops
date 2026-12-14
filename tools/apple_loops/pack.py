@@ -64,8 +64,13 @@ def iter_pack_files(path: Path) -> Iterator[tuple[str, bytes | None, str | None]
                 size = p.stat().st_size
                 if size > MAX_MEMBER_BYTES:
                     yield name, None, _too_big(size)
+                    continue
+                with p.open("rb") as fh:
+                    data = fh.read(MAX_MEMBER_BYTES + 1)  # the file may have grown since stat
+                if len(data) > MAX_MEMBER_BYTES:
+                    yield name, None, _too_big(len(data))
                 else:
-                    yield name, p.read_bytes(), None
+                    yield name, data, None
             except OSError as e:
                 yield name, None, f"unreadable: {e.strerror or e}"
         return

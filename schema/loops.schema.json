@@ -61,7 +61,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^[A-G]#?( major| minor)?$"
+                "pattern": "^(C|C#|D|D#|E|F|F#|G|G#|A|A#|B)( major| minor)?$"
               }
             },
             { "$ref": "#/$defs/unknown" }
@@ -71,7 +71,7 @@
           "oneOf": [
             {
               "type": "array",
-              "items": { "type": "string", "minLength": 1 }
+              "items": { "type": "string", "minLength": 1, "pattern": "^\\S(.*\\S)?$" }
             },
             { "$ref": "#/$defs/unknown" }
           ]

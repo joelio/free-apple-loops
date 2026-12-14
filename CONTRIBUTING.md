@@ -57,6 +57,8 @@ python3 -m tools.check_apple_loops <folder-or-zip> --write-report <id>
 
 This prints the YAML lines to paste into the entry and writes `checks/<id>.json`. The report holds counts and ranges only, never file names or audio. Use `--json` to see the report as JSON, or `--each` to check every subfolder or zip in a folder as its own pack.
 
+Commit `checks/<id>.json` in the same commit as the `loops.yaml` and `loops.json` changes, because CI rejects a `verified` or `partly-tagged` entry without it.
+
 A pack is `verified` when at least 90% of its AIFF and CAF files are tagged. Some tagged but fewer than 90% is `partly-tagged`. A pack with no tagged files is not listed.
 
 CI rejects a `verified` or `partly-tagged` entry that has no matching report, or whose figures differ from the report.
@@ -71,9 +73,12 @@ You need Python 3.12 or newer, and Deno for the page tests.
 
 ```sh
 python3 -m venv .venv
-.venv/bin/pip install pre-commit pytest pyyaml check-jsonschema
-.venv/bin/pre-commit install
+source .venv/bin/activate
+pip install pre-commit pytest pyyaml check-jsonschema
+pre-commit install
 ```
+
+Later commands assume the virtual environment is active (`source .venv/bin/activate` in each new shell). `pyyaml` is needed by `python3 -m tools.build_json`.
 
 (`uv venv` and `uv pip install` work too.) The pre-commit hooks check the data against the schema, check that `loops.json` is up to date (they do not rewrite it, so run `python3 -m tools.build_json` yourself), check the reports, and run the tests. To run everything by hand:
 

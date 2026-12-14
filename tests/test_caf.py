@@ -183,3 +183,14 @@ def test_caf_huge_beat_count_does_not_crash():
 def test_caf_absurd_rate_gives_no_tempo(rate):
     r = parse_caf(caf(rate=rate, frames=1, meta=FULL))
     assert r.tagged and r.tempo is None
+
+
+def test_caf_unicode_digit_denominator_keeps_tags_and_default_denominator():
+    r = parse_caf(caf(frames=441000, meta={"beat count": "16", "time signature": "4/\u00b2"}))
+    assert r.tagged
+    assert r.tempo == pytest.approx(96.0)
+
+
+def test_caf_non_ascii_digit_beat_count_is_untagged_not_an_error():
+    r = parse_caf(caf(meta={"beat count": "\u0661\u0666"}))
+    assert not r.tagged
