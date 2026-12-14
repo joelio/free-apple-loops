@@ -103,10 +103,13 @@ def main(argv: list[str] | None = None) -> int:
     except SystemExit as e:
         return int(e.code or 0) if isinstance(e.code, int) else 2
 
-    if args.write_report is not None and not _ID_RE.match(args.write_report):
+    if args.write_report is not None and not _ID_RE.fullmatch(args.write_report):
         print(f"error: report ID must match {_ID_RE.pattern}", file=sys.stderr)
         return 2
     path = Path(args.path)
+    if args.each and (args.json or args.write_report is not None):
+        print("error: --each cannot be combined with --json or --write-report", file=sys.stderr)
+        return 2
     if args.each:
         if not path.is_dir():
             print(f"error: {path} is not a folder", file=sys.stderr)
@@ -126,8 +129,13 @@ def main(argv: list[str] | None = None) -> int:
     data = report.to_json()
     if args.write_report is not None:
         out = REPO_ROOT / "checks" / f"{args.write_report}.json"
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        try:
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        except OSError as e:
+            msg = " ".join(str(e).split()) or type(e).__name__
+            print(f"error: cannot write {out}: {msg}", file=sys.stderr)
+            return 2
     if args.json:
         print(json.dumps(data, indent=2, sort_keys=True))
     else:
