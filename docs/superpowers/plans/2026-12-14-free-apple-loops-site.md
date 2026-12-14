@@ -7,6 +7,7 @@
 **Architecture:** `loops.yaml` is the source of truth. A pre-commit hook turns it into `loops.json`, and one static `index.html` fetches that file and filters it in the browser. A standard-library Python checker reads Apple Loops tags from AIFF and CAF files and writes count-only reports to `checks/<id>.json`, and CI checks the entries against those reports. The page's pure logic lives in `site/filters.js`, an ES module imported by `index.html`. That way it can be tested with `deno test` with no npm. This is the one departure from "inline JS", and it's the builder's call.
 
 **Tech Stack:**
+
 - Python 3.12+: standard library for the checker and link check, PyYAML for the data tools only
 - pytest
 - Deno, for the JS tests only
@@ -93,10 +94,12 @@ CONTRIBUTING.md README.md
 ### Task 1: Scaffolding, pre-commit and CI
 
 **Files:**
+
 - Create: `pyproject.toml`, `.pre-commit-config.yaml`, `.yamllint.yaml`, `.pymarkdown.json`, `.github/workflows/ci.yml`, `tools/__init__.py`, `README.md`
 - Modify: `.gitignore`
 
 **Interfaces:**
+
 - Produces: `pre-commit run --all-files` as the single gate. Later tasks add local hooks to `.pre-commit-config.yaml`.
 
 - [ ] **Step 1: Write `pyproject.toml`**
@@ -144,6 +147,7 @@ CONTRIBUTING.md README.md
 ### Task 2: Fixture builders, the model and the AIFF parser
 
 **Files:**
+
 - Create: `tools/apple_loops/__init__.py`, `tools/apple_loops/model.py`, `tools/apple_loops/aiff.py`, `tests/builders.py`, `tests/test_aiff.py`
 - Modify: `.pre-commit-config.yaml`, adding a local `pytest` hook:
   - `language: python`
@@ -152,7 +156,9 @@ CONTRIBUTING.md README.md
   - `types: [python]`
 
 **Interfaces:**
+
 - Produces, in `model.py`:
+
   ```python
   class ParseError(Exception): ...
 
@@ -176,8 +182,10 @@ CONTRIBUTING.md README.md
   def note_from_midi(n: int) -> str | None   # None for 0 (not set); else NOTES[n % 12]
   def normalise_note(s: str) -> str | None   # "Db" -> "C#", "e" -> "E", junk -> None
   ```
+
 - Produces: `aiff.parse_aiff(data: bytes) -> FileResult`, which raises only `ParseError`.
 - Produces, in `tests/builders.py`:
+
   ```python
   def aiff(*, frames=4410, rate=44100.0, basc: dict | None = None, cate: dict | None = None,
            trns: int | None = None, aifc=False, extra_chunks: list[tuple[bytes, bytes]] = ()) -> bytes
@@ -188,9 +196,11 @@ CONTRIBUTING.md README.md
   def wav(*, acid: dict | None = None) -> bytes
   def chunk(cid: bytes, body: bytes) -> bytes   # AIFF chunk, even-padded
   ```
+
   Use the spec's layouts. COMM's sample rate is an 80-bit IEEE extended float, so write a small `_ext80(x: float) -> bytes` encoder in the builders.
 
 - [ ] **Step 1: Write the failing tests in `tests/test_aiff.py`**
+
   ```python
   def test_tagged_aiff_reads_basc():
       r = parse_aiff(aiff(frames=441000, basc=dict(beats=16, root=57)))  # 10 s, A
@@ -244,15 +254,18 @@ CONTRIBUTING.md README.md
 ### Task 3: The CAF parser
 
 **Files:**
+
 - Create: `tools/apple_loops/caf.py`, `tests/test_caf.py`
 - Modify: `tests/builders.py`, only if `caf()` needs more options
 
 **Interfaces:**
+
 - Consumes: `FileResult`, `ParseError`, `normalise_note` from Task 2.
 - Produces: `caf.parse_caf(data: bytes) -> FileResult`, which raises only `ParseError`.
 - Metadata UUID: `29819273b5bf4aefb78d62d1ef90bb2c`. Payload: u32 count, then count pairs of NUL-terminated UTF-8 key and value strings. Keys are compared case-insensitively.
 
 - [ ] **Step 1: Write the failing tests**
+
   ```python
   def test_caf_meta_gives_key_with_scale():
       r = parse_caf(caf(frames=441000, meta={"beat count": "16", "key signature": "E",
@@ -302,11 +315,14 @@ CONTRIBUTING.md README.md
 ### Task 4: WAV detection, pack scanning and the summary
 
 **Files:**
+
 - Create: `tools/apple_loops/wav.py`, `tools/apple_loops/pack.py`, `tests/test_wav.py`, `tests/test_pack.py`
 
 **Interfaces:**
+
 - Consumes: `parse_aiff`, `parse_caf`, `FileResult`.
 - Produces:
+
   ```python
   # wav.py
   def parse_wav(data: bytes) -> FileResult      # kind="wav", acid=True if an acid chunk exists; never tagged
@@ -335,6 +351,7 @@ CONTRIBUTING.md README.md
   ```
 
 - [ ] **Step 1: Write the failing tests**
+
   ```python
   def test_wav_with_acid_is_flagged_not_tagged():
   def test_plain_wav_not_acid():
@@ -379,9 +396,11 @@ CONTRIBUTING.md README.md
 ### Task 5: The checker CLI and the local run over Logic's library
 
 **Files:**
+
 - Create: `tools/check_apple_loops.py`, `tests/test_cli.py`, `checks/.gitkeep`, `docs/notes/2026-12-14-logic-library-run.md`
 
 **Interfaces:**
+
 - Consumes: `scan`, `summarise`, `PackReport.to_json`.
 - Produces: `python3 -m tools.check_apple_loops PATH [--json] [--write-report ID] [--each]`, with `main(argv: list[str]) -> int`.
   - Default output is a human summary: the counts, then the share and status, then the YAML lines to paste (`loops`, `tempo`, `keys`, `status`, `tagged_share`).
@@ -391,6 +410,7 @@ CONTRIBUTING.md README.md
   - Exit codes: 0 when the run completes; 2 when PATH doesn't exist or isn't a folder or `.zip`.
 
 - [ ] **Step 1: Write the failing tests**
+
   ```python
   def test_json_output(tmp_path, capsys):              # folder of 2 tagged AIFFs -> json status "verified"
   def test_write_report_creates_checks_file(tmp_path, monkeypatch):  # monkeypatch repo root to tmp_path
@@ -446,6 +466,7 @@ CONTRIBUTING.md README.md
 ### Task 6: Data, schema, JSON build and report consistency
 
 **Files:**
+
 - Create: `schema/loops.schema.json`, `loops.yaml`, `loops.json`, `tools/build_json.py`, `tools/check_reports.py`, `tests/test_data_tools.py`
 - Modify: `.pre-commit-config.yaml`, adding:
   - a `check-jsonschema` hook on `^loops\.yaml$` with `--schemafile schema/loops.schema.json`
@@ -453,7 +474,9 @@ CONTRIBUTING.md README.md
   - local hook `check-reports`: `python3 -m tools.check_reports`, language python, pyyaml, files `^(loops\.yaml|checks/.*)$`
 
 **Interfaces:**
+
 - **Entry shape (YAML):** `loops.yaml` is `{packs: [...]}`, starting as `packs: []`. Each pack:
+
   ```yaml
   id: sample-co-dusty-keys-vol-1     # ^[a-z0-9]+(-[a-z0-9]+)*$, unique; matches checks/<id>.json
   name: Dusty Keys Vol. 1
@@ -470,6 +493,7 @@ CONTRIBUTING.md README.md
   tagged_share: 100                  # 0..100; required when status != unchecked, forbidden otherwise
   checked: 2026-12-14                # date
   ```
+
   No `additionalProperties`. The schema is JSON Schema 2020-12.
 - **JSON shape (`loops.json`):** `{"updated": "<max checked date or null>", "packs": [...]}`, with the same pack objects, dates as ISO strings, `indent=2`, `ensure_ascii=False` and a trailing newline.
 - `build_json.build(yaml_text: str) -> str` and `main(argv) -> int`. `--check` exits 1 with "loops.json is out of date; run python3 -m tools.build_json" when the file differs.
@@ -480,6 +504,7 @@ CONTRIBUTING.md README.md
   - that report's `status`, `tagged_share` and `tempo` equal the entry's, `tagged` equals `loops`, and `keys` equal the entry's
 
 - [ ] **Step 1: Write the failing tests**
+
   ```python
   def test_build_converts_dates_and_sets_updated():
   def test_build_empty_list():                         # {"updated": null, "packs": []}
@@ -491,6 +516,7 @@ CONTRIBUTING.md README.md
   def test_duplicate_ids_are_a_problem():
   def test_matching_report_passes(tmp_path):
   ```
+
   For the schema tests, add `check-jsonschema` to the pytest hook's `additional_dependencies` and call it through `subprocess`, so the tests use the same validator as pre-commit.
 
 - [ ] **Step 2: Run them and check they fail**
@@ -516,12 +542,15 @@ CONTRIBUTING.md README.md
 ### Task 7: Page logic (`site/filters.js`)
 
 **Files:**
+
 - Create: `site/filters.js`, `site/filters_test.js`
 - Modify: `.pre-commit-config.yaml`, adding local hook `deno-test`: `deno test site/`, `language: system`, files `^site/`, `pass_filenames: false`
 
 **Interfaces:**
+
 - Consumes: the pack objects from `loops.json` (Task 6).
 - Produces (ES module):
+
   ```js
   export const TEMPO_MIN = 60, TEMPO_MAX = 180;
   export const SORTS = ["status", "name", "loops", "tempo", "keys"];
@@ -538,12 +567,14 @@ CONTRIBUTING.md README.md
   export function keyLabel(key)                    // "E minor" -> "Em", "C major" -> "C", "C" -> "C"
   export function keyNote(key)                     // "E minor" -> "E"
   ```
+
   - **Search:** case-insensitive and accent-insensitive (NFD, combining marks stripped), over name and publisher.
   - **Genres:** the pack matches if any chosen genre is among its genres, compared case-insensitively.
   - **Key:** the pack matches if any `keyNote(k) === state.key`.
   - **"unknown" values:** never match a genre or key filter. When sorting, they go last in either direction.
 
 - [ ] **Step 1: Write the failing tests** (in `Deno.test`, using `assertEquals` from `jsr:@std/assert`)
+
   ```js
   "parseState ignores unknown genre, sort and key"   // ?g=nope&sort=evil&key=H -> defaultState()
   "state round-trips through the URL"
@@ -583,9 +614,11 @@ CONTRIBUTING.md README.md
 ### Task 8: The page (`index.html`, "Studio dark")
 
 **Files:**
+
 - Create: `index.html`, `tests/test_page_contrast.py`
 
 **Interfaces:**
+
 - Consumes: everything `site/filters.js` exports. The page fetches `loops.json` (same origin, relative path).
 - **Colour tokens:** CSS custom properties in `:root`:
   - `--bg`, `--surface`, `--border`, `--text`, `--muted`
@@ -643,15 +676,11 @@ CONTRIBUTING.md README.md
   Expected: all pass.
 
 - [ ] **Step 5: Check it in a browser** (use the agent-browser skill)
+
   1. Copy `index.html`, `site/` and a sample `loops.json` (8 invented packs covering verified, partly-tagged, unchecked, logic, unknown tempo and unknown genres) into a scratchpad folder. Never commit invented packs.
   2. Serve it with `python3 -m http.server`.
   3. Screenshot at 1280×800 and at 390×844.
-  4. Check these:
-     - filters change the URL, and reloading restores them
-     - a key filter and a genre filter combine
-     - sorting by tempo works
-     - Tab reaches every control with a visible focus ring
-     - the link opens a new tab
+  4. Check these: filters change the URL, and reloading restores them; a key filter and a genre filter combine; sorting by tempo works; Tab reaches every control with a visible focus ring; the link opens a new tab.
   5. Fix any problems, then rerun step 4.
 
 - [ ] **Step 6: Commit**
@@ -665,11 +694,14 @@ CONTRIBUTING.md README.md
 ### Task 9: The weekly link check
 
 **Files:**
+
 - Create: `tools/link_check.py`, `tests/test_link_check.py`, `.github/workflows/link-check.yml`
 
 **Interfaces:**
+
 - Consumes: `loops.json` (Task 6).
 - Produces:
+
   ```python
   USER_AGENT = "free-apple-loops-linkcheck/1.0 (+https://github.com/joelio/free-apple-loops)"
   @dataclass(frozen=True)
@@ -704,6 +736,7 @@ CONTRIBUTING.md README.md
   def test_delay_spaces_requests_per_host(server):   # delay=0.2, 3 urls -> elapsed >= 0.4
   def test_exit_code_and_report(tmp_path, server):   # dead -> exit 1, report names the pack
   ```
+
   The test server must be reachable over `http`. Pass the URLs straight to `check_links`; the https-only rule lives in the schema, not here.
 
 - [ ] **Step 2: Run them and check they fail**
@@ -721,7 +754,7 @@ CONTRIBUTING.md README.md
   - Steps: SHA-pinned checkout and setup-python, then run `python3 -m tools.link_check --data loops.json --out report.md`.
   - Then a `gh` step using `GH_TOKEN: ${{ github.token }}`. It finds the open issue labelled `link-check` and titled "Dead links":
     - if the check exited 1, it creates or edits that issue with the report as the body (creating the label if it's missing)
-    - if the check exited 0 and the issue is open, it closes it with a comment "All links OK on <date>"
+    - if the check exited 0 and the issue is open, it closes it with a comment "All links OK on &lt;date&gt;"
   - The workflow itself never commits.
 
 - [ ] **Step 5: Run the tests and the gate**
@@ -740,6 +773,7 @@ CONTRIBUTING.md README.md
 ### Task 10: CONTRIBUTING and the final gate
 
 **Files:**
+
 - Create: `CONTRIBUTING.md`
 - Modify: `README.md`
 

@@ -51,7 +51,7 @@ This gap is open. Free WAV packs are already well listed (MusicTech, LANDR, Fift
 
 A single `index.html` with inline CSS and JS. No libraries, no web fonts and no trackers.
 
-```
+```text
 Free Apple Loops                                    41 packs · 12 verified
 Free packs that really are tagged, so they follow your tempo and key in Logic.
 [ search packs, publishers…                                    ]

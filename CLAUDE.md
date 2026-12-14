@@ -7,6 +7,7 @@ Start here: `docs/superpowers/specs/2026-12-14-free-apple-loops-design.md`.
 Where things stand: the design is approved (2026-12-14): approach 1, a YAML data file and one static "Studio dark" page with no build step. Next: the implementation plan (superpowers:writing-plans), then seeding research. The automated sign-up design is private and kept outside the repo; never commit it.
 
 Rules:
+
 - Link only. Never host loops or mirror them.
 - Use lawful, polite research only.
 - No paid API.
