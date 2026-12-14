@@ -77,7 +77,7 @@ Night Bus Drums  ↗             32   ▕─────█───▏ 120–12
 - **Phones:** the button grid wraps onto more lines, rows stack into blocks, and the tempo bar stays.
 - **Accessibility:** works fully with a keyboard and a screen reader. Filters are real buttons and checkboxes with visible focus, and a live region announces the count of matching packs.
 - **Footer:** the date the list was last checked, how to suggest a pack (link to `CONTRIBUTING.md`), and "Not affiliated with Apple. Apple Loops and Logic Pro are trademarks of Apple Inc."
-- **Keys:** shown as the note only (e.g. "A"), until the scale values are confirmed (see Open items).
+- **Keys:** CAF files state the scale as text (`key type`: "minor"/"major", seen in Logic's own loops on 2026-12-14), so CAF keys show in full ("Em"). AIFF keys show the note only ("A") until the `basc` scale values are confirmed (see Open items).
 - British English throughout.
 
 ## The checker: `tools/check_apple_loops.py`
@@ -172,7 +172,7 @@ Designed separately and kept off the public repo (owner's decision, 2026-12-14).
 
 ## Open items
 
-- **Reference loops (parked by the owner, 2026-12-14):** the owner to make four tiny loops in Logic with "Add to Apple Loops Library": one major-key, one minor-key, one drum loop with no key, and one one-shot. These are the owner's own files, so they can be test fixtures. They settle the scale and loop-type values. Until then keys show the note only.
+- **Reference loops (parked by the owner, 2026-12-14):** the owner to make four tiny loops in Logic with "Add to Apple Loops Library": one major-key, one minor-key, one drum loop with no key, and one one-shot. These are the owner's own files, so they can be test fixtures. They settle the AIFF `basc` scale and loop-type values. Until then AIFF keys show the note only. Logic's own loops are all CAF, so they cannot settle it.
 
 ## Left to the builder
 
