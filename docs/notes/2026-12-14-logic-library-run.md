@@ -126,9 +126,10 @@ A throwaway script gathered the counts; it isn't part of the repo.
   note, so the pasted key is just `E` or `C`. That is the intended behaviour.
 - A few files carry a `key type` but no key signature (for example `neither` in
   Transition Effects). They contribute no key.
-- iLife Sound Effects is `untagged`: 418 CAFs, none with a beat count. It would not qualify.
+- iLife Sound Effects is `untagged`: 418 CAFs, none with a beat count. It is effectively a
+  sound-effects pack, so it doesn't qualify for a loops list.
 - Toy Box is `partly-tagged` at 6% (31 of 443). Electro House (85%) and Dubstep (89%) are
-  `partly-tagged` just under the 90% line.
+  `partly-tagged` just under the 90% line. Their shortfall is explained under the verdict.
 - Some tempo ranges are wide or odd (for example 21-260 in Hip Hop, 28-260 in Chinese
   Traditional, 38-300 in Future Bass). A few of Apple's own loops carry small beat counts that
   give tempos of roughly 21 to 28 BPM. That is Apple's data, not a parser bug, so the checker
@@ -136,9 +137,22 @@ A throwaway script gathered the counts; it isn't part of the repo.
 
 ## Verdict
 
-Logic's loops are not uniformly tagged: 44 of 48 packs clear the 90% line, two sit just under it,
-one is mostly untagged, and one has no tags at all. Within a tagged pack, key information is
-often missing by design (unpitched material).
+Our "tagged" rule is "Apple's metadata chunk plus a beat count". The files that fail it do carry
+Apple's metadata chunk: they lack only a `beat count` key. A read-only probe of all 1,198 such
+Apple CAFs found them to be overwhelmingly non-loop material:
+
+- category `Sound Effect` (619 library-wide), `Vocals` (117), `Texture/Atmosphere` (43) and
+  `Mixed` (200)
+- genre `Sound_Effects` or `Other Genre`
+- examples such as "Warp Speed Effect", "Noise Riser Effect" and "Hindi Number"
+- about 55 Drums, Percussion or Guitars files with no beat count, probably one-shots
+
+So a pack's tagged share reflects its mix of loops and effects, not the quality of its tagging.
+The parser is not missing any loops. The 44 packs above 90% are mostly loops; the packs below
+the line hold a larger share of effects, vocals and textures. iLife Sound Effects is effectively
+a sound-effects pack, so it doesn't qualify for a loops list.
+
+Within a pack, key information is often missing by design (unpitched material).
 
 ## What this run cannot settle
 

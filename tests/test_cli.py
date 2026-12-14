@@ -53,7 +53,7 @@ def test_write_report_creates_checks_file(tmp_path, monkeypatch, capsys):
     assert text.startswith('{\n  "acid_wav"')
 
 
-@pytest.mark.parametrize("bad", ["../evil", "Has Caps", "a--b", "-x", ""])
+@pytest.mark.parametrize("bad", ["../evil", "Has Caps", "a--b", "-x", "", "x\n"])
 def test_bad_report_id_exits_2(tmp_path, bad, monkeypatch):
     monkeypatch.setattr(cli, "REPO_ROOT", tmp_path)
     pack = make_pack(tmp_path / "p")
@@ -101,3 +101,23 @@ def test_each_survives_a_corrupt_zip(tmp_path, capsys):
     out = capsys.readouterr().out
     assert "Good" in out and "Bad" in out and "Fine" in out
     assert "error" in out.lower()
+
+
+@pytest.mark.parametrize("extra", [["--json"], ["--write-report", "ok"]])
+def test_each_rejects_json_and_write_report(tmp_path, extra, monkeypatch, capsys):
+    monkeypatch.setattr(cli, "REPO_ROOT", tmp_path / "repo")
+    make_pack(tmp_path / "root" / "A")
+    assert cli.main([str(tmp_path / "root"), "--each", *extra]) == 2
+    err = capsys.readouterr().err.strip()
+    assert err and "\n" not in err
+    assert not (tmp_path / "repo").exists()
+
+
+def test_unwritable_report_exits_2(tmp_path, monkeypatch, capsys):
+    blocker = tmp_path / "repo"
+    blocker.write_text("a file, so checks/ cannot be created under it")
+    monkeypatch.setattr(cli, "REPO_ROOT", blocker)
+    pack = make_pack(tmp_path / "p")
+    assert cli.main([str(pack), "--write-report", "ok"]) == 2
+    err = capsys.readouterr().err.strip()
+    assert err and "\n" not in err
