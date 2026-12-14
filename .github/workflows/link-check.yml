@@ -1,0 +1,47 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Check links
+        run: |
+          status=0
+          python3 -m tools.link_check --data loops.json --out report.md || status=$?
+          echo "CHECK_STATUS=${status}" >> "$GITHUB_ENV"
+          if [ "${status}" -gt 1 ]; then
+            exit "${status}"
+          fi
+      - name: Update the Dead links issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number="$(gh issue list --state open --label link-check \
+            --search 'Dead links in:title' --json number,title \
+            --jq '[.[] | select(.title == "Dead links")][0].number // empty')"
+          if [ "${CHECK_STATUS}" = "1" ]; then
+            gh label create link-check --color D93F0B \
+              --description "Weekly link check results" --force
+            if [ -n "${number}" ]; then
+              gh issue edit "${number}" --body-file report.md
+            else
+              gh issue create --title "Dead links" --label link-check \
+                --body-file report.md
+            fi
+          elif [ -n "${number}" ]; then
+            gh issue close "${number}" \
+              --comment "All links OK on $(date -u +%F)"
+          fi
