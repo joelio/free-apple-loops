@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://free-apple-loops.invalid/loops.schema.json",
+  "title": "free-apple-loops data file",
+  "type": "object",
+  "required": ["packs"],
+  "additionalProperties": false,
+  "properties": {
+    "packs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/pack" }
+    }
+  },
+  "$defs": {
+    "unknown": { "const": "unknown" },
+    "pack": {
+      "type": "object",
+      "required": [
+        "id", "name", "publisher", "url", "licence", "email_required",
+        "source", "loops", "tempo", "keys", "genres", "status", "checked"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "name": { "type": "string", "minLength": 1 },
+        "publisher": { "type": "string", "minLength": 1 },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://[^\\s]+$"
+        },
+        "licence": { "type": "string", "minLength": 1 },
+        "email_required": { "type": "boolean" },
+        "source": { "enum": ["publisher", "logic"] },
+        "loops": {
+          "oneOf": [
+            { "type": "integer", "minimum": 1 },
+            { "$ref": "#/$defs/unknown" }
+          ]
+        },
+        "tempo": {
+          "oneOf": [
+            {
+              "type": "object",
+              "required": ["min", "max"],
+              "additionalProperties": false,
+              "properties": {
+                "min": { "type": "integer", "minimum": 20, "maximum": 999 },
+                "max": { "type": "integer", "minimum": 20, "maximum": 999 }
+              }
+            },
+            { "$ref": "#/$defs/unknown" }
+          ]
+        },
+        "keys": {
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-G]#?( major| minor)?$"
+              }
+            },
+            { "$ref": "#/$defs/unknown" }
+          ]
+        },
+        "genres": {
+          "oneOf": [
+            {
+              "type": "array",
+              "items": { "type": "string", "minLength": 1 }
+            },
+            { "$ref": "#/$defs/unknown" }
+          ]
+        },
+        "status": { "enum": ["unchecked", "partly-tagged", "verified"] },
+        "tagged_share": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "checked": { "type": "string", "format": "date" }
+      },
+      "if": { "properties": { "status": { "const": "unchecked" } } },
+      "then": { "not": { "required": ["tagged_share"] } },
+      "else": { "required": ["tagged_share"] }
+    }
+  }
+}
