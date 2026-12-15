@@ -42,6 +42,7 @@ Notes on the fields:
 - `url` must start with `https://`.
 - `source` is `publisher` (the publisher's own site) or `logic` (Logic's own sound library).
 - `tempo` is `{min: 90, max: 128}` when known. `keys` is a list such as `[C major, A minor]`.
+- `kind` is optional: `pack` (the default) or `demo`. Use `kind: demo` for a free demo kit of a paid pack. The page tags it "Demo", and the "Full packs only" switch hides it.
 - `email_required` is `true` if the publisher asks for an email address before the download.
 - `checked` is the date you looked at the page.
 

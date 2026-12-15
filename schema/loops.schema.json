@@ -35,6 +35,7 @@
         "licence": { "type": "string", "minLength": 1 },
         "email_required": { "type": "boolean" },
         "source": { "enum": ["publisher", "logic"] },
+        "kind": { "enum": ["pack", "demo"] },
         "loops": {
           "oneOf": [
             { "type": "integer", "minimum": 1 },

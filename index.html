@@ -164,6 +164,12 @@
     color: var(--muted); border: 1px dashed var(--border); border-radius: 4px; padding: 0 6px;
   }
 
+  .tag-demo {
+    display: inline-block; margin-left: 8px; font-size: 12px; font-weight: 500;
+    color: var(--accent-text); border: 1px solid var(--accent-text); border-radius: 4px;
+    padding: 0 6px; white-space: nowrap; vertical-align: 1px;
+  }
+
   .empty { padding: 28px 8px; color: var(--muted); border-bottom: 1px solid var(--rule); }
   .empty p { margin: 0 0 10px; }
   .empty button {
@@ -226,7 +232,7 @@
     <p class="strap">Free packs that really are tagged, so they follow your tempo and key in Logic.</p>
     <details>
       <summary>What counts as verified?</summary>
-      <p>We run packs through our checker when we download them. Verified means at least 9 in 10 of its Apple Loops files carry the tags Logic reads. Not checked means we haven't downloaded it yet, so the figures are the publisher's.</p>
+      <p>We run packs through our checker when we download them. Verified means at least 9 in 10 of its Apple Loops files carry the tags Logic reads. Not checked means we haven't downloaded it yet, so the figures are the publisher's. Demo kits are free tasters of paid packs.</p>
     </details>
   </header>
 
@@ -243,6 +249,7 @@
         <label class="switch"><input type="checkbox" id="noEmail"> No email needed</label>
         <label class="switch"><input type="checkbox" id="verified"> Verified only</label>
         <label class="switch"><input type="checkbox" id="logic"> Built into Logic</label>
+        <label class="switch"><input type="checkbox" id="fullOnly"> Full packs only</label>
         <label class="key" for="key">Key
           <select id="key"><option value="">Any key</option></select>
         </label>
@@ -359,7 +366,10 @@ function row(p) {
   const who = p.source === "logic" ? "Built into Logic" : p.publisher;
   const pub = el("div", "pub",
     `${who} · ${p.licence} · ${p.email_required ? "email needed" : "no email"}`);
-  tr.append(cell("c-pack", link, pub));
+  const nameLine = el("div");
+  nameLine.append(link);
+  if (p.kind === "demo") nameLine.append(el("span", "tag-demo", "Demo"));
+  tr.append(cell("c-pack", nameLine, pub));
 
   // Loops
   const known = typeof p.loops === "number";
@@ -412,7 +422,7 @@ function row(p) {
 function hasFilters() {
   const d = defaultState();
   return state.q.trim() !== d.q || state.genres.length > 0 || state.noEmail ||
-    state.verified || state.logic || state.key !== d.key;
+    state.verified || state.logic || state.fullOnly || state.key !== d.key;
 }
 
 function render() {
@@ -450,6 +460,7 @@ function syncControls() {
   $("noEmail").checked = state.noEmail;
   $("verified").checked = state.verified;
   $("logic").checked = state.logic;
+  $("fullOnly").checked = state.fullOnly;
   $("key").value = state.key;
 }
 
@@ -493,7 +504,7 @@ function buildControls(genres) {
     update();
   });
 
-  for (const id of ["noEmail", "verified", "logic"]) {
+  for (const id of ["noEmail", "verified", "logic", "fullOnly"]) {
     $(id).addEventListener("change", (e) => {
       state[id] = e.target.checked;
       update();

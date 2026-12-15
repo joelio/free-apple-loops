@@ -44,6 +44,7 @@ Deno.test("state round-trips through the URL", () => {
     noEmail: true,
     verified: true,
     logic: true,
+    fullOnly: true,
     key: "E",
     sort: "tempo",
     dir: "desc",
@@ -125,6 +126,25 @@ Deno.test("toggle filters", () => {
   assertEquals(f({ noEmail: true }), ["b"]);
   assertEquals(f({ verified: true }), ["a"]);
   assertEquals(f({ logic: true }), ["b"]);
+});
+
+Deno.test("fullOnly hides demo kits and keeps packs with no kind", () => {
+  const packs = [
+    pack({ name: "a" }),
+    pack({ name: "b", kind: "pack" }),
+    pack({ name: "c", kind: "demo" }),
+  ];
+  const f = (o) =>
+    filterPacks(packs, { ...defaultState(), ...o }).map((p) => p.name);
+  assertEquals(f({}), ["a", "b", "c"]);
+  assertEquals(f({ fullOnly: true }), ["a", "b"]);
+});
+
+Deno.test("fullOnly is full=1 in the URL and off by default", () => {
+  assertEquals(defaultState().fullOnly, false);
+  assertEquals(stateToSearch({ ...defaultState(), fullOnly: true }), "?full=1");
+  assertEquals(parseState("?full=1").fullOnly, true);
+  assertEquals(parseState("?full=0").fullOnly, false);
 });
 
 Deno.test("allGenres is sorted and unique case-insensitively", () => {

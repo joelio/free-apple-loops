@@ -205,3 +205,18 @@ def test_unchecked_needs_no_report(tmp_path):
 def test_schema_tempo_bounds_match_parser_band(tmp_path, tempo, ok):
     text = to_yaml(pack(tempo={"min": tempo, "max": tempo}))
     assert (validate(tmp_path, text).returncode == 0) is ok
+
+
+def test_schema_accepts_kind_demo_and_pack(tmp_path):
+    for kind in ("demo", "pack"):
+        r = validate(tmp_path, to_yaml(pack(kind=kind)))
+        assert r.returncode == 0, r.stderr
+
+
+def test_schema_rejects_other_kind(tmp_path):
+    assert validate(tmp_path, to_yaml(pack(kind="other"))).returncode != 0
+
+
+def test_build_passes_kind_through():
+    out = json.loads(build_json.build(to_yaml(pack(kind="demo"))))
+    assert out["packs"][0]["kind"] == "demo"
