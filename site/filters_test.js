@@ -6,6 +6,7 @@ import {
   keyFullLabel,
   keyLabel,
   keyNote,
+  keySummary,
   parseState,
   sortPacks,
   stateToSearch,
@@ -236,4 +237,29 @@ Deno.test("keyFullLabel gives the full key for screen readers and hover", () => 
   assertEquals(keyFullLabel("C major"), "C major");
   assertEquals(keyFullLabel("E minor"), "E minor");
   assertEquals(keyFullLabel("A"), "A, scale not stated");
+});
+
+Deno.test("keySummary merges a bare note with its major key", () => {
+  const s = keySummary(["A", "A major", "A minor"], 6);
+  assertEquals(s.shown.map((k) => k.short), ["A", "Am"]);
+  assertEquals(s.shown[0].full, "A major");
+  assertEquals(s.more, 0);
+});
+
+Deno.test("keySummary caps a long list and counts the rest", () => {
+  const keys = [
+    "C",
+    "C minor",
+    "D",
+    "D minor",
+    "E",
+    "E minor",
+    "F",
+    "F minor",
+    "G",
+  ];
+  const s = keySummary(keys, 6);
+  assertEquals(s.shown.length, 6);
+  assertEquals(s.more, 3);
+  assertEquals(s.all.length, 9);
 });

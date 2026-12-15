@@ -114,6 +114,21 @@ export function keyFullLabel(key) {
   return `${note}, scale not stated`;
 }
 
+// Distinct keys as shown in a row: a bare note and its major key read the same
+// ("A"), so they merge, keeping the stated scale. At most `max` are shown.
+export function keySummary(keys, max = 6) {
+  const byShort = new Map();
+  for (const k of keys) {
+    const short = keyLabel(k);
+    const full = keyFullLabel(k);
+    const seen = byShort.get(short);
+    if (!seen) byShort.set(short, { short, full });
+    else if (seen.full.endsWith("not stated")) seen.full = full;
+  }
+  const all = [...byShort.values()];
+  return { all, shown: all.slice(0, max), more: Math.max(0, all.length - max) };
+}
+
 export function filterPacks(packs, state) {
   const q = fold(state.q.trim());
   const genres = state.genres.map((g) => g.toLowerCase());

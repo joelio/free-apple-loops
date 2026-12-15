@@ -135,6 +135,7 @@
   td { padding: 10px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
   tbody tr:hover td { background: var(--surface); }
   .c-loops, .c-tempo, .c-keys { white-space: nowrap; }
+  .keymore { color: var(--muted); }
   th.c-loops, td.c-loops { text-align: right; }
   .c-loops .sort { flex-direction: row-reverse; }
 
@@ -184,7 +185,12 @@
   @media (max-width: 640px) {
     .wrap { padding: 20px 14px 36px; }
     h1 { font-size: 21px; }
-    .genres { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+    /* one row that scrolls sideways, so the list starts on the first screen */
+    .genres {
+      display: flex; overflow-x: auto; padding-bottom: 4px;
+      scroll-snap-type: x proximity; scrollbar-width: thin;
+    }
+    .genres button { flex: 0 0 auto; overflow: visible; padding: 6px 12px; scroll-snap-align: start; }
     .key { margin-left: 0; }
 
     table, tbody, thead { display: block; }
@@ -287,12 +293,12 @@
 </div>
 
 <script type="module">
-let allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, NOTES, parseState,
+let allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, keySummary, NOTES, parseState,
   sortPacks, stateToSearch, tempoBar;
 let loaded = false;
 try {
   ({
-    allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, NOTES, parseState,
+    allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, keySummary, NOTES, parseState,
     sortPacks, stateToSearch, tempoBar,
   } = await import("./site/filters.js"));
   loaded = true;
@@ -400,15 +406,24 @@ function row(p) {
   // Keys
   const cellKids = [el("span", "unit sr-only", "Keys: ")];
   if (Array.isArray(p.keys) && p.keys.length) {
-    p.keys.forEach((k, i) => {
+    const sum = keySummary(p.keys, 6);
+    sum.shown.forEach((k, i) => {
       if (i) cellKids.push(" ");
       const item = el("span", "keyitem");
-      item.title = keyFullLabel(k);
-      const short = el("span", "", keyLabel(k));
+      item.title = k.full;
+      const short = el("span", "", k.short);
       short.setAttribute("aria-hidden", "true");
-      item.append(short, el("span", "sr-only", keyFullLabel(k)));
+      item.append(short, el("span", "sr-only", k.full));
       cellKids.push(item);
     });
+    if (sum.more) {
+      const rest = el("span", "keymore");
+      rest.title = sum.all.map((k) => k.full).join(", ");
+      const vis = el("span", "", `+${sum.more}`);
+      vis.setAttribute("aria-hidden", "true");
+      rest.append(vis, el("span", "sr-only", `and ${sum.more} more keys`));
+      cellKids.push(" ", rest);
+    }
   } else {
     cellKids.push(DASH);
   }
