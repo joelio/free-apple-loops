@@ -48,6 +48,22 @@ Notes on the fields:
 
 The full rules are in `schema/loops.schema.json`.
 
+## WAV-only packs
+
+Free packs that are plain WAV files do not qualify for the main list, but we link them in a separate "Also free" section at the bottom of the page. Add them to a top-level `wav_packs` list in `loops.yaml`, next to `packs`. Every field below is required, and `id` must be unique across both lists. There is no status, and nothing is checked for tags. Then regenerate `loops.json` as usual.
+
+```yaml
+wav_packs:
+  - id: example-wav-drums
+    name: Example WAV Drums
+    publisher: Example Audio
+    url: https://example.com/free-wav-drums
+    licence: Royalty-free, personal and commercial use
+    email_required: false
+    genres: [drums]
+    checked: 2026-12-14
+```
+
 ## Verified packs
 
 Only a maintainer marks a pack `verified`. They download the pack and run:

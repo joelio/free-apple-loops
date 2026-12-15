@@ -183,6 +183,15 @@
     color: var(--on-accent); background: var(--accent); border: 0; border-radius: 6px; padding: 6px 14px;
   }
 
+  /* WAV addendum */
+  .wav { margin: 28px 0 0; max-width: none; }
+  .wav > p { max-width: 62ch; margin: 10px 0 12px; }
+  .wav .search { max-width: 420px; }
+  .wav ul { list-style: none; margin: 8px 0 0; padding: 0; }
+  .wav li { padding: 10px 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+  .wav li:last-child { border-bottom: 0; }
+  .wav .showing { margin: 10px 0 0; }
+
   footer { margin-top: 32px; color: var(--muted); font-size: 13px; }
   footer p { margin: 4px 0; }
 
@@ -288,6 +297,15 @@
       <p id="emptyText">No packs match these filters.</p>
       <button type="button" id="clear">Clear filters</button>
     </div>
+
+    <details class="wav" id="wav" hidden>
+      <summary id="wavSummary"></summary>
+      <p>These free packs are plain WAV files, so they won't follow your tempo and key on their own. Logic can make them into Apple Loops: drag a file into the Loop Browser and choose Loop.</p>
+      <label for="wavQ" class="sr-only">Search WAV packs</label>
+      <input id="wavQ" class="search" type="search" placeholder="Search WAV packs…" autocomplete="off" spellcheck="false">
+      <p class="showing" id="wavShowing" aria-live="polite"></p>
+      <ul id="wavList"></ul>
+    </details>
   </main>
 
   <footer>
@@ -298,13 +316,13 @@
 </div>
 
 <script type="module">
-let allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, keySummary, NOTES, parseState,
-  sortPacks, stateToSearch, tempoBar;
+let allGenres, defaultState, filterPacks, filterWavPacks, keyLabel, keyFullLabel, keySummary, NOTES, parseState,
+  sortPacks, stateToSearch, tempoBar, wavLine;
 let loaded = false;
 try {
   ({
-    allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, keySummary, NOTES, parseState,
-    sortPacks, stateToSearch, tempoBar,
+    allGenres, defaultState, filterPacks, filterWavPacks, keyLabel, keyFullLabel, keySummary, NOTES,
+    parseState, sortPacks, stateToSearch, tempoBar, wavLine,
   } = await import("./site/filters.js"));
   loaded = true;
 } catch {
@@ -315,6 +333,7 @@ const $ = (id) => document.getElementById(id);
 const DASH = "—";
 
 let packs = [];
+let wavPacks = [];
 let state = loaded ? defaultState() : null;
 
 function el(tag, className, text) {
@@ -367,13 +386,7 @@ function row(p) {
   tr.setAttribute("role", "row");
 
   // Pack: link, then publisher · licence · email
-  const link = el("a", "name", p.name);
-  link.href = p.url;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  const arrow = el("span", "arrow", "↗");
-  arrow.setAttribute("aria-hidden", "true");
-  link.append(arrow, el("span", "sr-only", " (opens publisher's site)"));
+  const link = externalLink("name", p);
   const who = p.source === "logic" ? "Built into Logic" : p.publisher;
   const pub = el("div", "pub",
     `${who} · ${p.licence} · ${p.email_required ? "email needed" : "no email"}`);
@@ -450,6 +463,42 @@ function row(p) {
   // Status
   tr.append(cell("c-status", statusBadge(p)));
   return tr;
+}
+
+function externalLink(className, p) {
+  const link = el("a", className, p.name);
+  link.href = p.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  const arrow = el("span", "arrow", "↗");
+  arrow.setAttribute("aria-hidden", "true");
+  link.append(arrow, el("span", "sr-only", " (opens publisher's site)"));
+  return link;
+}
+
+function wavItem(p) {
+  const li = el("li");
+  const line = el("div");
+  line.append(externalLink("name", p));
+  li.append(line, el("div", "pub", wavLine(p)));
+  return li;
+}
+
+function renderWav() {
+  const shown = filterWavPacks(wavPacks, $("wavQ").value);
+  $("wavList").replaceChildren(...shown.map(wavItem));
+  $("wavShowing").textContent = shown.length === wavPacks.length
+    ? ""
+    : `Showing ${shown.length} of ${wavPacks.length}`;
+}
+
+function setupWav() {
+  $("wav").hidden = wavPacks.length === 0;
+  if (!wavPacks.length) return;
+  $("wavSummary").textContent =
+    `Also free: ${plural(wavPacks.length, "WAV pack")} (not Apple Loops)`;
+  $("wavQ").addEventListener("input", renderWav);
+  renderWav();
 }
 
 function hasFilters() {
@@ -572,6 +621,7 @@ async function main() {
     const data = await res.json();
     if (!data || !Array.isArray(data.packs)) throw new Error("bad data");
     packs = data.packs;
+    wavPacks = Array.isArray(data.wav_packs) ? data.wav_packs : [];
 
     const verified = packs.filter((p) => p.status === "verified").length;
     $("count").textContent = `${plural(packs.length, "pack")} · ${verified} verified`;
@@ -585,6 +635,7 @@ async function main() {
     buildControls(genres);
     syncControls();
     render();
+    setupWav();
   } catch {
     fail();
   }

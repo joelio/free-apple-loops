@@ -9,10 +9,32 @@
     "packs": {
       "type": "array",
       "items": { "$ref": "#/$defs/pack" }
+    },
+    "wav_packs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/wav_pack" }
     }
   },
   "$defs": {
     "unknown": { "const": "unknown" },
+    "wav_pack": {
+      "type": "object",
+      "required": [
+        "id", "name", "publisher", "url", "licence", "email_required",
+        "genres", "checked"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/pack/properties/id" },
+        "name": { "$ref": "#/$defs/pack/properties/name" },
+        "publisher": { "$ref": "#/$defs/pack/properties/publisher" },
+        "url": { "$ref": "#/$defs/pack/properties/url" },
+        "licence": { "$ref": "#/$defs/pack/properties/licence" },
+        "email_required": { "$ref": "#/$defs/pack/properties/email_required" },
+        "genres": { "$ref": "#/$defs/pack/properties/genres" },
+        "checked": { "$ref": "#/$defs/pack/properties/checked" }
+      }
+    },
     "pack": {
       "type": "object",
       "required": [

@@ -3,6 +3,7 @@ import {
   allGenres,
   defaultState,
   filterPacks,
+  filterWavPacks,
   keyFullLabel,
   keyLabel,
   keyNote,
@@ -11,6 +12,7 @@ import {
   sortPacks,
   stateToSearch,
   tempoBar,
+  wavLine,
 } from "./filters.js";
 
 const pack = (o) => ({
@@ -262,4 +264,43 @@ Deno.test("keySummary caps a long list and counts the rest", () => {
   assertEquals(s.shown.length, 6);
   assertEquals(s.more, 3);
   assertEquals(s.all.length, 9);
+});
+
+const wav = (o) => ({
+  publisher: "Pub",
+  licence: "Royalty-free",
+  email_required: false,
+  genres: ["Drums"],
+  ...o,
+});
+
+Deno.test("filterWavPacks matches name or publisher, ignoring accents and case", () => {
+  const list = [
+    wav({ name: "Café Drums" }),
+    wav({ name: "Other", publisher: "Beta Monkey" }),
+  ];
+  assertEquals(filterWavPacks(list, "CAFE").map((p) => p.name), ["Café Drums"]);
+  assertEquals(filterWavPacks(list, " monkey ").map((p) => p.name), ["Other"]);
+  assertEquals(filterWavPacks(list, "").length, 2);
+  assertEquals(filterWavPacks(list, "zzz"), []);
+});
+
+Deno.test("filterWavPacks sorts by name", () => {
+  const list = [wav({ name: "beta" }), wav({ name: "Alpha" })];
+  assertEquals(filterWavPacks(list, "").map((p) => p.name), ["Alpha", "beta"]);
+});
+
+Deno.test("wavLine joins publisher, licence, email and genres", () => {
+  assertEquals(
+    wavLine(wav({ genres: ["Drums", "House"] })),
+    "Pub · Royalty-free · no email · Drums, House",
+  );
+  assertEquals(
+    wavLine(wav({ email_required: true, genres: "unknown" })),
+    "Pub · Royalty-free · email needed · genres unknown",
+  );
+  assertEquals(
+    wavLine(wav({ genres: [] })),
+    "Pub · Royalty-free · no email · genres unknown",
+  );
 });
