@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "packs": [
     {
       "id": "logic-alpha-waves",
@@ -1998,6 +1998,5366 @@
       "genres": "unknown",
       "status": "unchecked",
       "checked": "2026-12-14"
+    },
+    {
+      "id": "bigfish-audio-ambient-skyline-demo",
+      "name": "Ambient Skyline",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Ambient-Skyline",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Ambient",
+        "Sound effects",
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-ambient-skyline-2-demo",
+      "name": "Ambient Skyline 2",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Ambient-Skyline-2",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Ambient",
+        "Sound effects",
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-beatage-clinton-sparks-collection-of-awesome-beats-drums-sounds-demo",
+      "name": "Beatage: Clinton Sparks Collection of Awesome Beats, Drums & Sounds",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Beatage-Clinton-Sparks-Collection-of-Awesome-Beats-Drums-Sounds",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-bollyhood-beats-demo",
+      "name": "Bollyhood Beats",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Bollyhood-Beats",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World",
+        "R&B",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-cinematic-percussion-demo",
+      "name": "Cinematic Percussion",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Cinematic-Percussion",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-cinematic-percussion-2-demo",
+      "name": "Cinematic Percussion 2",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Cinematic-Percussion-2",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-coffeehouse-organic-construction-kits-demo",
+      "name": "Coffeehouse: Organic Construction Kits",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Coffeehouse-Organic-Construction-Kits",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Pop",
+        "Rock",
+        "Indie"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-dancetronic-demo",
+      "name": "Dancetronic",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Dancetronic",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-darkness-cinematic-sound-design-demo",
+      "name": "Darkness: Cinematic Sound Design",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Darkness-Cinematic-Sound-Design",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Sound effects",
+        "Ambient",
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-detroit-soul-demo",
+      "name": "Detroit Soul",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Detroit-Soul",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Soul",
+        "R&B",
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-dubstep-impact-demo",
+      "name": "Dubstep Impact",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Dubstep-Impact",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-dubstep-killer-demo",
+      "name": "Dubstep Killer",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Dubstep-Killer",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-eclipse-ambient-guitars-demo",
+      "name": "Eclipse: Ambient Guitars",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Eclipse-Ambient-Guitars",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-epic-drums-ii-demo",
+      "name": "Epic Drums II",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Epic-Drums-II",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World",
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-g-strings-demo",
+      "name": "G-Strings",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/G-Strings",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "R&B",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-g-suite-demo",
+      "name": "G-Suite",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/G-Suite",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "R&B",
+        "Hip hop",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-guitarra-spanish-guitar-loops-demo",
+      "name": "Guitarra: Spanish Guitar Loops",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Guitarra-Spanish-Guitar-Loops",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Latin",
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-hard-rock-decade-of-distortion-demo",
+      "name": "Hard Rock: Decade of Distortion",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Hard-Rock-Decade-of-Distortion",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-highway-blues-demo",
+      "name": "Highway Blues",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Highway-Blues",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Blues",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-hook-d-dirty-pop-demo",
+      "name": "Hook'd: Dirty Pop",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Hook-d-Dirty-Pop",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Pop",
+        "R&B",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-hustle-nyc-beats-demo",
+      "name": "Hustle: NYC Beats",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Hustle-NYC-Beats",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-indie-rock-addiction-demo",
+      "name": "Indie Rock Addiction",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Indie-Rock-Addiction",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-indie-rock-collection-vol-2-demo",
+      "name": "Indie: Rock Collection Vol.2",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Indie-Rock-Collection-Vol-2",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-kings-of-the-south-vol-2-dirty-crunk-kits-demo",
+      "name": "Kings of the South Vol.2: Dirty Crunk Kits",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Kings-of-the-South-Vol-2-Dirty-Crunk-Kits",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-krunk-kingz-demo",
+      "name": "Krunk Kingz",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Krunk-Kingz",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-midnight-jazz-train-demo",
+      "name": "Midnight Jazz Train",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Midnight-Jazz-Train",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Jazz"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-nashville-sessions-demo",
+      "name": "Nashville Sessions",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Nashville-Sessions",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Country",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-nu-rock-breaks-demo",
+      "name": "Nu Rock Breaks",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Nu-Rock-Breaks",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Breaks",
+        "Hip hop",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-off-the-hook-guitars-demo",
+      "name": "Off The Hook Guitars",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Off-The-Hook-Guitars",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "R&B",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-off-the-hook-legacy-demo",
+      "name": "Off the Hook Legacy",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Off-the-Hook-Legacy",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-off-the-hook-west-coast-2-demo",
+      "name": "Off The Hook West Coast 2",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Off-The-Hook-West-Coast-2",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "R&B",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-paranormal-demo",
+      "name": "Paranormal",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Paranormal",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Ambient"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-platinum-essentials-3-demo",
+      "name": "Platinum Essentials 3",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Platinum-Essentials-3",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-plush-demo",
+      "name": "Plush",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Plush",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "R&B",
+        "Hip hop",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-pop-ukulele-and-island-sounds-demo",
+      "name": "Pop Ukulele and Island Sounds",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Pop-Ukulele-and-Island-Sounds",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Pop",
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-psychedelic-60s-demo",
+      "name": "Psychedelic 60s",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Psychedelic-60s",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-pure-rock-hits-demo",
+      "name": "Pure Rock Hits",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Pure-Rock-Hits",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-retro-cool-demo",
+      "name": "Retro Cool",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Retro-Cool",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Jazz"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-rhythms-of-arabia-demo",
+      "name": "Rhythms of Arabia",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Rhythms-of-Arabia",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-rock-cinema-demo",
+      "name": "Rock Cinema",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Rock-Cinema",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock",
+        "Cinematic",
+        "Ambient"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-score-of-india-percussion-loops-demo",
+      "name": "Score of India: Percussion Loops",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Score-of-India-Percussion-Loops",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-soul-power-demo",
+      "name": "Soul Power",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Soul-Power",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Soul",
+        "R&B",
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-studio-guitars-the-michael-ripoll-project-demo",
+      "name": "Studio Guitars: The Michael Ripoll Project",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Studio-Guitars-The-Michael-Ripoll-Project",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Pop",
+        "Country",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-suite-grooves-2-demo",
+      "name": "Suite Grooves 2",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Suite-Grooves-2",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Jazz",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-the-nu-rnb-classics-demo",
+      "name": "The Nu RnB Classics",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Nu-RnB-Classics",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "R&B",
+        "Hip hop",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-urban-guitar-collection-demo",
+      "name": "Urban Guitar Collection",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Urban-Guitar-Collection",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "R&B",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-urban-pop-sensation-demo",
+      "name": "Urban Pop Sensation",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Urban-Pop-Sensation",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Pop",
+        "Hip hop",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bigfish-audio-vintage-r-b-demo",
+      "name": "Vintage R&B",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Vintage-RnB",
+      "licence": "Free demo; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "R&B",
+        "Funk",
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "chocolate-audio-black-album-loops",
+      "name": "Audio Loops from The Black Album Drums",
+      "publisher": "Chocolate Audio",
+      "url": "https://www.chocolateaudio.com/freebies",
+      "licence": "Free to download and use; see the publisher's EULA",
+      "email_required": true,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "soundtrack-loops-free-jim-audio-pure-acid-presets",
+      "name": "Free Jim Audio Pure Acid Presets",
+      "publisher": "Soundtrack Loops",
+      "url": "https://soundtrackloops.com/shop/free-pure-acid-presets/",
+      "licence": "Royalty-free",
+      "email_required": true,
+      "source": "publisher",
+      "loops": 24,
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Breaks"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "soundtrack-loops-slow-burn-free-jim-audio-pure-acid-presets",
+      "name": "Slow Burn - Free Jim Audio Pure Acid Presets",
+      "publisher": "Soundtrack Loops",
+      "url": "https://soundtrackloops.com/shop/slow-burn-free-jim-audio-pure-acid-presets/",
+      "licence": "Royalty-free",
+      "email_required": true,
+      "source": "publisher",
+      "loops": 24,
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Breaks",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "soundtrack-loops-house-elements-guitars-120-bpm",
+      "name": "House Elements .: Guitars 120 bpm",
+      "publisher": "Soundtrack Loops",
+      "url": "https://soundtrackloops.com/shop/house-elements-house-guitars-apple-loops-acid-loops-recycle-loops/",
+      "licence": "Royalty-free",
+      "email_required": true,
+      "source": "publisher",
+      "loops": 30,
+      "tempo": {
+        "min": 120,
+        "max": 120
+      },
+      "keys": [
+        "A"
+      ],
+      "genres": [
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "lucid-samples-free-dj-music-production-samples-and-loops-demo",
+      "name": "Free Dj Music Production Samples and Loops (700 MB)",
+      "publisher": "Lucid Samples",
+      "url": "https://www.lucidsamples.com/free-sample-packs/80-free-music-production-dj-samples-loops.html",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House",
+        "Techno",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "bolder-sounds-electric-sitar-loops-120-bpm",
+      "name": "Electric Sitar Loops @ 120 bpm",
+      "publisher": "Bolder Sounds",
+      "url": "https://www.boldersounds.com/index.php?cPath=22&main_page=product_music_info&products_id=47",
+      "licence": "Free; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": {
+        "min": 120,
+        "max": 120
+      },
+      "keys": "unknown",
+      "genres": [
+        "World",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-brass-and-reeds-v1-brass-samples-demo",
+      "name": "Brass and Reeds V1 – Brass Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/brass-reeds-v1-brass-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-harp-loops-demo",
+      "name": "Orchestral Harp Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-harp-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-cinematic-rock-guitar-loops-demo",
+      "name": "Cinematic Rock Guitar Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/cinematic-rock-guitar-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-epic-dubstep-samples-demo",
+      "name": "Epic Dubstep Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/epic-dubstep-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dubstep-apocalypse-v2-demo",
+      "name": "Dubstep Apocalypse V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dubstep-loops-apocalypse-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dubstep-apocalypse-v1-demo",
+      "name": "Dubstep Apocalypse V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dubstep-samples-apocalypse-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-house-bombs-v2-demo",
+      "name": "House Bombs V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/house-loops-bombs-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-house-bombs-v1-demo",
+      "name": "House Bombs V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/house-loops-bombs-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-vintage-funk-drum-loops-demo",
+      "name": "Vintage Funk Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/vintage-funk-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Pop",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-house-music-vocal-samples-demo",
+      "name": "House Music Vocal Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/house-music-vocal-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-killa-dubstep-samples-demo",
+      "name": "Killa Dubstep Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/killa-dubstep-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-house-samples-sfx-demo",
+      "name": "House Samples SFX",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/house-samples-sfx/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-metalcore-acoustic-guitar-loops-v3-demo",
+      "name": "Metalcore Acoustic Guitar Loops V3",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/metalcore-acoustic-guitar-loops-v3/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-metalcore-acoustic-guitar-loops-v2-demo",
+      "name": "Metalcore Acoustic Guitar Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/metalcore-acoustic-guitar-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-metalcore-acoustic-guitar-loops-v1-demo",
+      "name": "Metalcore Acoustic Guitar Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/metalcore-acoustic-guitar-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-metalcore-drum-loops-v1-demo",
+      "name": "Metalcore Drum Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/metalcore-drum-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-metalcore-drum-loops-v2-demo",
+      "name": "Metalcore Drum Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/metalcore-drum-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-and-house-vocal-samples-demo",
+      "name": "Hip Hop and House Vocal Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-house-vocal-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-9-the-doctor-v2-demo",
+      "name": "Hip Hop Producer Pack 9 – The Doctor V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-samples-producer-pack-9/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-8-rnb-samples-demo",
+      "name": "Hip Hop Producer Pack 8 – RnB Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-producer-pack-8-rnb-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-7-the-doctor-demo",
+      "name": "Hip Hop Producer Pack 7 – The Doctor",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-beats-pack-7-the-doctor/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-6-rnb-loops-demo",
+      "name": "Hip Hop Producer Pack 6 – RnB Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-producer-pack-6-rnb-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-5-dirty-south-loops-demo",
+      "name": "Hip Hop Producer Pack 5 – Dirty South Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-producer-pack-5-dirty-south-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-4-demo",
+      "name": "Hip Hop Producer Pack 4",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-samples-producer-pack-4/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-3-demo",
+      "name": "Hip Hop Producer Pack 3",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-samples-producer-pack-3/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-2-demo",
+      "name": "Hip Hop Producer Pack 2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-producer-pack-2-hip-hop-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-ultra-metal-drum-loops-demo",
+      "name": "Ultra Metal Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/ultra-metal-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-trance-samples-v3-demo",
+      "name": "Trance Samples V3",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/trance-samples-v3/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Techno",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-trance-samples-v2-demo",
+      "name": "Trance Samples V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/trance-samples-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Techno",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-trance-loops-v1-demo",
+      "name": "Trance Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/trance-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Techno",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-tech-house-samples-v1-demo",
+      "name": "Tech House Samples V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/tech-house-samples-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House",
+        "Techno",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-synth-loops-anthemic-riffs-v1-demo",
+      "name": "Synth Loops – Anthemic Riffs v1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/synth-loops-anthemic-riffs/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Techno",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-phat-bass-lines-synth-loops-demo",
+      "name": "Phat Bass Lines – Synth Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/phat-bass-lines-synth-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Techno",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-synth-loops-electric-lead-lines-demo",
+      "name": "Synth Loops – Electric Lead Lines",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/synth-loops-electric-lead-lines/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "House",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-jazz-guitar-loops-demo",
+      "name": "Jazz Guitar Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/jazz-guitar-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World",
+        "Jazz"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-rock-steady-rock-drum-loops-demo",
+      "name": "Rock Steady Rock Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/rock-steady-rock-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-robot-vox-v2-vocoder-loops-demo",
+      "name": "Robot Vox V2 – Vocoder Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/robot-vox-v2-vocoder-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-robot-vox-v1-vocoder-samples-demo",
+      "name": "Robot Vox V1 – Vocoder Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/robot-vox-v1-vocoder-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-reggaeton-drum-loops-demo",
+      "name": "Reggaeton Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/reggaeton-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Latin",
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-reggae-breaks-demo",
+      "name": "Reggae Breaks",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/reggae-breaks-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-ray-luzier-pure-funk-drum-loops-v1-demo",
+      "name": "Ray Luzier – Pure Funk Drum Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/ray-luzier-pure-funk-drum-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-ragga-dubstep-samples-v2-demo",
+      "name": "Ragga Dubstep Samples V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/ragga-dubstep-samples-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic",
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-ragga-dubstep-loops-v1-demo",
+      "name": "Ragga Dubstep Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/ragga-dubstep-loops-1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic",
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-progressive-house-loops-v2-demo",
+      "name": "Progressive House Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/progressive-house-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-progressive-house-samples-v1-demo",
+      "name": "Progressive House Samples V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/progressive-house-samples-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-pop-vox-acapella-samples-demo",
+      "name": "Pop Vox – Acapella Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/pop-vox-acapella-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "Pop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-pop-producer-pack-pop-music-samples-demo",
+      "name": "Pop Producer Pack – Pop Music Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/pop-music-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Pop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-rnb-guitar-loops-hot-licks-demo",
+      "name": "RnB Guitar Loops – Hot Licks",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/rnb-guitar-loops-hot-licks/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-guitar-loops-gangsta-licks-demo",
+      "name": "Hip Hop Guitar Loops – Gangsta Licks",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-guitar-loops-gangsta-licks/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-power-ballad-rock-drum-loops-demo",
+      "name": "Power Ballad Rock Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/power-ballad-rock-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Pop",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-modern-funk-drum-loops-demo",
+      "name": "Modern Funk Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/modern-funk-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Pop",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-platinum-keys-keyboard-loops-demo",
+      "name": "Platinum Keys – Keyboard Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/platinum-keys-keyboard-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-pop-samples-demo",
+      "name": "Orchestral Pop Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-pop-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "Orchestral",
+        "Pop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-horror-v2-demo",
+      "name": "Orchestral Horror V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-horror-music-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-horror-v1-cinematic-samples-demo",
+      "name": "Orchestral Horror V1 – Cinematic Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-horror-v1-cinematic-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-hip-hop-samples-demo",
+      "name": "Orchestral Hip Hop Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-hip-hop-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-drama-v2-demo",
+      "name": "Orchestral Drama V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-loops-drama-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "House",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-drama-v1-demo",
+      "name": "Orchestral Drama V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-samples-drama-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "House",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-cuts-v2-demo",
+      "name": "Orchestral Cuts V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-loops-cuts-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "House",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-orchestral-cuts-v1-demo",
+      "name": "Orchestral Cuts V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/orchestral-samples-cuts-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "House",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-rock-and-pop-guitar-loops-demo",
+      "name": "Rock and Pop Guitar Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/rock-and-pop-guitars/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-nu-metal-guitar-loops-v2-demo",
+      "name": "Nu Metal Guitar Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/nu-metal-guitar-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-metal-guitar-loops-v1-demo",
+      "name": "Metal Guitar Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/nu-metal-guitar-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-nu-metal-bass-loops-v2-demo",
+      "name": "Nu Metal Bass Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/nu-metal-bass-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-metal-bass-guitar-loops-v1-demo",
+      "name": "Metal Bass Guitar Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/nu-metal-bass-guitar-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-rock-bass-guitar-loops-demo",
+      "name": "Rock Bass Guitar Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/rock-bass-guitar-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-funk-rock-pop-drum-loops-demo",
+      "name": "Funk Rock Pop Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/funk-rock-pop-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Pop",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-funk-guitar-loops-funkalicious-demo",
+      "name": "Funk Guitar Loops – Funkalicious",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/funk-guitar-loops-funkalicious/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-funk-bass-samples-groovaliscious-v2-demo",
+      "name": "Funk Bass Samples – Groovaliscious v2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/funk-bass-samples-groovaliscious-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-funk-bass-loops-groovaliscious-v1-demo",
+      "name": "Funk Bass Loops – Groovaliscious v1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/funk-bass-loops-groovaliscious-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-fretless-bass-samples-smooth-as-silk-v2-demo",
+      "name": "Fretless Bass Samples – Smooth As Silk v2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/fretless-bass-samples-smooth-as-silk-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-fretless-bass-loops-smooth-as-silk-v1-demo",
+      "name": "Fretless Bass Loops – Smooth As Silk v1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/fretless-bass-loops-smooth-as-silk-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-electric-guitar-multisamples-demo",
+      "name": "Electric Guitar Multisamples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/electric-guitar-multisamples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-explicit-rapper-vocal-samples-demo",
+      "name": "Explicit Rapper – Vocal Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/explicit-rapper-vocal-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-euphoria-v1-house-loops-demo",
+      "name": "Euphoria V1 – House Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/euphoria-house-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-latin-drum-loops-demo",
+      "name": "Latin Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/latin-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World",
+        "Jazz",
+        "Latin"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-jazz-drum-loops-v1-demo",
+      "name": "Jazz Drum Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/jazz-drum-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World",
+        "Jazz"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-sitar-samples-essential-ragas-demo",
+      "name": "Sitar Samples – Essential Ragas",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/sitar-samples-essential-ragas/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-mandolin-magic-demo",
+      "name": "Mandolin Magic",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/mandolin-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-violin-riffs-v1-demo",
+      "name": "Violin Riffs V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/violin-loops-riffs-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-electric-piano-samples-v1-demo",
+      "name": "Electric Piano Samples V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/electric-piano-samples-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-piano-loops-v2-demo",
+      "name": "Piano Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/piano-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-piano-loops-v1-demo",
+      "name": "Piano Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/piano-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dirty-south-wars-trap-samples-demo",
+      "name": "Dirty South Wars – Trap Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dirty-south-wars-trap-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Trap",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-human-beatbox-loops-demo",
+      "name": "Human Beatbox Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/human-beatbox-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-indian-tabla-loops-the-guru-demo",
+      "name": "Indian Tabla Loops – The Guru",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/indian-tabla-loops-the-guru/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-drum-loops-blazin-beats-demo",
+      "name": "Hip Hop Drum Loops – Blazin Beats",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-drum-loops-blazin-beats/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-house-drum-loops-club-cuts-demo",
+      "name": "House Drum Loops – Club Cuts",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/house-drum-loops-club-cuts/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hi-octane-jungle-drum-loops-demo",
+      "name": "Hi Octane – Jungle Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hi-octane-jungle-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Drum and bass"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-rnb-drum-loops-street-beats-demo",
+      "name": "RnB Drum Loops – Street Beats",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/rnb-drum-loops-street-beats/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-techno-drum-loops-detroit-rocks-demo",
+      "name": "Techno Drum Loops – Detroit Rocks",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/techno-drum-loops-detroit-rocks/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Techno"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dubstep-harp-samples-demo",
+      "name": "Dubstep Harp Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dubstep-harp-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-drum-and-bass-drum-loops-subtronic-demo",
+      "name": "Drum and Bass Drum Loops – Subtronic",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/drum-and-bass-drum-loops-subtronic/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-drum-and-bass-samples-v2-demo",
+      "name": "Drum and Bass Samples V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/drum-and-bass-samples-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-drum-and-bass-loops-v1-demo",
+      "name": "Drum and Bass Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/drum-and-bass-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dj-scratch-loops-vinyl-acrobatics-v2-demo",
+      "name": "DJ Scratch Loops – Vinyl Acrobatics V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dj-scratch-loops-vinyl-acrobatics-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dj-scratch-loops-vinyl-acrobatics-v1-demo",
+      "name": "DJ Scratch Loops – Vinyl Acrobatics V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dj-scratch-loops-vinyl-acrobatics-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-disco-strings-v2-violin-loops-demo",
+      "name": "Disco Strings V2 – Violin Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/disco-strings-v2-violin-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Disco",
+        "House",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-disco-strings-samples-v1-demo",
+      "name": "Disco Strings Samples V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/disco-strings-samples-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Disco",
+        "House",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dirty-south-loops-bombs-v2-demo",
+      "name": "Dirty South Loops – Bombs V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dirty-south-loops-bombs-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Trap",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dirty-south-samples-bombs-v1-demo",
+      "name": "Dirty South Samples – Bombs V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dirty-south-samples-bombs-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Trap",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-dhol-loops-demo",
+      "name": "Dhol Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/dhol-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-death-metal-guitar-loops-demo",
+      "name": "Death Metal Guitar Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/death-metal-guitar-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-chillout-bass-guitar-loops-subzero-demo",
+      "name": "Chillout Bass Guitar Loops – Subzero",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/chillout-bass-guitar-loops-subzero/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Chillout"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-bass-guitar-loops-def-grooves-demo",
+      "name": "Hip Hop Bass Guitar Loops – Def Grooves",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-bass-guitar-loops-def-grooves/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-jazz-bass-loops-demo",
+      "name": "Jazz Bass Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/jazz-bass-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World",
+        "Jazz"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-slap-bass-loops-demo",
+      "name": "Slap Bass Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/slap-bass-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-clarinet-multisamples-demo",
+      "name": "Clarinet Multisamples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/clarinet-multisamples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-cinematic-guitar-samples-v1-demo",
+      "name": "Cinematic Guitar Samples V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/cinematic-guitar-samples-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-cinematic-dubstep-samples-v2-demo",
+      "name": "Cinematic Dubstep Samples V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/cinematic-dubstep-samples-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-cinematic-dubstep-samples-v1-demo",
+      "name": "Cinematic Dubstep Samples V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/cinematic-dubstep-samples-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-christmas-music-loops-demo",
+      "name": "Hip Hop Christmas Music Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-christmas-music-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hardcore-christmas-music-loops-demo",
+      "name": "Hardcore Christmas Music Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hardcore-christmas-music-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-chill-factor-lounge-samples-demo",
+      "name": "Chill Factor – Lounge Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/chill-factor-lounge-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Chillout"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-cajon-percussion-loops-demo",
+      "name": "Cajon Percussion Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/cajon-percussion-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Latin"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-brass-and-reeds-v2-horn-samples-demo",
+      "name": "Brass and Reeds V2 – Horn Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/brass-and-reeds-v2-horn-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Pop",
+        "R&B",
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-bonkers-basslines-electro-house-samples-demo",
+      "name": "Bonkers Basslines – Electro House Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/bonkers-basslines-electro-house-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-bollywood-loops-v1-demo",
+      "name": "Bollywood Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/bollywood-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "World",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-blues-guitar-loops-sizzlin-hot-demo",
+      "name": "Blues Guitar Loops – Sizzlin Hot",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/blues-guitar-loops-sizzlin-hot/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Blues"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-blissed-out-chillout-loops-demo",
+      "name": "Blissed Out – Chillout Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/blissed-out-chillout-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Chillout"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-big-boss-v2-trap-samples-demo",
+      "name": "Big Boss V2 – Trap Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/big-boss-v2-trap-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "Trap"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-big-boss-v1-trap-music-loops-demo",
+      "name": "Big Boss V1 – Trap Music Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/big-boss-v1-trap-music-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "Trap"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-acoustic-guitar-multisamples-demo",
+      "name": "Acoustic Guitar Multisamples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/acoustic-guitar-multisamples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-double-bass-loops-fingers-of-fire-v1-demo",
+      "name": "Double Bass Loops – Fingers Of Fire v1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/double-bass-loops-fingers-of-fire-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-acoustic-guitar-steel-string-essentials-v1-demo",
+      "name": "Acoustic Guitar  – Steel String Essentials v1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/steel-string-essentials-v1-acoustic-guitar-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-acoustic-guitar-steel-string-essentials-v2-demo",
+      "name": "Acoustic Guitar  – Steel String Essentials v2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/acoustic-guitar-steel-string-essentials-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-celtic-harp-samples-demo",
+      "name": "Celtic Harp Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/celtic-harp-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-cinematic-harps-demo",
+      "name": "Cinematic Harps",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/cinematic-harp-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-electric-piano-samples-v2-demo",
+      "name": "Electric Piano Samples V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/electric-piano-samples-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-10-drama-hip-hop-samples-demo",
+      "name": "Hip Hop Producer Pack 10 Drama – Hip Hop Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-samples-hip-hop-producer-pack-10-drama/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-big-bad-basslines-v1-demo",
+      "name": "Big Bad Basslines V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/big-bad-basslines-v1-electro-house-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-big-bad-basslines-v2-demo",
+      "name": "Big Bad Basslines V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/big-bad-basslines-v2-electro-house-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-lush-v1-12-string-guitar-and-vocal-samples-demo",
+      "name": "Lush V1 – 12 String Guitar & Vocal Samples",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/lush-12-string-guitar-vocal-samples/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-killer-edm-loops-v2-demo",
+      "name": "Killer EDM Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/killer-edm-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-metalcore-drum-loops-v3-demo",
+      "name": "Metalcore Drum Loops V3",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/metalcore-drum-loops-v3/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-mega-metal-drum-loops-v1-demo",
+      "name": "Mega Metal Drum Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/mega-metal-drum-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-mega-metal-v2-metal-drum-loops-demo",
+      "name": "Mega Metal V2 – Metal Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/mega-metal-v2-metal-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-12-string-essentials-v1-demo",
+      "name": "12 String Essentials V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/12-string-acoustic-guitar-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-progressive-house-samples-v3-demo",
+      "name": "Progressive House Samples V3",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/progressive-house-samples-v3/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-ray-luzier-total-metal-drum-loops-v1-demo",
+      "name": "Ray Luzier – Total Metal Drum Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/ray-luzier-total-metal-drum-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal",
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-reggae-guitar-loops-demo",
+      "name": "Reggae Guitar Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/reggae-guitar-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop",
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-smokin-hot-jazz-drum-loops-demo",
+      "name": "Smokin Hot Jazz Drum Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/smokin-hot-jazz-drum-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World",
+        "Jazz"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-ska-guitars-loops-v1-demo",
+      "name": "Ska Guitars Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/ska-guitars-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Blues",
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-soul-loops-v1-demo",
+      "name": "Soul Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/soul-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-soul-loops-v2-demo",
+      "name": "Soul Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/soul-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-swedish-house-samples-v1-demo",
+      "name": "Swedish House Samples V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/swedish-house-samples-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-swedish-house-loops-v2-demo",
+      "name": "Swedish House Loops V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/swedish-house-loops-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-upright-bass-samples-v2-demo",
+      "name": "Upright Bass Samples V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/upright-bass-samples-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-upright-bass-loops-v1-demo",
+      "name": "Upright Bass Loops V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/upright-bass-loops-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-arabian-breaks-v2-demo",
+      "name": "Arabian Breaks V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/arabian-breaks-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Orchestral"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-tech-house-samples-v2-demo",
+      "name": "Tech House Samples V2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/tech-house-samples-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House",
+        "Techno",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-killer-edm-samples-v1-demo",
+      "name": "Killer EDM Samples V1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/killer-edm-samples-v1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-double-bass-loops-fingers-of-fire-v2-demo",
+      "name": "Double Bass Loops – Fingers Of Fire v2",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/double-bass-loops-fingers-of-fire-v2/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-hip-hop-producer-pack-1-demo",
+      "name": "Hip Hop Producer Pack 1",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/hip-hop-samples-producer-pack-1/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-slide-guitar-loops-bottleneck-bliss-demo",
+      "name": "Slide Guitar Loops – Bottleneck Bliss",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/slide-guitar-loops-bottleneck-bliss/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Blues"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "platinumloops-cheesy-guitar-loops-demo",
+      "name": "Cheesy Guitar Loops",
+      "publisher": "Platinumloops",
+      "url": "https://www.platinumloops.com/downloads/cheesy-guitar-loops/",
+      "licence": "Free demo after a social share; see the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-acoustic-dope-beats-hip-hop-drum-loops-demo",
+      "name": "Acoustic Dope Beats – Hip Hop Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/acoustic-hip-hop-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-acoustic-jungle-drum-loops-demo",
+      "name": "Acoustic Jungle Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/acoustic-jungle-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Drum and bass"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-blues-beats-v1-demo",
+      "name": "Blues Beats V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/blues-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Blues"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-blues-drum-samples-blues-beats-v2-demo",
+      "name": "Blues Drum Samples – Blues Beats V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/blues-drum-samples-blues-beats-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Blues"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-break-beat-drum-loops-killer-break-beats-v2-demo",
+      "name": "Break Beat Drum Loops – Killer Break Beats V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/killer-break-beat-drum-loops-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-breakbeat-drum-loops-killer-breakbeats-v1-demo",
+      "name": "Breakbeat Drum Loops – Killer Breakbeats V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/killer-breakbeat-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-breakbeat-samples-badass-breakbeats-v2-demo",
+      "name": "Breakbeat Samples – Badass Breakbeats V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/breakbeat-samples-v2-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-chillout-drum-loops-v1-demo",
+      "name": "Chillout Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/chillout-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Chillout"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-cinema-drum-loops-industrial-v1-demo",
+      "name": "Cinema Drum Loops – Industrial V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/industrial-cinema-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-cinema-drums-loops-v3-demo",
+      "name": "Cinema Drums Loops V3",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/cinema-drum-loops-v3/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-cinema-samples-industrial-cinema-drums-v2-demo",
+      "name": "Cinema Samples- Industrial Cinema Drums V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/cinema-samples-industrial-drums-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-cinematic-drum-loops-cinema-drums-v1-demo",
+      "name": "Cinematic Drum Loops – Cinema Drums V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/cinema-drums-v1-cinematic-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-cinematic-drum-samples-cinema-drums-v2-demo",
+      "name": "Cinematic Drum Samples – Cinema Drums V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/cinema-drums-v2-cinematic-drum-samples/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-disco-drum-loops-v1-demo",
+      "name": "Disco Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/disco-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Disco",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-disco-drum-loops-v2-demo",
+      "name": "Disco Drum Loops V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/disco-drum-loops-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Disco",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-disco-drum-samples-disco-drums-v3-demo",
+      "name": "Disco Drum Samples – Disco Drums V3",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/disco-drum-samples-v3/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Disco",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-drum-and-bass-drum-loops-v1-demo",
+      "name": "Drum and Bass Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/drum-and-bass-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-drum-n-bass-drum-loops-v2-demo",
+      "name": "Drum-n-Bass Drum Loops V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/drum-n-bass-drum-loops-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-odd-time-signature-drum-loops-v1-demo",
+      "name": "Odd Time Signature Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/odd-time-signature-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-soft-rock-drum-loops-demo",
+      "name": "Soft Rock Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/soft-rock-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-rock-solid-rock-drum-loops-demo",
+      "name": "Rock Solid – Rock Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/rock-solid-rock-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-rnb-drum-loops-beats-4-rhymes-v1-demo",
+      "name": "RnB Drum Loops – Beats 4 Rhymes V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/rnb-drum-loops-beats-4-rhymes-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-soul-drum-loops-retro-soul-demo",
+      "name": "Soul Drum Loops – Retro Soul",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/retro-soul-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-reggae-drum-samples-rocksteady-v2-demo",
+      "name": "Reggae Drum Samples – Rocksteady V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/rocksteady-reggae-drum-samples-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-indie-rock-drum-loops-demo",
+      "name": "Indie Rock Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/indie-rock-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-trance-drum-loops-demo",
+      "name": "Trance Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/trance-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Techno",
+        "Trance"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-ska-drum-loops-demo",
+      "name": "Ska Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/ska-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-urban-breakbeat-drum-loops-v1-demo",
+      "name": "Urban Breakbeat Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/urban-breakbeat-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-urban-breakbeat-drum-loops-v2-demo",
+      "name": "Urban Breakbeat Drum Loops V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/urban-breakbeat-drum-loops-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-soul-drum-loops-classic-soul-v2-demo",
+      "name": "Soul Drum Loops – Classic Soul V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/classic-soul-drum-loops-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-latin-drum-loops-latin-heat-v1-demo",
+      "name": "Latin Drum Loops – Latin Heat V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/latin-drum-loops-heat-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Latin"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-latin-drum-samples-latin-heat-v2-demo",
+      "name": "Latin Drum Samples – Latin Heat V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/latin-drum-samples-heat-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Latin"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-latin-percussion-loops-demo",
+      "name": "Latin Percussion Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/latin-percussion-loops-samples/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Latin"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-funky-drum-loops-daft-funk-demo",
+      "name": "Funky Drum Loops – Daft Funk",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/daft-funky-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-soul-drum-loops-classic-soul-v1-demo",
+      "name": "Soul Drum Loops – Classic Soul V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/classic-soul-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-reggae-drum-loops-jammin-reggae-v1-demo",
+      "name": "Reggae Drum Loops – Jammin Reggae V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/jammin-reggae-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-hip-hop-drum-loops-electric-dope-beats-demo",
+      "name": "Hip Hop Drum Loops – Electric Dope Beats",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/hip-hop-drum-loops-electric-dope-beats/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Hip hop",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-house-drum-loops-v1-demo",
+      "name": "House Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/house-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-kickless-house-drum-loops-v1-demo",
+      "name": "Kickless House Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/kickless-house-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-kickless-house-drum-loops-v2-demo",
+      "name": "Kickless House Drum Loops V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/kickless-house-drum-loops-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "House"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-industrial-drum-loops-beatings-v1-demo",
+      "name": "Industrial Drum Loops – Beatings V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/industrial-drum-loops-beatings-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-industrial-drum-samples-beatings-v2-demo",
+      "name": "Industrial Drum Samples Beatings V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/industrial-drum-samples-beatings-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-jazz-drum-loops-jazz-cats-v1-demo",
+      "name": "Jazz Drum Loops – Jazz Cats V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/jazz-drum-loops-jazz-cats-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Jazz"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-jazz-drum-samples-jazz-cats-v2-demo",
+      "name": "Jazz Drum Samples – Jazz Cats V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/jazz-drum-samples-jazz-cats-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Jazz"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-electro-drum-loops-demo",
+      "name": "Electro Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/electro-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-electronica-drum-loops-v1-demo",
+      "name": "Electronica Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/electronica-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-tribal-drum-loops-v2-demo",
+      "name": "Tribal Drum Loops V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/tribal-drum-loops-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-hip-hop-drum-fills-demo",
+      "name": "Hip Hop Drum Fills",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/hip-hop-drum-fills/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-dubstep-drum-loops-dubstep-breakbeats-demo",
+      "name": "Dubstep Drum Loops – Dubstep Breakbeats",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/dubstep-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Dubstep",
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-electronica-drum-samples-v2-demo",
+      "name": "Electronica Drum Samples V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/electronica-drum-samples-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-mixed-funk-drum-loops-demo",
+      "name": "Mixed Funk Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/mixed-funk-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-funky-drum-loops-old-skool-funk-demo",
+      "name": "Funky Drum Loops – Old Skool Funk",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/old-skool-funky-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-vintage-funk-drum-loops-demo",
+      "name": "Vintage Funk Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/vintage-funk-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-lounge-drum-loops-chillout-and-lounge-v2-demo",
+      "name": "Lounge Drum Loops – Chillout & Lounge V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/lounge-drum-loops-chillout-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Chillout"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-punk-drum-samples-v2-demo",
+      "name": "Punk Drum Samples V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/punk-drum-samples-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Punk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-punk-drum-loops-v1-demo",
+      "name": "Punk Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/punk-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Punk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-heavy-metal-drum-loops-retro-metal-demo",
+      "name": "Heavy Metal Drum Loops – Retro Metal",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/heavy-metal-drum-loops-retro/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-metalcore-drum-loops-v1-demo",
+      "name": "Metalcore Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/metalcore-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-metal-drum-loops-metal-stompers-v2-demo",
+      "name": "Metal Drum Loops – Metal Stompers V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/stompers-v2-metal-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-metal-drum-loops-metal-stompers-v1-demo",
+      "name": "Metal Drum Loops – Metal Stompers V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/stompers-v1-metal-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-funk-drum-fills-demo",
+      "name": "Funk Drum Fills",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/funk-drum-fills/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-modern-country-drum-loops-demo",
+      "name": "Modern Country Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/modern-country-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Country"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-nashville-grooves-country-drum-loops-demo",
+      "name": "Nashville Grooves – Country Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/nashville-grooves-country-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Country"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-funk-drum-loops-classic-drum-breaks-demo",
+      "name": "Funk Drum Loops – Classic Drum Breaks",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/classic-breaks-funk-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Funk",
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-metal-drum-loops-epic-metal-demo",
+      "name": "Metal Drum Loops – Epic Metal",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/epic-metal-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-hard-rock-drum-loops-demo",
+      "name": "Hard Rock Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/hard-rock-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-xxl-rock-drum-loops-demo",
+      "name": "XXL Rock Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/xxl-rock-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-badass-breakbeats-v1-drum-loops-demo",
+      "name": "Badass Breakbeats V1 Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/breakbeat-drum-loops-badass-breaks-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Blues"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-rnb-drum-loops-beats-4-rhymes-v2-demo",
+      "name": "RnB Drum Loops – Beats 4 Rhymes V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/rnb-drum-loops-beats-4-rhymes-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "R&B"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-rocksteady-reggae-drum-loops-v1-demo",
+      "name": "Rocksteady Reggae Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/rocksteady-reggae-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-tabla-loops-demo",
+      "name": "Tabla Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/tabla-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": "unknown",
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-the-mash-pack-drum-n-bass-drum-samples-demo",
+      "name": "The Mash Pack – Drum n Bass Drum Samples",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/drum-n-bass-drum-samples-mash-pack/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-tribal-drum-loops-v1-demo",
+      "name": "Tribal Drum Loops V1",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/tribal-drum-loops-v1/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-tribal-drum-loops-v3-demo",
+      "name": "Tribal Drum Loops V3",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/tribal-drum-loops-v3/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Cinematic"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-very-metal-drum-loops-demo",
+      "name": "Very Metal Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/very-metal-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-jungle-drum-loops-jungle-fever-demo",
+      "name": "Jungle Drum Loops – Jungle Fever",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/jungle-drum-loops-fever/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Electronic",
+        "Drum and bass"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-reggae-drum-samples-jammin-reggae-v2-demo",
+      "name": "Reggae Drum Samples – Jammin Reggae V2",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/jammin-reggae-drum-samples-v2/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Reggae"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-rock-drum-loops-total-rock-drums-demo",
+      "name": "Rock Drum Loops – Total Rock Drums",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/total-rock-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "silicon-beats-ray-luzier-total-metal-drum-loops-demo",
+      "name": "Ray Luzier – Total Metal Drum Loops",
+      "publisher": "Silicon Beats",
+      "url": "https://www.siliconbeats.com/downloads/ray-luzier-total-metal-drum-loops/",
+      "licence": "Free demo for personal, non-commercial use only",
+      "email_required": true,
+      "source": "publisher",
+      "kind": "demo",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Metal"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
     }
   ]
 }
