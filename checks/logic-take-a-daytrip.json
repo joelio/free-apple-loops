@@ -1,0 +1,42 @@
+{
+  "acid_wav": 0,
+  "apple_files": 219,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Keyboards",
+    "Mallets",
+    "Strings",
+    "Vocals"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 219,
+  "genres": [
+    "Hip Hop"
+  ],
+  "keys": [
+    "A minor",
+    "A# minor",
+    "C minor",
+    "D minor",
+    "E minor",
+    "F major",
+    "F minor",
+    "G minor",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 219,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 180,
+    "min": 94
+  },
+  "wav": 0,
+  "with_transients": 219
+}

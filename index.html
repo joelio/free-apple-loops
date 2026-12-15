@@ -135,6 +135,12 @@
   td { padding: 10px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
   tbody tr:hover td { background: var(--surface); }
   .c-loops, .c-tempo, .c-keys { white-space: nowrap; }
+  .keymore {
+    font: inherit; color: var(--muted); background: none; border: 0; padding: 0 2px;
+    cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px;
+  }
+  .keymore:hover { color: var(--text); }
+  .c-keys .keyextra:not([hidden]) { white-space: normal; }
   th.c-loops, td.c-loops { text-align: right; }
   .c-loops .sort { flex-direction: row-reverse; }
 
@@ -164,6 +170,12 @@
     color: var(--muted); border: 1px dashed var(--border); border-radius: 4px; padding: 0 6px;
   }
 
+  .tag-demo {
+    display: inline-block; margin-left: 8px; font-size: 12px; font-weight: 500;
+    color: var(--accent-text); border: 1px solid var(--accent-text); border-radius: 4px;
+    padding: 0 6px; white-space: nowrap; vertical-align: 1px;
+  }
+
   .empty { padding: 28px 8px; color: var(--muted); border-bottom: 1px solid var(--rule); }
   .empty p { margin: 0 0 10px; }
   .empty button {
@@ -178,7 +190,12 @@
   @media (max-width: 640px) {
     .wrap { padding: 20px 14px 36px; }
     h1 { font-size: 21px; }
-    .genres { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+    /* one row that scrolls sideways, so the list starts on the first screen */
+    .genres {
+      display: flex; overflow-x: auto; padding-bottom: 4px;
+      scroll-snap-type: x proximity; scrollbar-width: thin;
+    }
+    .genres button { flex: 0 0 auto; overflow: visible; padding: 6px 12px; scroll-snap-align: start; }
     .key { margin-left: 0; }
 
     table, tbody, thead { display: block; }
@@ -226,7 +243,7 @@
     <p class="strap">Free packs that really are tagged, so they follow your tempo and key in Logic.</p>
     <details>
       <summary>What counts as verified?</summary>
-      <p>We run packs through our checker when we download them. Verified means at least 9 in 10 of its Apple Loops files carry the tags Logic reads. Not checked means we haven't downloaded it yet, so the figures are the publisher's.</p>
+      <p>We run packs through our checker when we download them. Verified means at least 9 in 10 of its Apple Loops files carry the tags Logic reads. Not checked means we haven't downloaded it yet, so the figures are the publisher's. Demo kits are free tasters of paid packs.</p>
     </details>
   </header>
 
@@ -243,6 +260,7 @@
         <label class="switch"><input type="checkbox" id="noEmail"> No email needed</label>
         <label class="switch"><input type="checkbox" id="verified"> Verified only</label>
         <label class="switch"><input type="checkbox" id="logic"> Built into Logic</label>
+        <label class="switch"><input type="checkbox" id="fullOnly"> Full packs only</label>
         <label class="key" for="key">Key
           <select id="key"><option value="">Any key</option></select>
         </label>
@@ -280,12 +298,12 @@
 </div>
 
 <script type="module">
-let allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, NOTES, parseState,
+let allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, keySummary, NOTES, parseState,
   sortPacks, stateToSearch, tempoBar;
 let loaded = false;
 try {
   ({
-    allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, NOTES, parseState,
+    allGenres, defaultState, filterPacks, keyLabel, keyFullLabel, keySummary, NOTES, parseState,
     sortPacks, stateToSearch, tempoBar,
   } = await import("./site/filters.js"));
   loaded = true;
@@ -359,7 +377,10 @@ function row(p) {
   const who = p.source === "logic" ? "Built into Logic" : p.publisher;
   const pub = el("div", "pub",
     `${who} · ${p.licence} · ${p.email_required ? "email needed" : "no email"}`);
-  tr.append(cell("c-pack", link, pub));
+  const nameLine = el("div");
+  nameLine.append(link);
+  if (p.kind === "demo") nameLine.append(el("span", "tag-demo", "Demo"));
+  tr.append(cell("c-pack", nameLine, pub));
 
   // Loops
   const known = typeof p.loops === "number";
@@ -390,15 +411,37 @@ function row(p) {
   // Keys
   const cellKids = [el("span", "unit sr-only", "Keys: ")];
   if (Array.isArray(p.keys) && p.keys.length) {
-    p.keys.forEach((k, i) => {
-      if (i) cellKids.push(" ");
+    const sum = keySummary(p.keys, 6);
+    const keyItem = (k) => {
       const item = el("span", "keyitem");
-      item.title = keyFullLabel(k);
-      const short = el("span", "", keyLabel(k));
+      item.title = k.full;
+      const short = el("span", "", k.short);
       short.setAttribute("aria-hidden", "true");
-      item.append(short, el("span", "sr-only", keyFullLabel(k)));
-      cellKids.push(item);
+      item.append(short, el("span", "sr-only", k.full));
+      return item;
+    };
+    sum.shown.forEach((k, i) => {
+      if (i) cellKids.push(" ");
+      cellKids.push(keyItem(k));
     });
+    if (sum.more) {
+      // A real button, so the hidden keys can be reached by keyboard and read out.
+      const extra = el("span", "keyextra");
+      extra.hidden = true;
+      sum.all.slice(sum.shown.length).forEach((k) => extra.append(" ", keyItem(k)));
+      const btn = el("button", "keymore", `+${sum.more}`);
+      btn.type = "button";
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-label", `Show ${sum.more} more keys`);
+      btn.addEventListener("click", () => {
+        const open = extra.hidden;
+        extra.hidden = !open;
+        btn.setAttribute("aria-expanded", String(open));
+        btn.textContent = open ? "less" : `+${sum.more}`;
+        btn.setAttribute("aria-label", open ? "Show fewer keys" : `Show ${sum.more} more keys`);
+      });
+      cellKids.push(extra, " ", btn);
+    }
   } else {
     cellKids.push(DASH);
   }
@@ -412,7 +455,7 @@ function row(p) {
 function hasFilters() {
   const d = defaultState();
   return state.q.trim() !== d.q || state.genres.length > 0 || state.noEmail ||
-    state.verified || state.logic || state.key !== d.key;
+    state.verified || state.logic || state.fullOnly || state.key !== d.key;
 }
 
 function render() {
@@ -450,6 +493,7 @@ function syncControls() {
   $("noEmail").checked = state.noEmail;
   $("verified").checked = state.verified;
   $("logic").checked = state.logic;
+  $("fullOnly").checked = state.fullOnly;
   $("key").value = state.key;
 }
 
@@ -493,7 +537,7 @@ function buildControls(genres) {
     update();
   });
 
-  for (const id of ["noEmail", "verified", "logic"]) {
+  for (const id of ["noEmail", "verified", "logic", "fullOnly"]) {
     $(id).addEventListener("change", (e) => {
       state[id] = e.target.checked;
       update();

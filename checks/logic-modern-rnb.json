@@ -1,0 +1,58 @@
+{
+  "acid_wav": 0,
+  "apple_files": 404,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Guitars",
+    "Keyboards",
+    "Mallets",
+    "Strings"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 404,
+  "genres": [
+    "Modern RnB"
+  ],
+  "keys": [
+    "A",
+    "A major",
+    "A minor",
+    "A#",
+    "A# major",
+    "A# minor",
+    "C major",
+    "C minor",
+    "C# major",
+    "C# minor",
+    "D major",
+    "D minor",
+    "D# major",
+    "D# minor",
+    "E major",
+    "E minor",
+    "F",
+    "F major",
+    "F minor",
+    "F# major",
+    "F# minor",
+    "G major",
+    "G minor",
+    "G# major",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 399,
+  "tagged_share": 98,
+  "tempo": {
+    "max": 140,
+    "min": 60
+  },
+  "wav": 0,
+  "with_transients": 399
+}

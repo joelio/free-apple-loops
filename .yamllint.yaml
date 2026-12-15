@@ -5,4 +5,6 @@ rules:
     check-keys: false
   line-length:
     max: 120
+    # a long URL on its own (`url: https://…`) can't be broken
+    allow-non-breakable-inline-mappings: true
   document-start: disable

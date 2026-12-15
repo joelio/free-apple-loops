@@ -31,15 +31,28 @@ def _tempo_text(report: PackReport) -> str:
     return f"{t['min']}-{t['max']}" if t else "unknown"
 
 
+def _flow_list(label: str, items: list[str], width: int = 96) -> list[str]:
+    """A YAML flow list, wrapped onto indented lines so each stays under the lint limit."""
+    lines, line = [], f"{label}: ["
+    for i, item in enumerate(items):
+        piece = item + ("," if i < len(items) - 1 else "]")
+        if len(line) + len(piece) + 1 > width and not line.endswith("["):
+            lines.append(line)
+            line = " " * (len(label) + 3) + piece
+        else:
+            line += ("" if line.endswith("[") else " ") + piece
+    return [*lines, line]
+
+
 def _yaml_lines(report: PackReport) -> list[str]:
     tempo = (
         f"{{min: {report.tempo['min']}, max: {report.tempo['max']}}}" if report.tempo else "unknown"
     )
-    keys = f"[{', '.join(report.keys)}]" if report.keys else "unknown"
+    keys = _flow_list("keys", list(report.keys)) if report.keys else ["keys: unknown"]
     return [
         f"loops: {report.tagged}",
         f"tempo: {tempo}",
-        f"keys: {keys}",
+        *keys,
         f"status: {report.status}",
         f"tagged_share: {report.tagged_share}",
     ]

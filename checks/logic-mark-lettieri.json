@@ -1,0 +1,36 @@
+{
+  "acid_wav": 0,
+  "apple_files": 238,
+  "categories": [
+    "Bass",
+    "Guitars",
+    "Other Instrument"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 238,
+  "genres": [
+    "Funk"
+  ],
+  "keys": [
+    "C major",
+    "D major",
+    "D# major",
+    "E major",
+    "F major",
+    "G major"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 238,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 130,
+    "min": 70
+  },
+  "wav": 0,
+  "with_transients": 238
+}

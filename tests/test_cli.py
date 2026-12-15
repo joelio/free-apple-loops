@@ -145,3 +145,20 @@ def test_each_on_unlistable_directory_exits_2(tmp_path, monkeypatch, capsys):
     assert cli.main([str(root), "--each"]) == 2
     err = capsys.readouterr().err
     assert err.count("\n") == 1 and "error" in err
+
+
+def test_yaml_lines_wrap_long_key_lists():
+    from types import SimpleNamespace
+
+    import yaml
+
+    notes = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
+    keys = [f"{n} {s}" for n in notes for s in ("major", "minor")]
+    rep = SimpleNamespace(
+        tagged=9, tempo={"min": 80, "max": 120}, keys=keys, status="verified", tagged_share=100
+    )
+    lines = cli._yaml_lines(rep)
+    assert all(len(line) <= 100 for line in lines)
+    # pasted under an entry at any indent, the lines still parse to the same values
+    entry = "\n".join("    " + line for line in lines)
+    assert yaml.safe_load(entry)["keys"] == keys

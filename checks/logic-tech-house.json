@@ -1,0 +1,57 @@
+{
+  "acid_wav": 0,
+  "apple_files": 592,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Keyboards",
+    "Mixed"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 592,
+  "genres": [
+    "Electronic",
+    "Electronic/Dance",
+    "Tech House"
+  ],
+  "keys": [
+    "A minor",
+    "A#",
+    "A# minor",
+    "B",
+    "B major",
+    "B minor",
+    "C",
+    "C major",
+    "C minor",
+    "C#",
+    "C# major",
+    "C# minor",
+    "D minor",
+    "D# minor",
+    "E minor",
+    "F",
+    "F major",
+    "F minor",
+    "F# major",
+    "F# minor",
+    "G major",
+    "G minor",
+    "G# major",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 592,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 127,
+    "min": 120
+  },
+  "wav": 0,
+  "with_transients": 592
+}

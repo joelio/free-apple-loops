@@ -6,6 +6,7 @@ import {
   keyFullLabel,
   keyLabel,
   keyNote,
+  keySummary,
   parseState,
   sortPacks,
   stateToSearch,
@@ -44,6 +45,7 @@ Deno.test("state round-trips through the URL", () => {
     noEmail: true,
     verified: true,
     logic: true,
+    fullOnly: true,
     key: "E",
     sort: "tempo",
     dir: "desc",
@@ -125,6 +127,25 @@ Deno.test("toggle filters", () => {
   assertEquals(f({ noEmail: true }), ["b"]);
   assertEquals(f({ verified: true }), ["a"]);
   assertEquals(f({ logic: true }), ["b"]);
+});
+
+Deno.test("fullOnly hides demo kits and keeps packs with no kind", () => {
+  const packs = [
+    pack({ name: "a" }),
+    pack({ name: "b", kind: "pack" }),
+    pack({ name: "c", kind: "demo" }),
+  ];
+  const f = (o) =>
+    filterPacks(packs, { ...defaultState(), ...o }).map((p) => p.name);
+  assertEquals(f({}), ["a", "b", "c"]);
+  assertEquals(f({ fullOnly: true }), ["a", "b"]);
+});
+
+Deno.test("fullOnly is full=1 in the URL and off by default", () => {
+  assertEquals(defaultState().fullOnly, false);
+  assertEquals(stateToSearch({ ...defaultState(), fullOnly: true }), "?full=1");
+  assertEquals(parseState("?full=1").fullOnly, true);
+  assertEquals(parseState("?full=0").fullOnly, false);
 });
 
 Deno.test("allGenres is sorted and unique case-insensitively", () => {
@@ -216,4 +237,29 @@ Deno.test("keyFullLabel gives the full key for screen readers and hover", () => 
   assertEquals(keyFullLabel("C major"), "C major");
   assertEquals(keyFullLabel("E minor"), "E minor");
   assertEquals(keyFullLabel("A"), "A, scale not stated");
+});
+
+Deno.test("keySummary merges a bare note with its major key", () => {
+  const s = keySummary(["A", "A major", "A minor"], 6);
+  assertEquals(s.shown.map((k) => k.short), ["A", "Am"]);
+  assertEquals(s.shown[0].full, "A major");
+  assertEquals(s.more, 0);
+});
+
+Deno.test("keySummary caps a long list and counts the rest", () => {
+  const keys = [
+    "C",
+    "C minor",
+    "D",
+    "D minor",
+    "E",
+    "E minor",
+    "F",
+    "F minor",
+    "G",
+  ];
+  const s = keySummary(keys, 6);
+  assertEquals(s.shown.length, 6);
+  assertEquals(s.more, 3);
+  assertEquals(s.all.length, 9);
 });

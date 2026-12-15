@@ -1,0 +1,42 @@
+{
+  "acid_wav": 0,
+  "apple_files": 311,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Keyboards",
+    "Mallets",
+    "Other Instrument",
+    "Percussion",
+    "Sound Effect",
+    "Texture/Atmosphere",
+    "Vocals"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 311,
+  "genres": [
+    "Bass House"
+  ],
+  "keys": [
+    "E minor",
+    "F minor",
+    "F# minor",
+    "G",
+    "G minor",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 311,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 128,
+    "min": 122
+  },
+  "wav": 0,
+  "with_transients": 311
+}

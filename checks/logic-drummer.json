@@ -1,0 +1,37 @@
+{
+  "acid_wav": 0,
+  "apple_files": 470,
+  "categories": [
+    "Drums",
+    "Percussion"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 470,
+  "genres": [
+    "Dubstep",
+    "Electro House",
+    "Electronic/Dance",
+    "Funk",
+    "Hip Hop",
+    "Indie",
+    "Modern RnB",
+    "Rock/Blues",
+    "Tech House",
+    "World/Ethnic"
+  ],
+  "keys": [],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 470,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 140,
+    "min": 70
+  },
+  "wav": 0,
+  "with_transients": 470
+}

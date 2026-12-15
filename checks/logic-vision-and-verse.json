@@ -1,0 +1,56 @@
+{
+  "acid_wav": 0,
+  "apple_files": 486,
+  "categories": [
+    "Bass",
+    "Drums",
+    "Guitars",
+    "Horn/Wind",
+    "Keyboards",
+    "Mallets",
+    "Mixed",
+    "Percussion",
+    "Sound Effect",
+    "Strings"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 486,
+  "genres": [
+    "Cinematic/New Age",
+    "Hip Hop",
+    "Hip Hop/RnB"
+  ],
+  "keys": [
+    "A minor",
+    "A# major",
+    "A# minor",
+    "C major",
+    "C minor",
+    "C# major",
+    "D minor",
+    "D# major",
+    "D# minor",
+    "E major",
+    "E minor",
+    "F minor",
+    "F# minor",
+    "G major",
+    "G minor",
+    "G# major",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 486,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 113,
+    "min": 45
+  },
+  "wav": 0,
+  "with_transients": 486
+}

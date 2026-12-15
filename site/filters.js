@@ -25,6 +25,7 @@ export function defaultState() {
     noEmail: false,
     verified: false,
     logic: false,
+    fullOnly: false,
     key: "",
     sort: "status",
     dir: "asc",
@@ -52,6 +53,7 @@ export function parseState(search, knownGenres = []) {
     state.noEmail = p.get("noemail") === "1";
     state.verified = p.get("verified") === "1";
     state.logic = p.get("logic") === "1";
+    state.fullOnly = p.get("full") === "1";
     const key = p.get("key");
     if (NOTES.includes(key)) state.key = key;
     const sort = p.get("sort");
@@ -71,6 +73,7 @@ export function stateToSearch(state) {
   if (state.noEmail) p.set("noemail", "1");
   if (state.verified) p.set("verified", "1");
   if (state.logic) p.set("logic", "1");
+  if (state.fullOnly) p.set("full", "1");
   if (state.key) p.set("key", state.key);
   if (state.sort !== d.sort) p.set("sort", state.sort);
   if (state.dir !== d.dir) p.set("dir", state.dir);
@@ -111,6 +114,21 @@ export function keyFullLabel(key) {
   return `${note}, scale not stated`;
 }
 
+// Distinct keys as shown in a row: a bare note and its major key read the same
+// ("A"), so they merge, keeping the stated scale. At most `max` are shown.
+export function keySummary(keys, max = 6) {
+  const byShort = new Map();
+  for (const k of keys) {
+    const short = keyLabel(k);
+    const full = keyFullLabel(k);
+    const seen = byShort.get(short);
+    if (!seen) byShort.set(short, { short, full });
+    else if (seen.full.endsWith("not stated")) seen.full = full;
+  }
+  const all = [...byShort.values()];
+  return { all, shown: all.slice(0, max), more: Math.max(0, all.length - max) };
+}
+
 export function filterPacks(packs, state) {
   const q = fold(state.q.trim());
   const genres = state.genres.map((g) => g.toLowerCase());
@@ -123,6 +141,7 @@ export function filterPacks(packs, state) {
     if (state.noEmail && p.email_required) return false;
     if (state.verified && p.status !== "verified") return false;
     if (state.logic && p.source !== "logic") return false;
+    if (state.fullOnly && p.kind === "demo") return false;
     if (state.key && !list(p.keys).some((k) => keyNote(k) === state.key)) {
       return false;
     }

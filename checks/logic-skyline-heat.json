@@ -1,0 +1,50 @@
+{
+  "acid_wav": 0,
+  "apple_files": 355,
+  "categories": [
+    "Bass",
+    "Brass",
+    "Drums",
+    "Guitars",
+    "Keyboards",
+    "Mallets",
+    "Other Instrument",
+    "Percussion",
+    "Sound Effect",
+    "Strings",
+    "Texture/Atmosphere",
+    "Vocals",
+    "Woodwind"
+  ],
+  "checker_version": 1,
+  "failed": 0,
+  "files_scanned": 355,
+  "genres": [
+    "Hip Hop"
+  ],
+  "keys": [
+    "A minor",
+    "A# minor",
+    "B minor",
+    "C",
+    "C major",
+    "C# minor",
+    "D# major",
+    "F minor",
+    "F# minor",
+    "G# minor"
+  ],
+  "one_shots": 0,
+  "raw_loop_type_values": {},
+  "raw_scale_values": {},
+  "rex": 0,
+  "status": "verified",
+  "tagged": 355,
+  "tagged_share": 100,
+  "tempo": {
+    "max": 125,
+    "min": 70
+  },
+  "wav": 0,
+  "with_transients": 355
+}
