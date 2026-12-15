@@ -7310,7 +7310,6073 @@
       ],
       "status": "unchecked",
       "checked": "2026-12-15"
+    },
+    {
+      "id": "esoundz-rims-kit-dirty-south-2",
+      "name": "Rims Kit: Dirty South 2",
+      "publisher": "eSoundz",
+      "url": "https://esoundz.com/freesoundz.php",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": {
+        "min": 76,
+        "max": 76
+      },
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "esoundz-86ed-kit-modern-hip-hop-2",
+      "name": "86ed Kit: Modern Hip Hop 2",
+      "publisher": "eSoundz",
+      "url": "https://esoundz.com/freesoundz.php",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": {
+        "min": 86,
+        "max": 86
+      },
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "esoundz-clap-kit-modern-hip-hop-2",
+      "name": "Clap Kit: Modern Hip Hop 2",
+      "publisher": "eSoundz",
+      "url": "https://esoundz.com/freesoundz.php",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": {
+        "min": 94,
+        "max": 94
+      },
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "esoundz-asian-kit-chi-town-hip-hop",
+      "name": "Asian Kit: Chi Town Hip Hop",
+      "publisher": "eSoundz",
+      "url": "https://esoundz.com/freesoundz.php",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": {
+        "min": 93,
+        "max": 93
+      },
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "esoundz-scrape-kit-dirty-south",
+      "name": "Scrape Kit: dirty south",
+      "publisher": "eSoundz",
+      "url": "https://esoundz.com/freesoundz.php",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": {
+        "min": 74,
+        "max": 74
+      },
+      "keys": "unknown",
+      "genres": [
+        "Hip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "esoundz-path-kit-trip-hop",
+      "name": "Path Kit: Trip Hop",
+      "publisher": "eSoundz",
+      "url": "https://esoundz.com/freesoundz.php",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": {
+        "min": 52,
+        "max": 52
+      },
+      "keys": "unknown",
+      "genres": [
+        "Trip hop"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "esoundz-raw-percussion-free",
+      "name": "RAW Percussion FREE",
+      "publisher": "eSoundz",
+      "url": "https://esoundz.com/freesoundz.php",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "World"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "esoundz-studio-profiles-free-sounds",
+      "name": "Studio ProFiles Multi-Track Grooves (free sounds)",
+      "publisher": "eSoundz",
+      "url": "https://esoundz.com/freesoundz.php",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "source": "publisher",
+      "loops": "unknown",
+      "tempo": "unknown",
+      "keys": "unknown",
+      "genres": [
+        "Rock",
+        "Soul"
+      ],
+      "status": "unchecked",
+      "checked": "2026-12-15"
     }
   ],
-  "wav_packs": []
+  "wav_packs": [
+    {
+      "id": "black-octopus-sound-1-gb-of-free-samples-from-black-octopus-sound-stay-inspired-beats",
+      "name": "1 GB of Free Samples From Black Octopus Sound (Stay Inspired Beats)",
+      "publisher": "Black Octopus Sound",
+      "url": "https://blackoctopus-sound.com/product/stay-inspired-beats/",
+      "licence": "100% royalty-free; cleared for commercial releases",
+      "email_required": true,
+      "genres": [
+        "Hip hop",
+        "House",
+        "Dubstep",
+        "Trap"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-100-drones",
+      "name": "100 Drones",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/100-drones-ambient-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-100-free-cinematic-sound-effects",
+      "name": "100 Free Cinematic Sound Effects",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/100-free-cinematic-sound-effects",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-100-free-edm-drum-one-shots",
+      "name": "100 Free EDM Drum One-Shots",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/100-free-edm-drum-one-shots",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-100-free-trap-drum-one-shots-black-friday-2026",
+      "name": "100 Free Trap Drum One-Shots - Black Friday 2026",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/100-free-trap-drum-one-shots-black-friday-2026",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-100-tape-drones",
+      "name": "100 Tape Drones",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/100-tape-drones-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samples-from-mars-101-drums-from-mars",
+      "name": "101 Drums From Mars",
+      "publisher": "Samples From Mars",
+      "url": "https://samplesfrommars.com/products/free-101-drums-from-mars",
+      "licence": "Royalty-free in music; no redistribution",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-15-dubstep-snares",
+      "name": "15 Dubstep Snares",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/15-dubstep-snares",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-20-drum-and-bass-drumloops-10-one-shots",
+      "name": "20 Drum and Bass Drumloops + 10 One-Shots",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/20-drum-and-bass-drumloops-10-one-shots",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-25-free-sound-fx-loops",
+      "name": "25 Free Sound FX Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/25-free-sound-fx-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-25-free-vocal-loops",
+      "name": "25 Free Vocal Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/25-free-vocal-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modern-beats-3-200-free-drum-loops-and-samples",
+      "name": "3,200 Free Drum Loops & Samples",
+      "publisher": "Modern Beats",
+      "url": "https://www.modernbeats.com/free_loops.php",
+      "licence": "See the publisher's licence",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-30-free-texture-loops",
+      "name": "30 Free Texture Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/30-free-texture-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-50-free-cinematic-horror-sounds",
+      "name": "50 Free Cinematic Horror Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/50-free-cinematic-horror-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "wave-alchemy-606-drums",
+      "name": "606 Drums",
+      "publisher": "Wave Alchemy",
+      "url": "https://www.wavealchemy.co.uk/product/606-drums/",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-80-s-neon-waves",
+      "name": "80's Neon Waves",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/80s-neon-waves.html",
+      "licence": "100% royalty-free, including commercial projects",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "producer-spot-808-drums",
+      "name": "808 Drums",
+      "publisher": "Producer Spot",
+      "url": "https://www.producerspot.com/download-free-loops-and-drum-samples-packs/",
+      "licence": "Royalty-free",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "wave-alchemy-808-tape",
+      "name": "808 Tape",
+      "publisher": "Wave Alchemy",
+      "url": "https://www.wavealchemy.co.uk/product/808-tape/",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Hip hop",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "wave-alchemy-909-tape",
+      "name": "909 Tape",
+      "publisher": "Wave Alchemy",
+      "url": "https://www.wavealchemy.co.uk/product/909-tape/",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samples-from-mars-909-tube-kit-sample-journal",
+      "name": "909 Tube Kit - Sample Journal",
+      "publisher": "Samples From Mars",
+      "url": "https://samplesfrommars.com/collections/free",
+      "licence": "Royalty-free in music; no redistribution",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-acid-sounds",
+      "name": "Acid Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/acid-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-acoustic-soundscapes-try-it-free-sampler",
+      "name": "Acoustic Soundscapes (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-acoustic-soundscapes",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-action",
+      "name": "Action",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/action-cinematic-samples-sfx",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-aerial",
+      "name": "Aerial",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/aerial-downtempo-piano-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-aerosol",
+      "name": "Aerosol",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/aerosol-ambient-synth-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-air-guitar",
+      "name": "Air Guitar",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/air-guitar-airspace-sessions-loops-1",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-airborne",
+      "name": "Airborne",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/airborne-processed-field-recordings",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "World",
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-airflow",
+      "name": "Airflow",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/airflow-sci-fi-cinematic-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-alteration",
+      "name": "Alteration",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/alteration-prepared-piano-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-altitude",
+      "name": "Altitude",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/altitude-cinematic-loops-rhythms",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-amber",
+      "name": "Amber",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/amber-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-ambient-piano-try-it-free-sampler",
+      "name": "Ambient Piano (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-ambient-piano",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samples-from-mars-ampeg-808-kit-sample-journal",
+      "name": "Ampeg 808 Kit - Sample Journal",
+      "publisher": "Samples From Mars",
+      "url": "https://samplesfrommars.com/collections/free",
+      "licence": "Royalty-free in music; no redistribution",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-amplify",
+      "name": "Amplify",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/amplify-driven-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-antigen",
+      "name": "Antigen",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/antigen/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-apparition",
+      "name": "Apparition",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/apparition-dark-cinematic-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-arcade-rhythms",
+      "name": "Arcade Rhythms",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/arcade-rhythms-retro-drum-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-arctic",
+      "name": "Arctic",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/arctic-tape-guitar-drone-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-astral-phase",
+      "name": "Astral Phase",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/astral-phase-synthwave-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-astrodynamics",
+      "name": "Astrodynamics",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/astrodynamics-cinematic-drones-textures",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-atlas",
+      "name": "Atlas",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/atlas-chillwave-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-atmospherik-mekanisms",
+      "name": "Atmospherik Mekanisms",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/atmospherik-mekanisms/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-attack",
+      "name": "Attack",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/attack-drum-machine-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-bass-city",
+      "name": "Bass City",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/bass-city/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-beat-2",
+      "name": "Beat 2 ",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/beat-2-drum-machine-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-bloom",
+      "name": "Bloom",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/bloom-ambient-guitar-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-blue-moon-jams",
+      "name": "Blue Moon Jams",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/blue-moon-jams-deep-house-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-bolt",
+      "name": "Bolt",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/bolt-industrial-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-boombox",
+      "name": "Boombox",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/boombox-hardware-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-brainwave",
+      "name": "Brainwave",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/brainwave-la-beat-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-breezy-keys",
+      "name": "Breezy Keys",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/breezy-keys-hip-hop-piano-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Jazz",
+        "Soul"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-broadcast",
+      "name": "Broadcast",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/broadcast-dub-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno",
+        "Reggae"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-brutalism",
+      "name": "Brutalism",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/brutalism-ambient-garage-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-bulb",
+      "name": "Bulb",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/bulb-analog-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-burst",
+      "name": "Burst",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/burst-drum-machine-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-cartography",
+      "name": "Cartography",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/cartography-trip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-celestial",
+      "name": "Celestial",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/celestial-orchestral-texture-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Orchestral"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-ceremony",
+      "name": "Ceremony",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/ceremony-ambient-guitar-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-cinematic-electronica",
+      "name": "Cinematic Electronica",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/cinematic-electronica/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-cinematic-loops",
+      "name": "Cinematic Loops",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/cinematic-loops/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-cinematic-motion-try-it-free-sampler",
+      "name": "Cinematic Motion (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-cinematic-motion",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-cinematic-sound-effects",
+      "name": "Cinematic Sound Effects",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/cinematic-sound-effects/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-cinematic-sound-textures",
+      "name": "Cinematic Sound Textures",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/cinematic-sound-textures",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-cinematic-sounds",
+      "name": "Cinematic Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/cinematic-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-cinematic-textures",
+      "name": "Cinematic Textures",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/cinematic-textures/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-city-sounds",
+      "name": "City Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/city-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-clicks-and-cuts",
+      "name": "Clicks and Cuts",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/clicks-and-cuts",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-cloud-cover",
+      "name": "Cloud Cover",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/cloud-cover-experimental-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-colour-field",
+      "name": "Colour Field",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/colour-field-piano-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-coriolis-effect-cinematic-dimensions",
+      "name": "Coriolis Effect - Cinematic Dimensions",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/coriolis-effect-cinematic-dimensions",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-coriolis-effect-volume-2",
+      "name": "Coriolis Effect Volume 2",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/coriolis-effect-volume-2",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-cosmic-dust",
+      "name": "Cosmic Dust",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/cosmic-dust-hip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-cosmology",
+      "name": "Cosmology",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/cosmology-downtempo-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-crate-love",
+      "name": "Crate Love",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/crate-love-hip-hop-drum-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-crush",
+      "name": "Crush",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/crush-lofi-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Lo-fi"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-crush-try-it-free-sampler",
+      "name": "Crush (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-crush",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Indie",
+        "Rock"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-cyberfunk-freebie",
+      "name": "CyberFunk Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/funk/cyberfunk-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Funk"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-cyberpunk-freebie",
+      "name": "Cyberpunk Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/dubstep/cyberpunk-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-cybersynth-soundscapes",
+      "name": "Cybersynth Soundscapes",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/cybersynth-soundscapes",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-cymbal-fx-15-free-sounds",
+      "name": "Cymbal FX - 15 Free Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/cymbal-fx-15-free-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-dark-art",
+      "name": "Dark Art",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/dark-art-industrial-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "House",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-dark-engine",
+      "name": "Dark Engine",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/dark-engine/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-dark-waves-freebie",
+      "name": "Dark Waves Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/experimental/dark-waves-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-1-free-acapella",
+      "name": "Day 1 - Free Acapella",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-1-free-acapella",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-10-free-guitar-samples",
+      "name": "Day 10 - Free Guitar Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-10-free-guitar-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-11-free-cinematic-sfx",
+      "name": "Day 11 - Free Cinematic SFX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-11-free-cinematic-sfx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-12-ambient-atmospheres",
+      "name": "Day 12 - Ambient Atmospheres",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-12-ambient-atmospheres",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Chillout",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-12-free-vocal-ad-libs",
+      "name": "Day 12 - Free Vocal Ad-Libs",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-12-free-vocal-ad-libs",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-13-vocal-ad-libs",
+      "name": "Day 13 - Vocal Ad-Libs",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-13-vocal-ad-libs",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-14-free-drum-fills",
+      "name": "Day 14 - Free Drum-Fills",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-14-free-drum-fills",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-15-free-foley-part-1",
+      "name": "Day 15 - Free Foley Part 1",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-15-free-foley-part-1",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-16-dubstep-basses",
+      "name": "Day 16 - Dubstep Basses",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-16-dubstep-basses",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-16-free-vocal-phrases",
+      "name": "Day 16 - Free Vocal Phrases",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-16-free-vocal-phrases",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-17-drum-loops-with-stems",
+      "name": "Day 17 - Drum Loops with Stems",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-17-drum-loops-with-stems",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-17-free-percussions",
+      "name": "Day 17 - Free Percussions",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-17-free-percussions",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-2-cinematic-braams",
+      "name": "Day 2 - Cinematic Braams",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-2-cinematic-braams",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-2-cinematic-kit",
+      "name": "Day 2 - Cinematic Kit",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-2-cinematic-kit",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-20-free-unique-drums",
+      "name": "Day 20 - Free Unique Drums",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-20-free-unique-drums",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-20-impacts",
+      "name": "Day 20 - Impacts",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-20-impacts",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-21-percussion-loops",
+      "name": "Day 21 - Percussion Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-21-percussion-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-22-foleys",
+      "name": "Day 22 - Foleys",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-22-foleys",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-23-free-basslines",
+      "name": "Day 23 - Free Basslines",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-23-free-basslines",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-23-free-vocal-loops",
+      "name": "Day 23: Free Vocal Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-23-free-vocal-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-24-free-vocal-loops-plus-foley-pt-3",
+      "name": "Day 24 - Free Vocal Loops Plus Foley Pt. 3",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-24-free-vocal-loops-plus-foley-pt.-3",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-3-vocal-phrases",
+      "name": "Day 3 - Vocal Phrases",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-3-vocal-phrases",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-4-cinematic-trailer-fx",
+      "name": "Day 4 - Cinematic Trailer FX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-4-cinematic-trailer-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-5-dark-atmospheres",
+      "name": "Day 5 - Dark Atmospheres",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-5-dark-atmospheres",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-5-drum-shots",
+      "name": "Day 5 - Drum Shots",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-5-drum-shots",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-6-techno-kit",
+      "name": "Day 6 - Techno Kit",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-6-techno-kit",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Techno"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-7-drum-and-bass-kit",
+      "name": "Day 7 - Drum and Bass Kit",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-7-drum-and-bass-kit",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-8-ambient-melodic-loops",
+      "name": "Day 8 - Ambient Melodic Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-8-ambient-melodic-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-9-free-808-bass-hits",
+      "name": "Day 9 - Free 808 Bass Hits",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-9-free-808-bass-hits",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-day-9-one-word-vocals",
+      "name": "Day 9 - One-Word Vocals",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/day-9-one-word-vocals",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-deep-foley-percussions",
+      "name": "Deep Foley Percussions",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/deep-foley-percussions",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-deep-twin-guitars",
+      "name": "Deep Twin Guitars",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/free-samples.html",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-deepstep-freebie",
+      "name": "Deepstep Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/garage/deepstep-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-deluge",
+      "name": "Deluge",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/deluge-ambient-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-demolition-free-dubstep-samples",
+      "name": "Demolition - Free Dubstep Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/demolition-free-dubstep-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-diffraction",
+      "name": "Diffraction",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/diffraction-ambient-string-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Orchestral"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-diffusion",
+      "name": "Diffusion",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/diffusion-ambient-sfx-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-digital-malfunctions",
+      "name": "Digital Malfunctions",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/digital-malfunctions/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-dirty-house-freebie",
+      "name": "Dirty House Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/house/dirty-house-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-dispersion",
+      "name": "Dispersion",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/dispersion-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-dissolve",
+      "name": "Dissolve",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/dissolve-ambient-drones",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-divergence-freebie",
+      "name": "Divergence Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/experimental/divergence-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-doppler",
+      "name": "Doppler",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/doppler-industrial-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-downbeat",
+      "name": "Downbeat",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/downbeat-lofi-hip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Lo-fi"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-dream-days",
+      "name": "Dream Days",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/dream-days-lofi-hip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Lo-fi",
+        "Soul"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-drift",
+      "name": "Drift",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/drift-analog-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "wave-alchemy-drm-drums",
+      "name": "DRM Drums",
+      "publisher": "Wave Alchemy",
+      "url": "https://www.wavealchemy.co.uk/product/drm-drums/",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-drones",
+      "name": "Drones",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/drones/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-drum-and-bass-drum-loops",
+      "name": "Drum and Bass Drum Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/drum-and-bass-drum-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-drum-loops",
+      "name": "Drum Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/drum-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-drum-samples",
+      "name": "Drum Samples",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/drum-samples/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-drum-n-basics",
+      "name": "Drum'n'Basics",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/drum-n-basics",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-dub-reggae-sounds",
+      "name": "Dub Reggae Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/dub-reggae-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Reggae"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-dubstep-bass-hits",
+      "name": "Dubstep Bass Hits",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/dubstep-bass-hits",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-dubstep-bass-hits-and-loops",
+      "name": "Dubstep Bass Hits and Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/dubstep-bass-hits-and-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-dusty-breaks",
+      "name": "Dusty Breaks",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/dusty-breaks-drum-samples-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-dynamics",
+      "name": "Dynamics",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/dynamics-retro-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "producer-spot-edm-drums",
+      "name": "EDM Drums",
+      "publisher": "Producer Spot",
+      "url": "https://www.producerspot.com/download-free-loops-and-drum-samples-packs/",
+      "licence": "Royalty-free",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-electric-boogie",
+      "name": "Electric Boogie",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/electric-boogie-retro-dance-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-electromagnetic-sounds",
+      "name": "Electromagnetic Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/electromagnetic-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-emblem",
+      "name": "Emblem",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/emblem-cinematic-texture-loops-sfx",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-emerald",
+      "name": "Emerald",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/emerald-ambient-synth-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-emergence",
+      "name": "Emergence",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/emergence-cinematic-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-enigma",
+      "name": "Enigma",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/enigma-ambient-loops-drones",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-equator",
+      "name": "Equator",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/equator-tape-synth-drone-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-evergreen",
+      "name": "Evergreen",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/evergreen-orchestral-drone-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Orchestral",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-fabric",
+      "name": "Fabric",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/fabric-ambient-piano-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-fl-studio-dubstep-project-file",
+      "name": "FL Studio Dubstep Project File",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/fl-studio-dubstep-project-file",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-flare",
+      "name": "Flare",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/flare-found-percussion-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-flood",
+      "name": "Flood",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/flood-ambient-drones-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-fluid",
+      "name": "Fluid",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/fluid-ambient-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-fluorescence",
+      "name": "Fluorescence",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/fluorescence-italo-disco-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-foley-hits-and-ambiances",
+      "name": "Foley Hits and Ambiances",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/foley-hits-and-ambiances",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-foley-percussions",
+      "name": "Foley Percussions",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/foley-percussions",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-foley-samples-and-sound-fx",
+      "name": "Foley Samples and Sound Fx",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/foley-samples-and-sound-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-folklore",
+      "name": "Folklore",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/folklore-future-garage-loops-serum-2-presets",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-foreshadow",
+      "name": "Foreshadow",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/foreshadow-ambient-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-foundation",
+      "name": "Foundation",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/foundation-drum-machine-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "black-octopus-sound-free-1gb-of-black-octopus-samples",
+      "name": "Free 1GB of Black Octopus Samples",
+      "publisher": "Black Octopus Sound",
+      "url": "https://blackoctopus-sound.com/product/free-1gb-of-black-octopus-samples/",
+      "licence": "100% royalty-free; cleared for commercial releases",
+      "email_required": true,
+      "genres": [
+        "Hip hop",
+        "House",
+        "Dubstep",
+        "Trap",
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-free-1gb-taster-pack-newsletter",
+      "name": "Free 1GB taster pack (newsletter)",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/free-sounds",
+      "licence": "Royalty-free",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-2021-starter-pack-for-producers",
+      "name": "Free 2021 Starter Pack for Producers",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-2021-starter-pack-for-producers",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samples-from-mars-free-808-from-mars",
+      "name": "Free 808 From Mars",
+      "publisher": "Samples From Mars",
+      "url": "https://samplesfrommars.com/products/free-808-from-mars",
+      "licence": "Royalty-free in music; no redistribution",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-808s-2024",
+      "name": "Free 808s 2024",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-808s-2024",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-abstract-foleys-and-textures",
+      "name": "Free Abstract Foleys and Textures",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-abstract-foleys-and-textures",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-abstract-impacts",
+      "name": "Free Abstract Impacts",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-abstract-impacts",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-abstract-percussions",
+      "name": "Free Abstract Percussions",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-abstract-percussions",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-abstract-sfx",
+      "name": "Free Abstract SFX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-abstract-sfx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-acapella-from-alley",
+      "name": "Free Acapella From Alley",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-acapella-from-alley",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-ad-libs-from-alley",
+      "name": "Free Ad-Libs from Alley",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-ad-libs-from-alley",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-alien-technology-sound-fx",
+      "name": "Free Alien Technology Sound FX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-alien-technology-sound-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-ambient-beds",
+      "name": "Free Ambient Beds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-ambient-beds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Chillout",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-ambient-beds-and-sound-fx-2023",
+      "name": "Free Ambient Beds and Sound FX 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-ambient-beds-and-sound-fx-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Chillout",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-ambient-beds-part-2",
+      "name": "Free Ambient Beds Part 2",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-ambient-beds-part-2",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Chillout",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samples-from-mars-free-analog-tape-synths",
+      "name": "Free Analog Tape Synths",
+      "publisher": "Samples From Mars",
+      "url": "https://samplesfrommars.com/collections/free-samples",
+      "licence": "Royalty-free in music; no redistribution",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-astral-soundscapes",
+      "name": "Free Astral Soundscapes",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-astral-soundscapes",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-atmosphere-loops",
+      "name": "Free Atmosphere Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-atmosphere-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-atmosphere-loops-2024",
+      "name": "Free Atmosphere Loops 2024",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-atmosphere-loops-2024",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-buildups-and-risers",
+      "name": "Free Buildups and Risers",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-buildups-and-risers",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cello-drones",
+      "name": "Free Cello Drones",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cello-drones",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-chillout-and-downtempo-samples",
+      "name": "Free Chillout and Downtempo Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-chillout-and-downtempo-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-atmospheres",
+      "name": "Free Cinematic Atmospheres",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-atmospheres",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-atmospheric-textures",
+      "name": "Free Cinematic Atmospheric Textures",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-atmospheric-textures",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-drones-2023",
+      "name": "Free Cinematic Drones 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-drones-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-halloween-sounds-2021",
+      "name": "Free Cinematic Halloween Sounds 2021",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-halloween-sounds-2021",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-impacts-2022",
+      "name": "Free Cinematic Impacts 2022",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-impacts-2022",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-risers",
+      "name": "Free Cinematic Risers",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-risers",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-sfx-impacts",
+      "name": "Free Cinematic SFX Impacts",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-sfx-impacts",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-sound-fx",
+      "name": "Free Cinematic Sound FX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-sound-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-sound-fx-2020",
+      "name": "Free Cinematic Sound FX 2020",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-sound-fx-2020",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-sounds",
+      "name": "Free Cinematic Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-cinematic-waterphone-sounds",
+      "name": "Free Cinematic Waterphone Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-cinematic-waterphone-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-claps-2023",
+      "name": "Free Claps 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-claps-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-combat-sound-fx",
+      "name": "Free Combat Sound FX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-combat-sound-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-construction-kit",
+      "name": "Free Construction Kit",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-construction-kit",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-deep-house-samples",
+      "name": "Free Deep House Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-deep-house-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-drone-sounds",
+      "name": "Free Drone Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-drone-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-drum-and-bass-samples-vol-2",
+      "name": "Free Drum and Bass Samples Vol. 2",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-drum-and-bass-samples-vol.-2",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-drum-fills-2023",
+      "name": "Free Drum Fills 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-drum-fills-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-drum-hits",
+      "name": "Free Drum Hits",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-drum-hits",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-drum-kits-plus-bonus-percussion-loops",
+      "name": "Free Drum Kits Plus Bonus Percussion Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-drum-kits-plus-bonus-percussion-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-drum-one-shots",
+      "name": "Free Drum One-Shots",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-drum-one-shots",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-drum-shots",
+      "name": "Free Drum Shots",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-drum-shots",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-dubstep-and-trap-samples-pack-4",
+      "name": "Free Dubstep and Trap Samples - Pack 4",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-dubstep-and-trap-samples-pack-4",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-dubstep-and-trap-soundbank-no-8",
+      "name": "Free Dubstep and Trap Soundbank No. 8",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-dubstep-and-trap-soundbank-no.-8",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-dubstep-basslines",
+      "name": "Free Dubstep Basslines",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-dubstep-basslines",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-dubstep-sample-pack-no-5",
+      "name": "Free Dubstep Sample Pack No. 5",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-dubstep-sample-pack-no.-5",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-edm-bass-loops",
+      "name": "Free EDM Bass Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-edm-bass-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-electric-sound-fx",
+      "name": "Free Electric Sound FX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-electric-sound-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-female-vocals",
+      "name": "Free Female Vocals",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-female-vocals",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-foley-sounds",
+      "name": "Free Foley Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-foley-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-foleys-2022",
+      "name": "Free Foleys 2022",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-foleys-2022",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-free-funk-soul-and-rnb-samples",
+      "name": "Free Funk Soul & RnB Samples",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/free-funk-soul--rnb-sample-pack.html",
+      "licence": "100% royalty-free, including commercial projects",
+      "email_required": true,
+      "genres": [
+        "Funk",
+        "Soul",
+        "R&B"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-fx-2018",
+      "name": "Free FX 2018",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-fx-2018",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-galactic-drones",
+      "name": "Free Galactic Drones",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-galactic-drones",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-gaming-explosions",
+      "name": "Free Gaming Explosions",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-gaming-explosions",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-gaming-ui-sound-fx",
+      "name": "Free Gaming UI Sound FX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-gaming-ui-sound-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-gaming-whooshes",
+      "name": "Free Gaming Whooshes",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-gaming-whooshes",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-granular-textures",
+      "name": "Free Granular Textures",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-granular-textures",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-guitar-and-piano-samples",
+      "name": "Free Guitar and Piano Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-guitar-and-piano-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-guitar-samples",
+      "name": "Free Guitar Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-guitar-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-halloween-horror-sound-effects-2025",
+      "name": "Free Halloween Horror Sound Effects 2025",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-halloween-horror-sound-effects-2025",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-halloween-sound-effect-pack-2023",
+      "name": "Free Halloween Sound Effect Pack 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-halloween-sound-effect-pack-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-halloween-sound-effects-2024",
+      "name": "Free Halloween Sound Effects 2024",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-halloween-sound-effects-2024",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-hi-hats-2023",
+      "name": "Free Hi-Hats 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-hi-hats-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-hi-hats-and-tambourines",
+      "name": "Free Hi-Hats and Tambourines",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-hi-hats-and-tambourines",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-hihat-pack-22-samples",
+      "name": "Free Hihat Pack - 22 Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-hihat-pack-22-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-hip-hop-and-trap-construction-kits",
+      "name": "Free Hip Hop and Trap Construction Kits",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-hip-hop-and-trap-construction-kits",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-hip-hop-and-trap-samples",
+      "name": "Free Hip Hop and Trap Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-hip-hop-and-trap-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-horror-sound-effects-part-2",
+      "name": "Free Horror Sound Effects Part 2",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-horror-sound-effects-part-2",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-house-sample-pack",
+      "name": "Free House Sample Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-house-sample-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "black-octopus-sound-free-indian-instrument-samples",
+      "name": "Free Indian Instrument Samples",
+      "publisher": "Black Octopus Sound",
+      "url": "https://blackoctopus-sound.com/product/free-indian-instrument-samples/",
+      "licence": "100% royalty-free; cleared for commercial releases",
+      "email_required": true,
+      "genres": [
+        "World"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-industrial-impacts",
+      "name": "Free Industrial Impacts",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-industrial-impacts",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-insectoid-sound-effects",
+      "name": "Free Insectoid Sound Effects",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-insectoid-sound-effects",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-kicks-2023",
+      "name": "Free Kicks 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-kicks-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-free-label-sampler-2020",
+      "name": "Free Label Sampler 2020",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/label-sampler-2020.html",
+      "licence": "100% royalty-free, including commercial projects",
+      "email_required": true,
+      "genres": [
+        "Trance",
+        "Trap",
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-liquid-drum-and-bass-samples",
+      "name": "Free Liquid Drum and Bass Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-liquid-drum-and-bass-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopasonic-free-loops-loopasonic",
+      "name": "Free loops (Loopasonic)",
+      "publisher": "Loopasonic",
+      "url": "https://www.loopasonic.com/",
+      "licence": "See the publisher's licence",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-magic-spell-sound-effects",
+      "name": "Free Magic Spell Sound Effects",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-magic-spell-sound-effects",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-male-vocal-ad-libs",
+      "name": "Free Male Vocal Ad-Libs",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-male-vocal-ad-libs",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-male-vocals-and-pads",
+      "name": "Free Male Vocals and Pads",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-male-vocals-and-pads",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-meditation-sounds",
+      "name": "Free Meditation Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-meditation-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-metal-vocals-and-screams",
+      "name": "Free Metal Vocals and Screams",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-metal-vocals-and-screams",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samples-from-mars-free-mpc60-from-mars",
+      "name": "Free MPC60 From Mars",
+      "publisher": "Samples From Mars",
+      "url": "https://samplesfrommars.com/products/free-mpc60-from-mars",
+      "licence": "Royalty-free in music; no redistribution",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-neuro-basslines",
+      "name": "Free Neuro Basslines",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-neuro-basslines",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-nostalgic-chillout-sample-pack",
+      "name": "Free Nostalgic Chillout Sample Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-nostalgic-chillout-sample-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-one-words-spoken-and-sung",
+      "name": "Free One-Words - Spoken and Sung",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-one-words-spoken-and-sung",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-percussion-hits",
+      "name": "Free Percussion Hits",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-percussion-hits",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-percussion-loops",
+      "name": "Free Percussion Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-percussion-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-percussion-loops-2023",
+      "name": "Free Percussion Loops 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-percussion-loops-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-percussion-one-shots-2023",
+      "name": "Free Percussion One-Shots 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-percussion-one-shots-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-percussion-samples",
+      "name": "Free Percussion Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-percussion-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-piano-loops",
+      "name": "Free Piano Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-piano-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-free-psytrance-samples",
+      "name": "Free Psytrance Samples",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/free-psytrance-samples.html",
+      "licence": "100% royalty-free, including commercial projects",
+      "email_required": true,
+      "genres": [
+        "Trance"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-pulse-loops",
+      "name": "Free Pulse Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-pulse-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-retro-synth-sounds",
+      "name": "Free Retro Synth Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-retro-synth-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-riddim-basslines",
+      "name": "Free Riddim Basslines",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-riddim-basslines",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-risers-2024",
+      "name": "Free Risers 2024",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-risers-2024",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-risers-impacts-and-downlifters",
+      "name": "Free Risers, Impacts and Downlifters",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-risers-impacts-and-downlifters",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-afro-house",
+      "name": "Free Sample Pack - Afro House",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18212-Free-Sample-Pack-Afro-House",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "House",
+        "World"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "big-fish-audio-free-sample-pack-cinematic",
+      "name": "Free Sample Pack - Cinematic",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Free-Sample-Pack-Cinematic",
+      "licence": "Use in your own music; no resale or use in sample libraries",
+      "email_required": true,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-cinematic",
+      "name": "Free Sample Pack - Cinematic",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18213-Free-Sample-Pack-Cinematic",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "big-fish-audio-free-sample-pack-country",
+      "name": "Free Sample Pack - Country",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Free-Sample-Pack-Country",
+      "licence": "Use in your own music; no resale or use in sample libraries",
+      "email_required": true,
+      "genres": [
+        "Country"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-drum-and-bass",
+      "name": "Free Sample Pack - Drum & Bass",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18214-Free-Sample-Pack-Drum-Bass",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "big-fish-audio-free-sample-pack-electro-pop",
+      "name": "Free Sample Pack - Electro Pop",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Free-Sample-Pack-Electro-Pop",
+      "licence": "Use in your own music; no resale or use in sample libraries",
+      "email_required": true,
+      "genres": [
+        "Electronic",
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-hip-hop-and-trap",
+      "name": "Free Sample Pack - Hip-Hop & Trap",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18215-Free-Sample-Pack-Hip-Hop-Trap",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "Hip hop",
+        "Trap"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-house",
+      "name": "Free Sample Pack - House",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18216-Free-Sample-Pack-House",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-pop",
+      "name": "Free Sample Pack - Pop",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18217-Free-Sample-Pack-Pop",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-reggae-and-dub",
+      "name": "Free Sample Pack - Reggae & Dub",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18218-Free-Sample-Pack-Reggae-Dub",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "Reggae"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "big-fish-audio-free-sample-pack-rock-pop-rock",
+      "name": "Free Sample Pack - Rock/Pop-Rock",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/detail.html?1=&16=&1%3A%3A516834%3A%3A%3A%3A%3A%3A%3A%3A%3AB516834%3A%3A529587=",
+      "licence": "Use in your own music; no resale or use in sample libraries",
+      "email_required": true,
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-tech-house",
+      "name": "Free Sample Pack - Tech House",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18219-Free-Sample-Pack-Tech-House",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "House",
+        "Techno"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-techno",
+      "name": "Free Sample Pack - Techno",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18220-Free-Sample-Pack-Techno",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": [
+        "Techno"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "big-fish-audio-free-sample-pack-urban",
+      "name": "Free Sample Pack - Urban",
+      "publisher": "Big Fish Audio",
+      "url": "https://www.bigfishaudio.com/Free-Sample-Pack-Urban",
+      "licence": "Use in your own music; no resale or use in sample libraries",
+      "email_required": true,
+      "genres": [
+        "Hip hop",
+        "R&B",
+        "Trap"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "loopmasters-free-sample-pack-vocals",
+      "name": "Free Sample Pack - Vocals",
+      "publisher": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/136-Free-Samples/products/18221-Free-Sample-Pack-Vocals",
+      "licence": "Royalty-free for use in productions (per Loopmasters free samples page)",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-snare-one-shots",
+      "name": "Free Snare One-Shots",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-snare-one-shots",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-snare-one-shots-2023",
+      "name": "Free Snare One-Shots 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-snare-one-shots-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-snare-pack-45-samples",
+      "name": "Free Snare Pack - 45 Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-snare-pack-45-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-snare-rolls",
+      "name": "Free Snare Rolls",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-snare-rolls",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-snares-2023",
+      "name": "Free Snares 2023",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-snares-2023",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-snares-and-claps",
+      "name": "Free Snares and Claps",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-snares-and-claps",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-free-sound-effects",
+      "name": "Free Sound Effects",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/free-sound-effects/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-sound-fx",
+      "name": "Free Sound FX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-sound-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-sound-fx-2020",
+      "name": "Free Sound FX 2020",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-sound-fx-2020",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-spacy-pads",
+      "name": "Free Spacy Pads",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-spacy-pads",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-synthwave-samples",
+      "name": "Free Synthwave Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-synthwave-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-taster-pack",
+      "name": "Free Taster Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-taster-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-techno-drum-hits",
+      "name": "Free Techno Drum Hits",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-techno-drum-hits",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Techno"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-techno-kicks",
+      "name": "Free Techno Kicks",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-techno-kicks",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Techno"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-techno-synth-and-bass-shots",
+      "name": "Free Techno Synth and Bass Shots",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-techno-synth-and-bass-shots",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Techno"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-trap-and-dubstep-samples-no-7",
+      "name": "Free Trap and Dubstep Samples No. 7",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-trap-and-dubstep-samples-no.-7",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-trap-drum-loops",
+      "name": "Free Trap Drum Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-trap-drum-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-unique-drum-samples",
+      "name": "Free Unique Drum Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-unique-drum-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-upb2023-acapella-kit",
+      "name": "Free UPB2023 Acapella Kit",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-upb2023-acapella-kit",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samples-from-mars-free-vinyl-drums-from-mars",
+      "name": "Free Vinyl Drums From Mars",
+      "publisher": "Samples From Mars",
+      "url": "https://samplesfrommars.com/products/free-vinyl-drums-from-mars",
+      "licence": "Royalty-free in music; no redistribution",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-vocal-ad-libs-by-megan",
+      "name": "Free Vocal Ad-Libs by Megan",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-vocal-ad-libs-by-megan",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-vocal-ad-libs-from-6-vocalists",
+      "name": "Free Vocal Ad-Libs from 6 Vocalists",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-vocal-ad-libs-from-6-vocalists",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-vocal-loops",
+      "name": "Free Vocal Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-vocal-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-free-vocal-sample-pack",
+      "name": "Free Vocal Sample Pack",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/free-vocals.html",
+      "licence": "100% royalty-free, including commercial projects",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-vocal-samples-and-acapellas-2019",
+      "name": "Free Vocal Samples and Acapellas 2019",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-vocal-samples-and-acapellas-2019",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-vocals",
+      "name": "Free Vocals",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-vocals",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-vocals-2022",
+      "name": "Free Vocals 2022",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-vocals-2022",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-vocals-and-acapellas-2020",
+      "name": "Free Vocals and Acapellas 2020",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-vocals-and-acapellas-2020",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-wav-basslines",
+      "name": "Free WAV Basslines",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-wav-basslines",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-free-whooshes-and-impacts",
+      "name": "Free Whooshes and Impacts",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/free-whooshes-and-impacts",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-fresh-air",
+      "name": "Fresh Air",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/fresh-air-new-age-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-friction",
+      "name": "Friction",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/friction-cinematic-drones-textures",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-fusion",
+      "name": "Fusion",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/fusion-ambient-pop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-futurism",
+      "name": "Futurism",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/futurism-synthwave-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Electronic",
+        "Soul"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-fx-in-the-jar",
+      "name": "Fx In The Jar",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/fx-in-the-jar.html",
+      "licence": "100% royalty-free, including commercial projects",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-gamma-ray",
+      "name": "Gamma Ray",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/gamma-ray-ambient-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-garage-foley",
+      "name": "Garage Foley",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/garage-foley/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-glitch-textures",
+      "name": "Glitch Textures",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/glitch-textures/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-glitchy-drum-loops",
+      "name": "Glitchy Drum Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/glitchy-drum-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-gloom",
+      "name": "Gloom",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/gloom-darkwave-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-gradient",
+      "name": "Gradient",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/gradient-guitar-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-granular-textures-freebie",
+      "name": "Granular Textures Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/experimental/granular-textures-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-gravity",
+      "name": "Gravity",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/gravity-ambient-choral-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-gravity-try-it-free-sampler",
+      "name": "Gravity (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-gravity",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Dubstep",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-grit-and-groove",
+      "name": "Grit & Groove",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/grit-groove-lofi-hip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Lo-fi",
+        "World"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-groovebox",
+      "name": "Groovebox",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/groovebox-classic-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-habitat",
+      "name": "Habitat",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/habitat-ambient-loops-sfx",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-halloween-freebie-2022",
+      "name": "Halloween Freebie 2022",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/halloween-freebie-2022",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-halloween-sound-effects",
+      "name": "Halloween Sound Effects",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/halloween-sound-effects/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-hands-make-sounds",
+      "name": "Hands Make Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/hands-make-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-hard-kicks-30-samples",
+      "name": "Hard Kicks - 30 Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/hard-kicks-30-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-hardware-house",
+      "name": "Hardware House",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/hardware-house-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Jazz"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-heavy-808-basskicks",
+      "name": "Heavy 808 Basskicks",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/heavy-808-basskicks",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-hidden-lands-freebie",
+      "name": "Hidden Lands Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/ambient/hidden-lands-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-high-quality-dubstep-sounds",
+      "name": "High Quality Dubstep Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/high-quality-dubstep-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "producer-spot-house-drums",
+      "name": "House Drums",
+      "publisher": "Producer Spot",
+      "url": "https://www.producerspot.com/download-free-loops-and-drum-samples-packs/",
+      "licence": "Royalty-free",
+      "email_required": false,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-humanism",
+      "name": "Humanism",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/humanism-male-vocal-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-hydrosphere",
+      "name": "Hydrosphere",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/hydrosphere-granular-synth-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-hyper-tech-house",
+      "name": "Hyper Tech House",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/hyper-tech-house",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "black-octopus-sound-hyperbits-black-octopus-sound-collaboration-free-pack",
+      "name": "Hyperbits + Black Octopus Sound Collaboration FREE Pack",
+      "publisher": "Black Octopus Sound",
+      "url": "https://blackoctopus-sound.com/product/hyperbits-black-octopus-sound-collaboration-free-pack/",
+      "licence": "100% royalty-free; cleared for commercial releases",
+      "email_required": true,
+      "genres": [
+        "Dubstep",
+        "House",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-hypnosis",
+      "name": "Hypnosis",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/hypnosis-dream-pop-guitar-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-impression",
+      "name": "Impression",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/impression-fx-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-interspace",
+      "name": "InterSpace",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/interspace/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "wave-alchemy-jp-8-sfx",
+      "name": "JP-8 SFX",
+      "publisher": "Wave Alchemy",
+      "url": "https://www.wavealchemy.co.uk/product/jp-8-sfx/",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-jumpscare-sound-effects",
+      "name": "Jumpscare Sound Effects",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/rumore-cinematic-impacts/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-kick-drum",
+      "name": "Kick Drum",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/kick-drum/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-kicks-and-bassdrums",
+      "name": "Kicks and Bassdrums",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/kicks-and-bassdrums",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "wave-alchemy-kpr-77-drums",
+      "name": "KPR-77 Drums",
+      "publisher": "Wave Alchemy",
+      "url": "https://www.wavealchemy.co.uk/product/kpr-77-drums/",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-lambda",
+      "name": "Lambda",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/lambda-ambient-downtempo-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-lightspeed",
+      "name": "Lightspeed",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/lightspeed-ambient-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-liminality",
+      "name": "Liminality",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/liminality-ambient-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-live-rhythm",
+      "name": "Live Rhythm",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/live-rhythm-analog-tape-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-loose-breaks",
+      "name": "Loose Breaks",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/loose-breaks-drum-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Soul"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-luminous",
+      "name": "Luminous",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/luminous-string-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Orchestral"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-maelstrom",
+      "name": "Maelstrom",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/maelstrom-cinematic-drones-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-magnetic-fields",
+      "name": "Magnetic Fields",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/magnetic-fields/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "black-octopus-sound-magnetic-mag-x-black-octopus-sound-elements-of-house-free-pack",
+      "name": "Magnetic Mag x Black Octopus Sound - Elements of House - FREE PACK",
+      "publisher": "Black Octopus Sound",
+      "url": "https://blackoctopus-sound.com/product/magnetic-mag-x-black-octopus-sound-elements-of-house/",
+      "licence": "100% royalty-free; cleared for commercial releases",
+      "email_required": true,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-mangling-audio",
+      "name": "Mangling Audio",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/mangling-audio/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-massamolla",
+      "name": "Massamolla",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/massamolla/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-mechanisms-freebie",
+      "name": "Mechanisms Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/experimental/mechanisms-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-mellow-fi",
+      "name": "Mellow Fi",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/mellow-fi-lofi-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Lo-fi"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-melodic-loops",
+      "name": "Melodic Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/melodic-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-melodic-pad-samples",
+      "name": "Melodic Pad Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/melodic-pad-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-melt",
+      "name": "Melt",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/melt-lofi-hip-hop-drum-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Lo-fi"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-mesoscale",
+      "name": "Mesoscale",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/mesoscale-drum-bass-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Drum and bass",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-metalwork",
+      "name": "Metalwork",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/metalwork-found-percussion-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-meteorology",
+      "name": "Meteorology",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/meteorology-ambient-pop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-mgf-audio-sound-pack",
+      "name": "MGF Audio Sound Pack",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/mgf-audio/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-mineral",
+      "name": "Mineral",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/mineral-ambient-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-modetronic",
+      "name": "Modetronic",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/modetronic-hip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-modular-living",
+      "name": "Modular Living",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/modular-living-synth-loops-sequences",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-molecule",
+      "name": "Molecule",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/molecule-deep-ambient-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-momentum",
+      "name": "Momentum",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/momentum-ambient-samples-textures",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-motion-try-it-free-sampler",
+      "name": "Motion (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-motion",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Pop",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samples-from-mars-mpc2000-snacks-from-mars",
+      "name": "MPC2000 Snacks From Mars",
+      "publisher": "Samples From Mars",
+      "url": "https://samplesfrommars.com/products/mpc2000-snacks-from-mars",
+      "licence": "Royalty-free in music; no redistribution",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "wave-alchemy-ms-20-mini-drums",
+      "name": "MS-20 mini Drums",
+      "publisher": "Wave Alchemy",
+      "url": "https://www.wavealchemy.co.uk/product/ms-20-mini-drums/",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "producer-spot-multi-track-drums",
+      "name": "Multi-Track Drums",
+      "publisher": "Producer Spot",
+      "url": "https://www.producerspot.com/download-free-loops-and-drum-samples-packs/",
+      "licence": "Royalty-free",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-murmur",
+      "name": "Murmur",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/murmur-ambient-vocal-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-music-loops",
+      "name": "Music Loops",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/music-loops/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-mythology",
+      "name": "Mythology",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/mythology-ambient-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-nature-sounds",
+      "name": "Nature Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/nature-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-neurofunk-free-sample-pack",
+      "name": "Neurofunk - Free Sample Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/neurofunk-free-sample-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-neurostep-80-free-samples",
+      "name": "Neurostep - 80 Free Samples",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/neurostep-80-free-samples",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Dubstep"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-night-light",
+      "name": "Night Light",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/night-light-minimal-trap-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Trap"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-night-mood",
+      "name": "Night Mood",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/night-mood-ambient-piano-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "World"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-nightfall",
+      "name": "Nightfall",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/nightfall-soundtrack-sfx-textures",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-nordic-voice",
+      "name": "Nordic Voice",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/nordic-voice-female-vocal-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-northern-lights",
+      "name": "Northern Lights",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/northern-lights-ambient-vocal-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-numerology",
+      "name": "Numerology",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/numerology-downtempo-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Chillout",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-omega-station",
+      "name": "Omega Station",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/omega-station-trip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-one-man-tribe-freebie",
+      "name": "One Man Tribe Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/world/one-man-tribe-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "World"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-opacity",
+      "name": "Opacity",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/opacity-ambient-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-opalescence",
+      "name": "Opalescence",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/opalescence-ambient-texture-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Orchestral"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-open-and-closed-hi-hats",
+      "name": "Open and Closed Hi-Hats",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/open-and-closed-hi-hats",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-open-sky",
+      "name": "Open Sky",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/open-sky-chilled-guitar-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Lo-fi",
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-outrun",
+      "name": "Outrun",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/outrun-synthwave-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-outsider",
+      "name": "Outsider",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/outsider-lofi-house-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "House",
+        "Lo-fi"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-parallax",
+      "name": "Parallax",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/parallax-future-garage-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-particulate",
+      "name": "Particulate",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/particulate-ambient-loops-sfx",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Chillout",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-percussa-toolbox",
+      "name": "Percussa Toolbox",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/percussion-samples/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-percussion-loops",
+      "name": "Percussion Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/percussion-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-percussion-sessions-try-it-free-sampler",
+      "name": "Percussion Sessions (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-percussion-sessions",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-phantom",
+      "name": "Phantom",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/phantom-ambient-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-photon-fade",
+      "name": "Photon Fade",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/photon-fade-synth-pop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Electronic",
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-piano-soundscapes-try-it-free-sampler",
+      "name": "Piano Soundscapes (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-piano-soundscapes",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-planetarium",
+      "name": "Planetarium",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/planetarium-ambient-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-plasma",
+      "name": "Plasma",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/plasma-granular-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-portal",
+      "name": "Portal",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/portal-ambient-samples-textures",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-potential-energy",
+      "name": "Potential Energy",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/potential-energy-drum-bass-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Drum and bass"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-prism",
+      "name": "Prism",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/prism-ambient-samples-textures",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-processed-acoustics-freebie",
+      "name": "Processed Acoustics Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/experimental/processed-acoustics-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-project-pegasus",
+      "name": "Project Pegasus",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/project-pegasus/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-prototype",
+      "name": "Prototype",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/prototype-ambient-drone-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-psychedelic-fx",
+      "name": "Psychedelic FX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/psychedelic-fx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-psytrance-kicks",
+      "name": "Psytrance Kicks",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/psytrance-kicks",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-punching-percussion",
+      "name": "Punching Percussion",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/fight-sound-effects/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-quiet-piano",
+      "name": "Quiet Piano",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/quiet-piano-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-radiophonic-atmospheres",
+      "name": "Radiophonic Atmospheres",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/radiophonic-atmospheres/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-raw-breaks",
+      "name": "Raw Breaks",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/raw-breaks-live-hip-hop-drum-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-raw-groove",
+      "name": "Raw Groove",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/raw-groove-vinyl-hip-hop-drums",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-real-2-reel",
+      "name": "Real 2 Reel",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/real-2-reel-acoustic-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-redshift",
+      "name": "Redshift",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/redshift-cosmic-synth-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "World"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-reel-rhythm",
+      "name": "Reel Rhythm",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/reel-rhythm-analog-tape-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-refraction",
+      "name": "Refraction",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/refraction-experimental-texture-drone-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-relic",
+      "name": "Relic",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/relic-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-retrograde",
+      "name": "Retrograde",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/retrograde-house-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "House",
+        "Lo-fi"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-rift",
+      "name": "Rift",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/rift-dark-trip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-rusty-beats",
+      "name": "Rusty Beats",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/rusty-beats-hip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Jazz"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "musicradar-sampleradar-free-sample-packs",
+      "name": "SampleRadar free sample packs",
+      "publisher": "MusicRadar",
+      "url": "https://www.musicradar.com/news/tech/sampleradar-free-sample-downloads-217833",
+      "licence": "Royalty-free, may not be redistributed",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-samples-of-tenalach",
+      "name": "Samples of Tenalach",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/samples-of-tenalach/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-satellite",
+      "name": "Satellite",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/satellite-ambient-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-sci-fi-pads",
+      "name": "Sci-Fi Pads",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/sci-fi-pads",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-sci-fi-sound-effects",
+      "name": "Sci-Fi Sound Effects",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/sci-fi-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-secret-free-acapella-pack",
+      "name": "Secret Free Acapella Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/secret-free-acapella-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-shymer-2-free-beta-pack",
+      "name": "Shymer 2 - Free Beta Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/shymer-2-free-beta-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-simply-space",
+      "name": "Simply Space",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/simply-space/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-skylight",
+      "name": "Skylight",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/skylight-ambient-string-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Orchestral"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-slam",
+      "name": "Slam",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/slam-drum-machine-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-smoke-signal",
+      "name": "Smoke Signal",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/smoke-signal-live-trip-hop-drums",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-smokestack",
+      "name": "Smokestack",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/smokestack-industrial-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-soul-city-beats",
+      "name": "Soul City Beats",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/soul-city-beats-hip-hop-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Hip hop",
+        "Soul"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-sound-design-tools",
+      "name": "Sound Design Tools",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/sound-design-tools/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-spark-try-it-free-sampler",
+      "name": "Spark (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-spark",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Sound effects",
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-spectre",
+      "name": "Spectre",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/spectre-ambient-texture-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-spill",
+      "name": "Spill",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/spill-dark-cinematic-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-spook",
+      "name": "Spook",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/spook-dark-cinematic-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-spool-rhythm",
+      "name": "Spool Rhythm",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/spool-rhythm-analog-tape-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-spring",
+      "name": "Spring",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/spring-new-age-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-spring-freebie-pack",
+      "name": "Spring Freebie Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/spring-freebie-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-stasis-melt",
+      "name": "Stasis Melt",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/stasis-melt-synthwave-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Electronic",
+        "World"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-static",
+      "name": "Static",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/static-noise-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-steam",
+      "name": "Steam",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/steam-ambient-loops-textures",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-steam-phase",
+      "name": "Steam Phase",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/steam-phase-dub-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno",
+        "Reggae",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-summer-freebies-acapella-kit",
+      "name": "Summer Freebies - Acapella Kit",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/summer-freebies-acapella-kit",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "House"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-summer-freebies-drones",
+      "name": "Summer Freebies - Drones",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/summer-freebies-drones",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-summer-freebies-foley-sfx",
+      "name": "Summer Freebies - Foley SFX",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/summer-freebies-foley-sfx",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-summer-freebies-perc-one-shots-and-loops",
+      "name": "Summer Freebies - Perc One-Shots & Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/summer-freebies-perc-one-shots-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-summer-freebies-pulses",
+      "name": "Summer Freebies - Pulses",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/summer-freebies-pulses",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-superposition",
+      "name": "Superposition",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/superposition-cinematic-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Electronic"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-surge",
+      "name": "Surge",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/surge-cinematic-ambient-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient",
+        "Cinematic",
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-swarm",
+      "name": "Swarm",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/swarm-cinematic-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Cinematic",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "we-sound-human-switch-try-it-free-sampler",
+      "name": "Switch (Try It FREE sampler)",
+      "publisher": "We Sound Human",
+      "url": "https://www.wesoundhuman.com/collections/sample-libraries-switch",
+      "licence": "Royalty-free (publisher's licence)",
+      "email_required": true,
+      "genres": [
+        "Funk",
+        "Disco",
+        "Pop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-symbolism",
+      "name": "Symbolism",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/symbolism-downtempo-loops-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Chillout"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-symmetry",
+      "name": "Symmetry",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/symmetry-ambient-loops-rhythms",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-synapse",
+      "name": "Synapse",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/synapse-airspace-sessions-loops-2",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-synthetica",
+      "name": "Synthetica",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/synthetica-synthwave-soundtrack-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Electronic",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-tape-808",
+      "name": "Tape 808",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/tape-808-transistor-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "samplephonics-tape-breaks-freebie",
+      "name": "Tape Breaks Freebie",
+      "publisher": "Samplephonics",
+      "url": "https://www.samplephonics.com/products/free/hip-hop/tape-breaks-freebie",
+      "licence": "100% royalty-free",
+      "email_required": true,
+      "genres": [
+        "Hip hop",
+        "Breaks"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-temperature",
+      "name": "Temperature",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/temperature-ambient-drone-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "black-octopus-sound-tentacle-weapons-free-sample-pack-giveaway",
+      "name": "Tentacle Weapons - Free Sample Pack Giveaway",
+      "publisher": "Black Octopus Sound",
+      "url": "https://blackoctopus-sound.com/product/tentacle-weapons/",
+      "licence": "100% royalty-free; cleared for commercial releases",
+      "email_required": true,
+      "genres": [
+        "Dubstep",
+        "Trap",
+        "Hip hop",
+        "House",
+        "Techno"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-the-warehouse",
+      "name": "The Warehouse",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/the-warehouse/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-the-weird-side-samples",
+      "name": "The Weird Side Samples",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/the-weird-side-samples/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-thump",
+      "name": "Thump",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/thump-drum-machine-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-thunk",
+      "name": "Thunk",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/thunk-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-tokyo-bedroom-orchestra",
+      "name": "Tokyo Bedroom Orchestra",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/tokyo-bedroom-orchestra-ambient-drone-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-toybox",
+      "name": "Toybox",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/toybox-found-percussion-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-transition-sound-effects",
+      "name": "Transition Sound Effects",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/transition-sound-effects/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "producer-spot-trap-drums",
+      "name": "Trap Drums",
+      "publisher": "Producer Spot",
+      "url": "https://www.producerspot.com/download-free-loops-and-drum-samples-packs/",
+      "licence": "Royalty-free",
+      "email_required": false,
+      "genres": [
+        "Trap"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-trends-free-label-sampler-2021",
+      "name": "TRENDS - Free Label Sampler 2021",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/trends-2021.html",
+      "licence": "100% royalty-free, including commercial projects",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "producer-spot-tribal-drums",
+      "name": "Tribal Drums",
+      "publisher": "Producer Spot",
+      "url": "https://www.producerspot.com/download-free-loops-and-drum-samples-packs/",
+      "licence": "Royalty-free",
+      "email_required": false,
+      "genres": [
+        "World"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-tribal-loops-11-free-drum-loops",
+      "name": "Tribal Loops - 11 Free Drum Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/tribal-loops-11-free-drum-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-trip-hop-drum-loops",
+      "name": "Trip Hop Drum Loops",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/trip-hop-drum-loops",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "function-loops-ufo-drumkit-trap-and-hip-hop",
+      "name": "UFO Drumkit - Trap & Hip Hop",
+      "publisher": "Function Loops",
+      "url": "https://www.functionloops.com/ufo-drumkit---trap--hip-hop.html",
+      "licence": "100% royalty-free, including commercial projects",
+      "email_required": true,
+      "genres": [
+        "Hip hop",
+        "Trap"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-ultimate-freebie-collection",
+      "name": "Ultimate Freebie Collection",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/ultimate-freebie-collection",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-ultimate-producer-bundle-2022-free-vocal-pack",
+      "name": "Ultimate Producer Bundle 2022 - Free Vocal Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/ultimate-producer-bundle-2022-free-vocal-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-ultimate-vocal-library-3-free-teaser-pack",
+      "name": "Ultimate Vocal Library 3 Free Teaser Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/ultimate-vocal-library-3-free-teaser-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-umbra",
+      "name": "Umbra",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/umbra-ambient-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-underground-sounds",
+      "name": "Underground Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/underground-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-undertow",
+      "name": "Undertow",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/undertow-ambient-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-underwater-sounds-space-divers-mini",
+      "name": "Underwater Sounds (Space Divers Mini)",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/space-divers-mini/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-unique-drum-collection",
+      "name": "Unique Drum Collection",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/unique-drum-collection",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-upb2021-free-cinematic-pack",
+      "name": "UPB2021 - Free Cinematic Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/upb2021-free-cinematic-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-upb2021-free-vocal-teaser-pack",
+      "name": "UPB2021 - Free Vocal Teaser Pack",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/upb2021-free-vocal-teaser-pack",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-vapour",
+      "name": "Vapour",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/vapour-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-vhs-beats",
+      "name": "VHS Beats",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/vhs-beats-drum-machine-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "ghosthack-vinyl-crackle-sounds",
+      "name": "Vinyl Crackle Sounds",
+      "publisher": "Ghosthack",
+      "url": "https://www.ghosthack.de/free_sample_packs/vinyl-crackle-sounds",
+      "licence": "100% royalty-free for commercial use",
+      "email_required": true,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-vinyl-drums",
+      "name": "Vinyl Drums",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/vinyl-drums-vintage-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "producer-spot-vinyl-drums",
+      "name": "Vinyl Drums",
+      "publisher": "Producer Spot",
+      "url": "https://www.producerspot.com/download-free-loops-and-drum-samples-packs/",
+      "licence": "Royalty-free",
+      "email_required": false,
+      "genres": [
+        "Hip hop"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-vinyl-drums-2",
+      "name": "Vinyl Drums 2",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/vinyl-drums-2-drum-machine-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-vinyl-drums-3",
+      "name": "Vinyl Drums 3",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/vinyl-drums-3-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-vinyl-noise-sfx",
+      "name": "Vinyl Noise SFX",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/vinyl-noise-sfx/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-visions",
+      "name": "Visions",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/visions-ambient-techno-loops",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Techno",
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-volts",
+      "name": "Volts",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/volts-industrial-drum-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-water-sounds",
+      "name": "Water Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/water-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-waterway",
+      "name": "Waterway",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/waterway-ambient-loops-granular-textures",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-white-noise-sfx",
+      "name": "White Noise SFX",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/white-noise-sfx/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "modeaudio-wildlife",
+      "name": "Wildlife",
+      "publisher": "ModeAudio",
+      "url": "https://modeaudio.com/product/wildlife-ambient-drones-texture-samples",
+      "licence": "Royalty-free (taster of a ModeAudio release)",
+      "email_required": false,
+      "genres": [
+        "Ambient"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "99sounds-world-sounds",
+      "name": "World Sounds",
+      "publisher": "99Sounds",
+      "url": "https://99sounds.org/world-sounds/",
+      "licence": "Royalty-free for commercial and non-commercial use (see 99Sounds licence page)",
+      "email_required": false,
+      "genres": [
+        "Sound effects"
+      ],
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "yurt-rock-yurt-rock-demo",
+      "name": "Yurt Rock Demo",
+      "publisher": "Yurt Rock",
+      "url": "https://yurtrock.com/pages/yurt-rock-demo",
+      "licence": "See the publisher's licence",
+      "email_required": true,
+      "genres": "unknown",
+      "checked": "2026-12-15"
+    }
+  ]
 }

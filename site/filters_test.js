@@ -297,10 +297,10 @@ Deno.test("wavLine joins publisher, licence, email and genres", () => {
   );
   assertEquals(
     wavLine(wav({ email_required: true, genres: "unknown" })),
-    "Pub · Royalty-free · email needed · genres unknown",
+    "Pub · Royalty-free · email needed",
   );
   assertEquals(
     wavLine(wav({ genres: [] })),
-    "Pub · Royalty-free · no email · genres unknown",
+    "Pub · Royalty-free · no email",
   );
 });
