@@ -159,13 +159,13 @@ export function filterWavPacks(packs, query) {
 }
 
 export function wavLine(p) {
-  const genres = list(p.genres).length ? p.genres.join(", ") : "genres unknown";
-  return [
+  const parts = [
     p.publisher,
     p.licence,
     p.email_required ? "email needed" : "no email",
-    genres,
-  ].join(" · ");
+  ];
+  if (list(p.genres).length) parts.push(p.genres.join(", "));
+  return parts.join(" · ");
 }
 
 // Returns a number to sort by, or null when the value is unknown.
