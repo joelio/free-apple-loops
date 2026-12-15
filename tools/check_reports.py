@@ -17,9 +17,10 @@ def _keys(value):
     return [] if value == "unknown" else sorted(set(value))
 
 
-def problems(packs: list[dict], checks_dir: Path) -> list[str]:
+def problems(packs: list[dict], checks_dir: Path, wav_packs: list[dict] | None = None) -> list[str]:
     out: list[str] = []
-    for pid, n in Counter(p.get("id") for p in packs).items():
+    every = packs + (wav_packs or [])
+    for pid, n in Counter(p.get("id") for p in every).items():
         if n > 1:
             out.append(f"{pid}: duplicate id")
     for p in packs:
@@ -59,7 +60,7 @@ def main(argv=None) -> int:
     ap.add_argument("--root", type=Path, default=Path("."))
     args = ap.parse_args(argv)
     data = yaml.safe_load((args.root / "loops.yaml").read_text(encoding="utf-8")) or {}
-    found = problems(data.get("packs") or [], args.root / "checks")
+    found = problems(data.get("packs") or [], args.root / "checks", data.get("wav_packs") or [])
     for line in found:
         print(line, file=sys.stderr)
     return 1 if found else 0

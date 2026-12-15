@@ -230,7 +230,8 @@ def main(argv: list[str]) -> int:
 
     try:
         with open(args.data, encoding="utf-8") as fh:
-            packs = json.load(fh)["packs"]
+            data = json.load(fh)
+        packs = data["packs"] + (data.get("wav_packs") or [])
         urls = [p["url"] for p in packs]
     except (OSError, json.JSONDecodeError, KeyError, TypeError) as err:
         print(f"link_check: cannot read {args.data}: {err!r}", file=sys.stderr)

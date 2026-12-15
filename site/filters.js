@@ -149,6 +149,25 @@ export function filterPacks(packs, state) {
   });
 }
 
+// WAV addendum: search by name or publisher (same folding as the main list),
+// sorted by name.
+export function filterWavPacks(packs, query) {
+  const q = fold(String(query).trim());
+  return packs
+    .filter((p) => !q || fold(p.name + " " + p.publisher).includes(q))
+    .sort(byName);
+}
+
+export function wavLine(p) {
+  const genres = list(p.genres).length ? p.genres.join(", ") : "genres unknown";
+  return [
+    p.publisher,
+    p.licence,
+    p.email_required ? "email needed" : "no email",
+    genres,
+  ].join(" · ");
+}
+
 // Returns a number to sort by, or null when the value is unknown.
 const SORT_VALUE = {
   status: (p) => STATUS_ORDER[p.status] ?? 3,

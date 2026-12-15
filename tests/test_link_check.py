@@ -285,3 +285,40 @@ def test_robots_redirect_is_followed_and_applied_to_original_origin(server):
 def test_robots_redirect_loop_is_treated_as_unreachable(server):
     server.robots_redirect = "/robots.txt"
     assert check_links([f"{server.base}/private"], delay=0)[0].outcome == "ok"
+
+
+def test_wav_pack_urls_are_checked_and_reported(tmp_path, server):
+    data = tmp_path / "loops.json"
+    data.write_text(
+        json.dumps(
+            {
+                "updated": None,
+                "packs": [
+                    {"id": "a", "name": "Alive", "publisher": "p", "url": f"{server.base}/ok"}
+                ],
+                "wav_packs": [
+                    {
+                        "id": "w",
+                        "name": "Gone Wav",
+                        "publisher": "p",
+                        "url": f"{server.base}/missing",
+                    }
+                ],
+            }
+        )
+    )
+    out = tmp_path / "report.md"
+    assert link_check.main(["--data", str(data), "--out", str(out), "--delay", "0"]) == 1
+    report = out.read_text()
+    assert "Gone Wav" in report and "404" in report
+
+
+def test_data_without_wav_packs_still_works(tmp_path, server):
+    data = tmp_path / "loops.json"
+    data.write_text(
+        json.dumps(
+            {"packs": [{"id": "a", "name": "A", "publisher": "p", "url": f"{server.base}/ok"}]}
+        )
+    )
+    out = tmp_path / "report.md"
+    assert link_check.main(["--data", str(data), "--out", str(out), "--delay", "0"]) == 0

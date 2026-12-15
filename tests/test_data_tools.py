@@ -38,6 +38,27 @@ def to_yaml(p):
     return yaml.safe_dump({"packs": [p]}, sort_keys=False)
 
 
+def wav(**over):
+    w = {
+        "id": "wav-co-free-drums",
+        "name": "Free Drums",
+        "publisher": "Wav Co.",
+        "url": "https://example.com/wav",
+        "licence": "Royalty-free",
+        "email_required": False,
+        "genres": ["drums"],
+        "checked": "2026-12-14",
+    }
+    w.update(over)
+    return w
+
+
+def wav_yaml(w):
+    import yaml
+
+    return yaml.safe_dump({"packs": [], "wav_packs": [w]}, sort_keys=False)
+
+
 def report(**over):
     r = {
         "status": "verified",
@@ -86,6 +107,7 @@ def test_build_empty_list():
     assert json.loads(build_json.build("packs: []\n")) == {
         "updated": None,
         "packs": [],
+        "wav_packs": [],
     }
 
 
@@ -220,3 +242,80 @@ def test_schema_rejects_other_kind(tmp_path):
 def test_build_passes_kind_through():
     out = json.loads(build_json.build(to_yaml(pack(kind="demo"))))
     assert out["packs"][0]["kind"] == "demo"
+
+
+def test_build_sorts_wav_packs_by_name_and_counts_their_dates():
+    import yaml
+
+    text = yaml.safe_dump(
+        {
+            "packs": [],
+            "wav_packs": [
+                wav(id="b", name="beta"),
+                wav(id="a", name="Alpha", checked="2026-12-20"),
+            ],
+        }
+    )
+    data = json.loads(build_json.build(text))
+    assert [w["name"] for w in data["wav_packs"]] == ["Alpha", "beta"]
+    assert data["wav_packs"][0]["checked"] == "2026-12-20"
+    assert data["updated"] == "2026-12-20"
+
+
+def test_schema_accepts_wav_packs(tmp_path):
+    assert validate(tmp_path, wav_yaml(wav())).returncode == 0
+    assert validate(tmp_path, wav_yaml(wav(genres="unknown"))).returncode == 0
+
+
+@pytest.mark.parametrize(
+    "over",
+    [
+        {"url": "http://example.com/x"},
+        {"id": "Bad Id"},
+        {"checked": "yesterday"},
+        {"genres": [" House "]},
+        {"extra": 1},
+        {"loops": 3},
+    ],
+)
+def test_schema_rejects_bad_wav_packs(tmp_path, over):
+    assert validate(tmp_path, wav_yaml(wav(**over))).returncode != 0
+
+
+@pytest.mark.parametrize(
+    "missing", ["id", "name", "publisher", "url", "licence", "email_required", "genres", "checked"]
+)
+def test_schema_requires_every_wav_field(tmp_path, missing):
+    w = wav()
+    del w[missing]
+    assert validate(tmp_path, wav_yaml(w)).returncode != 0
+
+
+def test_id_shared_between_packs_and_wav_packs_is_a_problem(tmp_path):
+    write_report(tmp_path, pack()["id"], report())
+    probs = check_reports.problems([pack()], tmp_path, [wav(id=pack()["id"])])
+    assert any("duplicate" in p for p in probs)
+
+
+def test_duplicate_wav_ids_are_a_problem(tmp_path):
+    probs = check_reports.problems([], tmp_path, [wav(), wav()])
+    assert any("duplicate" in p for p in probs)
+
+
+def test_distinct_wav_ids_are_fine(tmp_path):
+    assert check_reports.problems([], tmp_path, [wav(), wav(id="other")]) == []
+
+
+def test_check_reports_main_reads_wav_packs(tmp_path, capsys):
+    import yaml
+
+    (tmp_path / "loops.yaml").write_text(
+        yaml.safe_dump(
+            {
+                "packs": [pack(status="unchecked", tagged_share=None)],
+                "wav_packs": [wav(id=pack()["id"])],
+            }
+        )
+    )
+    assert check_reports.main(["--root", str(tmp_path)]) == 1
+    assert "duplicate" in capsys.readouterr().err
