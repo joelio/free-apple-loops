@@ -4412,22 +4412,6 @@
       "checked": "2026-12-15"
     },
     {
-      "id": "platinumloops-electric-guitar-multisamples-demo",
-      "name": "Electric Guitar Multisamples",
-      "publisher": "Platinumloops",
-      "url": "https://www.platinumloops.com/downloads/electric-guitar-multisamples/",
-      "licence": "Free demo after a social share; see the publisher's licence",
-      "email_required": false,
-      "source": "publisher",
-      "kind": "demo",
-      "loops": "unknown",
-      "tempo": "unknown",
-      "keys": "unknown",
-      "genres": "unknown",
-      "status": "unchecked",
-      "checked": "2026-12-15"
-    },
-    {
       "id": "platinumloops-explicit-rapper-vocal-samples-demo",
       "name": "Explicit Rapper – Vocal Samples",
       "publisher": "Platinumloops",
@@ -5048,22 +5032,6 @@
       "checked": "2026-12-15"
     },
     {
-      "id": "platinumloops-clarinet-multisamples-demo",
-      "name": "Clarinet Multisamples",
-      "publisher": "Platinumloops",
-      "url": "https://www.platinumloops.com/downloads/clarinet-multisamples/",
-      "licence": "Free demo after a social share; see the publisher's licence",
-      "email_required": false,
-      "source": "publisher",
-      "kind": "demo",
-      "loops": "unknown",
-      "tempo": "unknown",
-      "keys": "unknown",
-      "genres": "unknown",
-      "status": "unchecked",
-      "checked": "2026-12-15"
-    },
-    {
       "id": "platinumloops-cinematic-guitar-samples-v1-demo",
       "name": "Cinematic Guitar Samples V1",
       "publisher": "Platinumloops",
@@ -5322,22 +5290,6 @@
         "Hip hop",
         "Trap"
       ],
-      "status": "unchecked",
-      "checked": "2026-12-15"
-    },
-    {
-      "id": "platinumloops-acoustic-guitar-multisamples-demo",
-      "name": "Acoustic Guitar Multisamples",
-      "publisher": "Platinumloops",
-      "url": "https://www.platinumloops.com/downloads/acoustic-guitar-multisamples/",
-      "licence": "Free demo after a social share; see the publisher's licence",
-      "email_required": false,
-      "source": "publisher",
-      "kind": "demo",
-      "loops": "unknown",
-      "tempo": "unknown",
-      "keys": "unknown",
-      "genres": "unknown",
       "status": "unchecked",
       "checked": "2026-12-15"
     },

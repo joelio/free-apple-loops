@@ -135,7 +135,12 @@
   td { padding: 10px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
   tbody tr:hover td { background: var(--surface); }
   .c-loops, .c-tempo, .c-keys { white-space: nowrap; }
-  .keymore { color: var(--muted); }
+  .keymore {
+    font: inherit; color: var(--muted); background: none; border: 0; padding: 0 2px;
+    cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px;
+  }
+  .keymore:hover { color: var(--text); }
+  .c-keys .keyextra:not([hidden]) { white-space: normal; }
   th.c-loops, td.c-loops { text-align: right; }
   .c-loops .sort { flex-direction: row-reverse; }
 
@@ -407,22 +412,35 @@ function row(p) {
   const cellKids = [el("span", "unit sr-only", "Keys: ")];
   if (Array.isArray(p.keys) && p.keys.length) {
     const sum = keySummary(p.keys, 6);
-    sum.shown.forEach((k, i) => {
-      if (i) cellKids.push(" ");
+    const keyItem = (k) => {
       const item = el("span", "keyitem");
       item.title = k.full;
       const short = el("span", "", k.short);
       short.setAttribute("aria-hidden", "true");
       item.append(short, el("span", "sr-only", k.full));
-      cellKids.push(item);
+      return item;
+    };
+    sum.shown.forEach((k, i) => {
+      if (i) cellKids.push(" ");
+      cellKids.push(keyItem(k));
     });
     if (sum.more) {
-      const rest = el("span", "keymore");
-      rest.title = sum.all.map((k) => k.full).join(", ");
-      const vis = el("span", "", `+${sum.more}`);
-      vis.setAttribute("aria-hidden", "true");
-      rest.append(vis, el("span", "sr-only", `and ${sum.more} more keys`));
-      cellKids.push(" ", rest);
+      // A real button, so the hidden keys can be reached by keyboard and read out.
+      const extra = el("span", "keyextra");
+      extra.hidden = true;
+      sum.all.slice(sum.shown.length).forEach((k) => extra.append(" ", keyItem(k)));
+      const btn = el("button", "keymore", `+${sum.more}`);
+      btn.type = "button";
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-label", `Show ${sum.more} more keys`);
+      btn.addEventListener("click", () => {
+        const open = extra.hidden;
+        extra.hidden = !open;
+        btn.setAttribute("aria-expanded", String(open));
+        btn.textContent = open ? "less" : `+${sum.more}`;
+        btn.setAttribute("aria-label", open ? "Show fewer keys" : `Show ${sum.more} more keys`);
+      });
+      cellKids.push(extra, " ", btn);
     }
   } else {
     cellKids.push(DASH);

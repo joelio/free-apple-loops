@@ -2582,20 +2582,6 @@ packs:
     genres: unknown
     status: unchecked
     checked: 2026-12-15
-  - id: platinumloops-electric-guitar-multisamples-demo
-    name: Electric Guitar Multisamples
-    publisher: Platinumloops
-    url: https://www.platinumloops.com/downloads/electric-guitar-multisamples/
-    licence: Free demo after a social share; see the publisher's licence
-    email_required: false
-    source: publisher
-    kind: demo
-    loops: unknown
-    tempo: unknown
-    keys: unknown
-    genres: unknown
-    status: unchecked
-    checked: 2026-12-15
   - id: platinumloops-explicit-rapper-vocal-samples-demo
     name: Explicit Rapper – Vocal Samples
     publisher: Platinumloops
@@ -3072,20 +3058,6 @@ packs:
     genres: [Funk]
     status: unchecked
     checked: 2026-12-15
-  - id: platinumloops-clarinet-multisamples-demo
-    name: Clarinet Multisamples
-    publisher: Platinumloops
-    url: https://www.platinumloops.com/downloads/clarinet-multisamples/
-    licence: Free demo after a social share; see the publisher's licence
-    email_required: false
-    source: publisher
-    kind: demo
-    loops: unknown
-    tempo: unknown
-    keys: unknown
-    genres: unknown
-    status: unchecked
-    checked: 2026-12-15
   - id: platinumloops-cinematic-guitar-samples-v1-demo
     name: Cinematic Guitar Samples V1
     publisher: Platinumloops
@@ -3280,20 +3252,6 @@ packs:
     tempo: unknown
     keys: unknown
     genres: [Hip hop, Trap]
-    status: unchecked
-    checked: 2026-12-15
-  - id: platinumloops-acoustic-guitar-multisamples-demo
-    name: Acoustic Guitar Multisamples
-    publisher: Platinumloops
-    url: https://www.platinumloops.com/downloads/acoustic-guitar-multisamples/
-    licence: Free demo after a social share; see the publisher's licence
-    email_required: false
-    source: publisher
-    kind: demo
-    loops: unknown
-    tempo: unknown
-    keys: unknown
-    genres: unknown
     status: unchecked
     checked: 2026-12-15
   - id: platinumloops-double-bass-loops-fingers-of-fire-v1-demo
